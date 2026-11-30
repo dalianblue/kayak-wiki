@@ -70,6 +70,7 @@ mkdocs build --strict             # 产物在 site/，也是本仓 CI 的验收�
 
 公开仓=唯一事实源；网站只是构建产物。产物可丢，源不可丢。
 
-## 域名指针（1114 更新）
-- 现役指针: https://fxmlab.top/kayak/ （已备案主体 fxmlab.top 的子路径）
-- 未来指针: **kayakpedia.cn**（施主 1114 购入, 备案中——禁解析纪律, 备案号下来后按 ops/kayakpedia-cutover-runbook.md 切换, vhost 预备件 /www/server/panel/vhost/nginx/kayakpedia.cn.conf.pending）
+## 域名指针（1130 更新——备案通过, 指针已切换）
+- 现役指针: **https://kayakpedia.cn** （浙ICP备20006550号-2, HTTPS Let's Encrypt, 1130 上线）
+- 旧指针 https://fxmlab.top/kayak/ → 301 剥前缀跳新域（过渡期保留, 回滚=extension/fxmlab.top/kayak.conf.bak-1130）
+- 历史记录: 备案 11-14 提交→1123 退回（三条意见）→整改+重提→1130 通过（施主截图: 网站名称"张钰的皮划艇学习笔记"/备案号浙ICP备20006550号-2/IP 123.56.29.111 与本机一致）

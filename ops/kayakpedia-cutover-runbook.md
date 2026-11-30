@@ -12,14 +12,18 @@
 5. **网站名称口径**：个人备案避免"博客/论坛/社区"等交互词；建议「皮划艇知识笔记」或「皮划艇知识库」类描述性名称，与上线内容大体相符
 
 ## 切换清单（备案号短信到达后，agent 执行）
-- [ ] DNS：阿里云解析控制台加 A 记录 `@` 与 `www` → 本机公网 IP
-- [ ] 内容：`rsync -a --delete site-demo/site/ /www/wwwroot/kayakpedia/`（独立 root，与现有站隔离）
-- [ ] vhost：`mv kayakpedia.cn.conf.pending kayakpedia.cn.conf` → `nginx -t` → reload
-- [ ] SSL：宝塔为 kayakpedia.cn 签发 Let's Encrypt 证书（自动补 443 段）
-- [ ] mkdocs.yml：`site_url` 改 `https://kayakpedia.cn` + `copyright` 挂备案号并链接工信部（法律要求）→ 重建 → rsync 到新 root
-- [ ] 核验：curl 逐页 200 + 首页含备案号链接；`fxmlab.top/kayak/` 加 301 跳新域（过渡期保留）
-- [ ] 指针更新：RESURRECT.md 域名指针 = kayakpedia.cn（小强架构：仓库=身份/域名=指针）
-- [ ] 本 runbook 勾销 + log.md 记录
+- [x] DNS：阿里云解析控制台加 A 记录 `@` 与 `www` → 本机公网 IP
+- [x] 内容：`rsync -a --delete site-demo/site/ /www/wwwroot/kayakpedia/`（独立 root，与现有站隔离）
+- [x] vhost：`mv kayakpedia.cn.conf.pending kayakpedia.cn.conf` → `nginx -t` → reload
+- [x] SSL: acme.sh webroot签发LE ECC(非宝塔,机内无certbot)宝塔为 kayakpedia.cn 签发 Let's Encrypt 证书（自动补 443 段）
+- [x] mkdocs.yml：`site_url` 改 `https://kayakpedia.cn` + `copyright` 挂备案号并链接工信部（法律要求）→ 重建 → rsync 到新 root
+- [x] 核验：curl 逐页 200 + 首页含备案号链接；`fxmlab.top/kayak/` 加 301 跳新域（过渡期保留）
+- [x] 指针更新：RESURRECT.md 域名指针 = kayakpedia.cn（小强架构：仓库=身份/域名=指针）
+- [x] 本 runbook 勾销 + log.md 记录
 
 ## 回滚
 - 新域异常：mv conf 回 .pending + reload + DNS 暂停解析；fxmlab.top/kayak/ 子路径站不受影响（root 独立）
+
+## 执行记录（1130）
+- 全清单已执行完毕; 备案号=浙ICP备20006550号-2(施主截图确认, IP与本机一致)
+- 备注: 机内无rsync→cp -a替代; 无certbot/宝塔headless→acme.sh webroot(自动续期crontab已装); 301用regex剥/kayak前缀(旧子路径URL与新域结构差一层)
