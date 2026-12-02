@@ -249,3 +249,4 @@
 - 凭据: editor用户, 密码/root/.kayak-admin-auth(600); 本地仓/root/workspace/kayak-editor(不推GitHub, 施主1202定调)
 - 1202晚 nav标签治理: 澎逸羽船去括注(署名留页内); "Blog"两处根因=插件区块名(嵌套nav写法修)+插件索引页H1(docs/blog/index.md本尊改); kayakpedia vhost缓存分级 HTML 1h→5min/css·js 7d(hash文件名)/图片1h(同名可替换)——编辑闭环改动≤5分钟可见, 免"手机看旧页"误判
 - 1202晚 evolution两页显示层清理(施主令): ①^[pipeline/...]内部审稿指针20处删除(留frontmatter sources元数据, 不渲染) ②"争议与修订记录"节删除(git历史留档) ③^[https://...]裸引用→正规脚注(去重编号+页尾"来源"节) ④^[raw/...]内部路径指针3处删除。教训: 批量文本清理禁全局空格折叠(曾压平缩进+把raw/books内部路径误转脚注链接→strict拦下, 回滚重做v2)
+- 1202晚 evolution/kayak-1987-transcript重写为科普《皮划艇五千年》(施主令): 逐句译注迁至kayak-1987-transcript-full(口径基准承诺随迁); GPT事实审阅(ops/gpt_code_review_202612/kayak_1987_scirewrite_review.md)采纳~30条: 删影片归属虚构1处/时间戳错位1处/双歧弓→分叉艏/浮标预充气/Heath角色收窄/引文标节录整理; confidence=medium+contested=true; 跨页同步修: 演变总页"不合身就滚不起来"降格+⑤站补建艇文化传承; 待办=回听原片3处(t=415年代句/t=971投掷板缺文/t=1291疑脱否定字)
