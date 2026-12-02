@@ -2,7 +2,7 @@
 
 > 历史与经验档案——论坛消失了，长内容知识在这里安家。
 
-![hero](assets/hero.svg)
+![hero](assets/hero.jpg)
 
 **新手从这里开始：**
 
