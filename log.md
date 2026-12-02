@@ -237,3 +237,4 @@
 - vhost: kayakpedia.cn.conf加精确匹配php location(最小暴露)+bak-1202备份; rsync 1202装后首次全量走通
 - 实弹验证: wx-sign.php?url=kayakpedia.cn → ok:true(token/ticket拉取成功=IP白名单在位); evil.com→url not allowed; og:title 首页=站名/内页=页题
 - 待施主: 科室号JS安全域名加kayakpedia.cn(余量4/5)+真机分享测试(域名生效可能需等待)
+- 分享卡图换圆形徽章版logo(施主供图1200x896横幅): 居中裁切896x896→600x600(84KB, vision自检三问过: 徽章完整/文字清晰/无切边); logo.jpg原图替换入库
