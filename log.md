@@ -255,3 +255,4 @@
 - 1202晚 船头对比图二轮精修(施主补发第二张实物参考照): v2按参考修上唇过长过尖/凹槽裂隙化/甲板拱度不足三偏差→窄U形前开凹槽+短喙圆钝上唇+厚下唇+近水平微拱甲板; vision六项全一致零修正; 脚本gen_bow_comparison_1202b.py
 - 1202晚 演变路线总览页扩写(施主令"太简单"): 七站逐站成段(矿自站内已审详页); GPT审阅(ops/gpt_code_review_202612/evolution_index_review.md)采纳~20条: Rob Roy三书年份还原/tuilik描述更正(连帽防水上衣非连体)/"退场"改"濒危"(详页:今仍实猎)/"复兴前夜"改"协会成立后阶段"/Heath"关系最深"删/量产数字与五环节全名单留详页防双源/⑥⑥b年代降格待补证/表列改"来源|详页入口"; 速览表修错别字"罗陀螺化"→滚塑表述更正
 - 1202晚 DIY两页上线(施主令"可以上线了"): staging/diy-norsaq+diy-bird-dart→docs/diy/(norsaq.md/bird-dart.md); {{fig:}}5图转正式语法(Nansen公版插画i039/i040/i042+DPLA博物馆照2张缩1600宽); [[wikilink]]转md链接(未上线姊妹页降纯文本+待上线标注); 修订记录按施主1202令撤出页面; nav新增"DIY 复建"节。数值核对: Nansen底本实测(十四件42-52cm/宽端7-8cm/厚约1.5cm/指凹槽/全长沟槽/双孔型)逐项对原文通过; 鱼叉重量600g修正只涉施主自购材料计划(fact#363), 页面无800g引用无需改稿
+- 1202晚 gitignore坑: 全局*.jpg禁令的豁免只写了顶层assets/*.jpg, 新建assets/diy/子目录图不进git→worktree构建strict拦5图死链(主工作区磁盘有图所以本地build过, 假绿)→补!site-demo/docs/assets/diy/*.jpg豁免。教训: 新assets子目录必须同步检查gitignore豁免; "本地build过≠worktree过", 部署脚本worktree才是唯一真闸门
