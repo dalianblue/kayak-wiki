@@ -1,6 +1,7 @@
-/* kayakpedia 微信分享卡 (1202): JS-SDK全卡控制 + meta静态层双保险
- * 仅微信内激活(非微信走og meta层); 签名失败静默(meta兜底)
- * imgUrl优先取正文首图, 否则统一封面cover.jpg
+/* kayakpedia 微信分享卡 (1202, v7): JS-SDK全卡 + 旧接口双挂兜底 + meta静态层
+ * 仅微信内激活(非微信走og meta层); 失败回传wx-log.php(诊断), 成功静默
+ * imgUrl=正文jpg/png首图(微信缩略图不支持webp), 无图页用logo-share.jpg
+ * 旧接口双挂兜底: 部分安卓/鸿蒙微信新接口注册不生效(1103 FAQ同型根因实锚fact#298)
  */
 function beacon(obj) {
     obj.url = location.href.split('#')[0];
@@ -24,14 +25,10 @@ function beacon(obj) {
           timestamp: d.timestamp,
           nonceStr: d.nonceStr,
           signature: d.signature,
-          jsApiList: ['updateAppMessageShareData', 'updateTimelineShareData']
+          jsApiList: ['updateAppMessageShareData', 'updateTimelineShareData',
+                      'onMenuShareAppMessage', 'onMenuShareTimeline']
         });
         wx.ready(function () {
-          wx.checkJsApi({
-            jsApiList: ['updateAppMessageShareData', 'updateTimelineShareData'],
-            success: function (r) { beacon({ ok: 'checkJsApi:' + JSON.stringify(r.checkResult) }); },
-            fail: function (r) { beacon({ err: 'checkJsApi fail:' + JSON.stringify(r) }); }
-          });
           var img = document.querySelector('.md-content img[src$=".jpg"], .md-content img[src$=".jpeg"], .md-content img[src$=".png"], article img[src$=".jpg"], article img[src$=".png"]');
           var imgUrl = 'https://kayakpedia.cn/assets/logo-share.jpg';
           if (img && img.getAttribute('src')) {
@@ -46,25 +43,23 @@ function beacon(obj) {
             link: link,
             imgUrl: imgUrl
           };
+          // 新接口(1.6): 失败回传诊断, 成功静默
           wx.updateAppMessageShareData({
             title: shareData.title,
             desc: shareData.desc,
             link: shareData.link,
             imgUrl: shareData.imgUrl,
-            success: function (res) { beacon({ ok: 'appshare:success' }); },
-            fail: function (res) { beacon({ err: 'appshare:fail:' + ((res && res.errMsg) || JSON.stringify(res) || '') }); },
-            cancel: function () { beacon({ ok: 'appshare:cancel' }); }
+            fail: function (res) { beacon({ err: 'appshare:fail:' + ((res && res.errMsg) || '') }); }
           });
           wx.updateTimelineShareData({
             title: title, link: link, imgUrl: imgUrl,
-            success: function (res) { beacon({ ok: 'timeline:success' }); },
-            fail: function (res) { beacon({ err: 'timeline:fail:' + ((res && res.errMsg) || JSON.stringify(res) || '') }); }
+            fail: function (res) { beacon({ err: 'timeline:fail:' + ((res && res.errMsg) || '') }); }
           });
-          beacon({ ok: 'ready' });
-          beacon({ ok: 'P1|' + title + '|' + (descMeta && descMeta.content || '').slice(0, 60) });
-          beacon({ ok: 'P2|' + link + '|' + imgUrl });
+          // 旧接口双挂兜底(注册不生效的客户端由旧接口接管)
+          if (wx.onMenuShareAppMessage) wx.onMenuShareAppMessage(shareData);
+          if (wx.onMenuShareTimeline) wx.onMenuShareTimeline({ title: title, link: link, imgUrl: imgUrl });
         });
-        wx.error(function (e) { beacon({ err: (e && e.errMsg) || 'wx.error' }); });
+        wx.error(function (e) { beacon({ err: 'config:' + ((e && e.errMsg) || '') }); });
       })
       .catch(function () { beacon({ err: 'fetch fail' }); });
   };

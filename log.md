@@ -238,3 +238,4 @@
 - 实弹验证: wx-sign.php?url=kayakpedia.cn → ok:true(token/ticket拉取成功=IP白名单在位); evil.com→url not allowed; og:title 首页=站名/内页=页题
 - 待施主: 科室号JS安全域名加kayakpedia.cn(余量4/5)+真机分享测试(域名生效可能需等待)
 - 分享卡图换圆形徽章版logo(施主供图1200x896横幅): 居中裁切896x896→600x600(84KB, vision自检三问过: 徽章完整/文字清晰/无切边); logo.jpg原图替换入库
+- 微信分享卡真机排障闭环(v7收口): 症状=转发面板裸URL纯链接; 排障链=签名端点日志(手机请求ok:true)→设备端beacon探针(wx-log.php回传errMsg)→cache-bust踩出旧JS缓存→checkJsApi双true+appshare/timeline全success→GPT双视角会诊(裁决:success回调≠面板渲染/最小对照页实验/webp缩略图bug)→wxtest对照页实测出卡(机制通)→根因=JS安全域名生效延迟(16:50配置~17:22生效)+首图webp误选; v7收口=旧接口onMenuShareAppMessage/Timeline双挂兜底(fact#298同型根因)+失败才回传(成功静默)+v7 cache-bust; 分享缩略图=施主圆形徽章logo-share.jpg 600x600
