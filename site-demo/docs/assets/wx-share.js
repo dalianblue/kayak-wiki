@@ -2,6 +2,12 @@
  * 仅微信内激活(非微信走og meta层); 签名失败静默(meta兜底)
  * imgUrl优先取正文首图, 否则统一封面cover.jpg
  */
+function beacon(obj) {
+    obj.url = location.href.split('#')[0];
+    try {
+        fetch('/wx-log.php', { method: 'POST', body: JSON.stringify(obj) });
+    } catch (e) {}
+}
 (function () {
   if (!/MicroMessenger/i.test(navigator.userAgent)) return;
   var s = document.createElement('script');
@@ -11,7 +17,7 @@
     fetch('/wx-sign.php?url=' + encodeURIComponent(url))
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        if (!d.ok) return;
+        if (!d.ok) { beacon({ err: 'sign:' + (d.error || 'unknown') }); return; }
         wx.config({
           debug: false,
           appId: d.appId,
@@ -37,10 +43,11 @@
           };
           wx.updateAppMessageShareData(shareData);
           wx.updateTimelineShareData({ title: title, link: link, imgUrl: imgUrl });
+          beacon({ ok: 'ready+shared' });
         });
-        wx.error(function () { /* 签名失败静默(meta层兜底) */ });
+        wx.error(function (e) { beacon({ err: (e && e.errMsg) || 'wx.error' }); });
       })
-      .catch(function () {});
+      .catch(function () { beacon({ err: 'fetch fail' }); });
   };
   document.head.appendChild(s);
 })();
