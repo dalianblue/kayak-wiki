@@ -230,3 +230,4 @@
 - 施主hero改动(svg→jpg, 工作区遗留)单列commit入库——顺带解除auto_deploy自11-14起的脏工作区阻塞
 - 部署管线两坑: ①1130切换后cron仍只更新已301的旧root(kayak), 正式站kayakpedia.cn独立root自1130冻结——auto_deploy补kayakpedia rsync(置于mv前, 防源目录被移走) ②rsync原未安装(runbook cutover口径不可复现, auto_deploy的img回填一直在静默空转)——dnf安装
 - live验证(kayakpedia.cn): "张钰"0 / Material credit 0 / 浙ICP备1 / hero.jpg 1
+- 封面图alt+图注(施主令): alt="2026浪脊嘉年华合影"+图注"封面故事：2026浪脊嘉年华合影，浙江台州大陈岛。"; 构建核验+rsync上线+live curl双断言通过
