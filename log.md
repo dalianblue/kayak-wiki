@@ -231,3 +231,9 @@
 - 部署管线两坑: ①1130切换后cron仍只更新已301的旧root(kayak), 正式站kayakpedia.cn独立root自1130冻结——auto_deploy补kayakpedia rsync(置于mv前, 防源目录被移走) ②rsync原未安装(runbook cutover口径不可复现, auto_deploy的img回填一直在静默空转)——dnf安装
 - live验证(kayakpedia.cn): "张钰"0 / Material credit 0 / 浙ICP备1 / hero.jpg 1
 - 封面图alt+图注(施主令): alt="2026浪脊嘉年华合影"+图注"封面故事：2026浪脊嘉年华合影，浙江台州大陈岛。"; 构建核验+rsync上线+live curl双断言通过
+
+## [2026-12-02] ops | 微信分享卡全站接入(施主令"每个链接都支持分享卡")
+- 三层: ①meta静态层=overrides/main.html注入og/twitter全家桶(og:image=统一封面cover.jpg 1280px/158KB由hero压缩; 首页og:title修正为站名防nav"首页"污染) ②签名端点=docs/wx-sign.php(改编FAQ成熟件+URL白名单只签本域+Referer纵深; 复用科室号appid, 凭证仍在/www/faq_secrets不入git) ③页面JS=assets/wx-share.js(仅微信UA激活, jweixin官方CDN, imgUrl=正文首图else cover, 朋友圈+会话双接口)
+- vhost: kayakpedia.cn.conf加精确匹配php location(最小暴露)+bak-1202备份; rsync 1202装后首次全量走通
+- 实弹验证: wx-sign.php?url=kayakpedia.cn → ok:true(token/ticket拉取成功=IP白名单在位); evil.com→url not allowed; og:title 首页=站名/内页=页题
+- 待施主: 科室号JS安全域名加kayakpedia.cn(余量4/5)+真机分享测试(域名生效可能需等待)

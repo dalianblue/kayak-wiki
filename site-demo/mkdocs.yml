@@ -9,6 +9,7 @@ extra:
 theme:
   name: material
   language: zh
+  custom_dir: overrides
   palette:
     - scheme: default
       primary: deep blue
@@ -26,6 +27,9 @@ plugins:
   - search
   - blog:
       blog_toc: true
+
+extra_javascript:
+  - assets/wx-share.js
 
 markdown_extensions:
   - attr_list

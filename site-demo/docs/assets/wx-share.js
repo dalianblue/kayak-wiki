@@ -1,0 +1,46 @@
+/* kayakpedia 微信分享卡 (1202): JS-SDK全卡控制 + meta静态层双保险
+ * 仅微信内激活(非微信走og meta层); 签名失败静默(meta兜底)
+ * imgUrl优先取正文首图, 否则统一封面cover.jpg
+ */
+(function () {
+  if (!/MicroMessenger/i.test(navigator.userAgent)) return;
+  var s = document.createElement('script');
+  s.src = 'https://res.wx.qq.com/open/js/jweixin-1.6.0.js';
+  s.onload = function () {
+    var url = location.href.split('#')[0];
+    fetch('/wx-sign.php?url=' + encodeURIComponent(url))
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d.ok) return;
+        wx.config({
+          debug: false,
+          appId: d.appId,
+          timestamp: d.timestamp,
+          nonceStr: d.nonceStr,
+          signature: d.signature,
+          jsApiList: ['updateAppMessageShareData', 'updateTimelineShareData']
+        });
+        wx.ready(function () {
+          var img = document.querySelector('.md-content img, article img');
+          var imgUrl = 'https://kayakpedia.cn/assets/cover.jpg';
+          if (img && img.getAttribute('src')) {
+            imgUrl = new URL(img.getAttribute('src'), location.href).href;
+          }
+          var descMeta = document.querySelector('meta[property="og:description"], meta[name="description"]');
+          var link = location.href.split('#')[0];
+          var title = document.title.replace(/ - 皮划艇知识库$/, '') || '皮划艇知识库';
+          var shareData = {
+            title: title,
+            desc: (descMeta && descMeta.content) || '皮划艇历史与经验档案——新手入门、划行日志、船型谱系',
+            link: link,
+            imgUrl: imgUrl
+          };
+          wx.updateAppMessageShareData(shareData);
+          wx.updateTimelineShareData({ title: title, link: link, imgUrl: imgUrl });
+        });
+        wx.error(function () { /* 签名失败静默(meta层兜底) */ });
+      })
+      .catch(function () {});
+  };
+  document.head.appendChild(s);
+})();
