@@ -27,6 +27,11 @@ function beacon(obj) {
           jsApiList: ['updateAppMessageShareData', 'updateTimelineShareData']
         });
         wx.ready(function () {
+          wx.checkJsApi({
+            jsApiList: ['updateAppMessageShareData', 'updateTimelineShareData'],
+            success: function (r) { beacon({ ok: 'checkJsApi:' + JSON.stringify(r.checkResult) }); },
+            fail: function (r) { beacon({ err: 'checkJsApi fail:' + JSON.stringify(r) }); }
+          });
           var img = document.querySelector('.md-content img, article img');
           var imgUrl = 'https://kayakpedia.cn/assets/logo-share.jpg';
           if (img && img.getAttribute('src')) {
@@ -41,9 +46,13 @@ function beacon(obj) {
             link: link,
             imgUrl: imgUrl
           };
-          wx.updateAppMessageShareData(shareData);
-          wx.updateTimelineShareData({ title: title, link: link, imgUrl: imgUrl });
-          beacon({ ok: 'ready+shared' });
+          wx.updateAppMessageShareData(Object.assign({}, shareData), function (res) {
+            beacon({ ok: 'appshare:success' });
+          });
+          wx.updateTimelineShareData({ title: title, link: link, imgUrl: imgUrl }, function (res) {
+            beacon({ ok: 'timeline:success' });
+          });
+          beacon({ ok: 'ready' });
         });
         wx.error(function (e) { beacon({ err: (e && e.errMsg) || 'wx.error' }); });
       })
