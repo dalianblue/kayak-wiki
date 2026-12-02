@@ -22,7 +22,7 @@
         });
         wx.ready(function () {
           var img = document.querySelector('.md-content img, article img');
-          var imgUrl = 'https://kayakpedia.cn/assets/cover.jpg';
+          var imgUrl = 'https://kayakpedia.cn/assets/logo-share.jpg';
           if (img && img.getAttribute('src')) {
             imgUrl = new URL(img.getAttribute('src'), location.href).href;
           }

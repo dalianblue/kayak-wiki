@@ -6,9 +6,9 @@
   <meta property="og:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
   <meta property="og:description" content="{{ page.description | default(config.site_description, true) }}">
   <meta property="og:url" content="{{ page.canonical_url }}">
-  <meta property="og:image" content="https://kayakpedia.cn/assets/cover.jpg">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://kayakpedia.cn/assets/logo-share.jpg">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
   <meta name="twitter:description" content="{{ page.description | default(config.site_description, true) }}">
-  <meta name="twitter:image" content="https://kayakpedia.cn/assets/cover.jpg">
+  <meta name="twitter:image" content="https://kayakpedia.cn/assets/logo-share.jpg">
 {% endblock %}
