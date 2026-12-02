@@ -46,11 +46,19 @@ function beacon(obj) {
             link: link,
             imgUrl: imgUrl
           };
-          wx.updateAppMessageShareData(Object.assign({}, shareData), function (res) {
-            beacon({ ok: 'appshare:success' });
+          wx.updateAppMessageShareData({
+            title: shareData.title,
+            desc: shareData.desc,
+            link: shareData.link,
+            imgUrl: shareData.imgUrl,
+            success: function (res) { beacon({ ok: 'appshare:success' }); },
+            fail: function (res) { beacon({ err: 'appshare:fail:' + ((res && res.errMsg) || JSON.stringify(res) || '') }); },
+            cancel: function () { beacon({ ok: 'appshare:cancel' }); }
           });
-          wx.updateTimelineShareData({ title: title, link: link, imgUrl: imgUrl }, function (res) {
-            beacon({ ok: 'timeline:success' });
+          wx.updateTimelineShareData({
+            title: title, link: link, imgUrl: imgUrl,
+            success: function (res) { beacon({ ok: 'timeline:success' }); },
+            fail: function (res) { beacon({ err: 'timeline:fail:' + ((res && res.errMsg) || JSON.stringify(res) || '') }); }
           });
           beacon({ ok: 'ready' });
         });
