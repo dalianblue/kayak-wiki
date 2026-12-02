@@ -247,3 +247,4 @@
 - 1202实测五坑: ①htpasswd放panel/vhost目录www不可遍历→挪nginx/conf 644 ②php.ini session.save_path=/root/.hermes/cache/scratch www写不了→应用级session_save_path ③proc_open被disable_functions禁→队列+root worker ④root跑git翻转工作树属主→worker末尾无条件chown www ⑤publish成功停main→快照误commit到main被reset扔掉→worker开头强制checkout draft
 - selfcheck七路造坏: 401/认证CSRF/无CSRF 403/穿越拒绝/staging保存/staging发布400政策拒 = 全PASS; publish真弹e2e(about.md加行→push→还原→再push)验证通过
 - 凭据: editor用户, 密码/root/.kayak-admin-auth(600); 本地仓/root/workspace/kayak-editor(不推GitHub, 施主1202定调)
+- 1202晚 nav标签治理: 澎逸羽船去括注(署名留页内); "Blog"两处根因=插件区块名(嵌套nav写法修)+插件索引页H1(docs/blog/index.md本尊改); kayakpedia vhost缓存分级 HTML 1h→5min/css·js 7d(hash文件名)/图片1h(同名可替换)——编辑闭环改动≤5分钟可见, 免"手机看旧页"误判
