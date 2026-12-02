@@ -61,6 +61,8 @@ function beacon(obj) {
             fail: function (res) { beacon({ err: 'timeline:fail:' + ((res && res.errMsg) || JSON.stringify(res) || '') }); }
           });
           beacon({ ok: 'ready' });
+          beacon({ ok: 'P1|' + title + '|' + (descMeta && descMeta.content || '').slice(0, 60) });
+          beacon({ ok: 'P2|' + link + '|' + imgUrl });
         });
         wx.error(function (e) { beacon({ err: (e && e.errMsg) || 'wx.error' }); });
       })
