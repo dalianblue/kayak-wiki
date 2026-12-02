@@ -133,6 +133,4 @@ contested: true
 
 - [滚法入门](../greenland/roll-list.md) · [格陵兰专栏](../greenland/index.md) · [演变路线](index.md)
 
-## 来源
-
 [^1]: [Wikipedia: Kayak](https://en.wikipedia.org/wiki/Kayak)

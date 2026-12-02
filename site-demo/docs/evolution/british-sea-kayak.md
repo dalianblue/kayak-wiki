@@ -115,7 +115,5 @@ British Norway Expedition** 发展的远征艇；设计中亦有 Valley 的 Barr
 - [演变路线](index.md)：③ 站在时间轴上的位置
 - [格陵兰专栏](../greenland/index.md)：被英式艇"翻译"过去的母港
 
-## 来源
-
 [^1]: [Wikipedia: Sea kayak](https://en.wikipedia.org/wiki/Sea_kayak)
 [^2]: [Wikipedia: Kayak](https://en.wikipedia.org/wiki/Kayak)
