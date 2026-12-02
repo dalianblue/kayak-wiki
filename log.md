@@ -239,3 +239,11 @@
 - 待施主: 科室号JS安全域名加kayakpedia.cn(余量4/5)+真机分享测试(域名生效可能需等待)
 - 分享卡图换圆形徽章版logo(施主供图1200x896横幅): 居中裁切896x896→600x600(84KB, vision自检三问过: 徽章完整/文字清晰/无切边); logo.jpg原图替换入库
 - 微信分享卡真机排障闭环(v7收口): 症状=转发面板裸URL纯链接; 排障链=签名端点日志(手机请求ok:true)→设备端beacon探针(wx-log.php回传errMsg)→cache-bust踩出旧JS缓存→checkJsApi双true+appshare/timeline全success→GPT双视角会诊(裁决:success回调≠面板渲染/最小对照页实验/webp缩略图bug)→wxtest对照页实测出卡(机制通)→根因=JS安全域名生效延迟(16:50配置~17:22生效)+首图webp误选; v7收口=旧接口onMenuShareAppMessage/Timeline双挂兜底(fact#298同型根因)+失败才回传(成功静默)+v7 cache-bust; 分享缩略图=施主圆形徽章logo-share.jpg 600x600
+
+## 2026-12-02 kayak-editor V2编辑后台上线(fxmlab.top/kayak-admin/)
+- 架构: git单源轻后台(不引MySQL)。web-PHP(www)零git调用——本机php.ini禁proc_open且session.save_path指向hermes scratch(www不可写), 应用级改session路径+git操作全部走队列
+- 链路: api.php(白名单resolve_page允许新建+CSRF+base-sha冲突fail-closed) → /www/kayak-editor-logs/queue/*.json → root侧worker(publish_worker.py每分钟): draft强制归位→脏树快照→(publish)root写文件+快照+rebase main+ff合并+push→回draft→chown www归位
+- 部署: auto_deploy.sh v2(deployed-SHA标记+flock+正式站原子mv+旧版轮换), cron */5
+- 1202实测五坑: ①htpasswd放panel/vhost目录www不可遍历→挪nginx/conf 644 ②php.ini session.save_path=/root/.hermes/cache/scratch www写不了→应用级session_save_path ③proc_open被disable_functions禁→队列+root worker ④root跑git翻转工作树属主→worker末尾无条件chown www ⑤publish成功停main→快照误commit到main被reset扔掉→worker开头强制checkout draft
+- selfcheck七路造坏: 401/认证CSRF/无CSRF 403/穿越拒绝/staging保存/staging发布400政策拒 = 全PASS; publish真弹e2e(about.md加行→push→还原→再push)验证通过
+- 凭据: editor用户, 密码/root/.kayak-admin-auth(600); 本地仓/root/workspace/kayak-editor(不推GitHub, 施主1202定调)
