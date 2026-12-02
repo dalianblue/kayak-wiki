@@ -27,3 +27,5 @@ raw/rights/
 !site-demo/docs/build/**/img2/*.webp
 # Tier A公版书图版例外(1115): 溯源闸门证据本体, 单张<=200KB级, CI/worktree完整性需要
 !raw/books/**/images/*
+.deployed_sha
+.deploy.lock
