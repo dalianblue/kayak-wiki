@@ -223,3 +223,10 @@
 - §一加DPLA双孔型板形图(方孔=接口家族旁证, 与施主实物判别互证); §四尺寸表加"同框比例旁证"行(板长≈镖长1/4弱, 照片观察口径)+同框图; 来源分层补"一手实物影像"行; sources补PROVENANCE
 - 镖头特写p3/p5留姊妹页《投掷镖》后续更新; 审稿口径(v1.1 confidence/contested)延续
 - 预览7页4图4注全齐(文本断言核验)
+
+## [2026-12-02] ops | footer隐私化+部署管线修复(施主令)
+- footer: copyright去实名(留© 2026+备案号链接, 法定保留)+extra.generator: false关"Made with Material for MkDocs"; RESURRECT备案名称改昵称口径(管局登记实名以备案系统为准)
+- 全仓源文件"张钰"清零(mkdocs.yml+RESURRECT.md两处); 构建产物grep=0
+- 施主hero改动(svg→jpg, 工作区遗留)单列commit入库——顺带解除auto_deploy自11-14起的脏工作区阻塞
+- 部署管线两坑: ①1130切换后cron仍只更新已301的旧root(kayak), 正式站kayakpedia.cn独立root自1130冻结——auto_deploy补kayakpedia rsync(置于mv前, 防源目录被移走) ②rsync原未安装(runbook cutover口径不可复现, auto_deploy的img回填一直在静默空转)——dnf安装
+- live验证(kayakpedia.cn): "张钰"0 / Material credit 0 / 浙ICP备1 / hero.jpg 1

@@ -21,12 +21,17 @@ git worktree add --force "$WT" origin/main --detach 2>/dev/null || git worktree 
 cd "$WT/site-demo" || { LOG "worktree site-demo缺失"; exit 1; }
 mkdocs build --strict || { LOG "构建失败(--strict), 保持旧版上线"; cd "$REPO" && git worktree remove --force "$WT"; exit 1; }
 
+# 1130后正式站=kayakpedia.cn(独立root, runbook rsync口径; 1202加——此前cron只更新已301的旧root, 正式站冻结在1130)
+# 注意: 必须在下面两个mv之前执行(mv会把worktree的site目录移走, 源就没了)
+rsync -a --delete "$WT/site-demo/site/" /www/wwwroot/kayakpedia/ || { LOG "kayakpedia rsync失败"; cd "$REPO" && git worktree remove --force "$WT"; exit 1; }
+
 # 原子换目录: 旧版→backup(单份轮换), 新版→上线 (deny红线友好: 无rm -rf)
 STAMP=$(date +%m%d%H%M)
 mv /www/wwwroot/kayak "/www/wwwroot/kayak_bak_$STAMP"
 mv "$WT/site-demo/site" "/www/wwwroot/kayak"
 # gitignored转载书图片回填(worktree里没有, 主工作树有)
 rsync -a /root/workspace/kayak-wiki/site-demo/docs/build/handbuild/img/ /www/wwwroot/kayak/build/handbuild/img/ 2>/dev/null || true
+rsync -a /root/workspace/kayak-wiki/site-demo/docs/build/handbuild/img/ /www/wwwroot/kayakpedia/build/handbuild/img/ 2>/dev/null || true
 cd "$REPO" && git worktree remove --force "$WT"
 git merge --ff-only origin/main --quiet 2>/dev/null   # 本地快进, 防同提交反复重建
 # 只保留最近一份backup
