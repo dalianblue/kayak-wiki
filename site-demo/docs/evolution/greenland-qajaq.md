@@ -32,14 +32,14 @@ contested: true
 
 - 北极蒙皮艇传统可追溯至**数千年前**。"约四千年"是通俗资料常用的概数——它不是经考古直接
   证明的统一起源时间，皮划艇的发明年代至今难考。
-  ^[https://en.wikipedia.org/wiki/Kayak]^[pipeline/reviews/kayak-gpt-1114.md]
+  [^1]
 - 现存最早的一批实物藏于慕尼黑**五大洲博物馆**（Museum Fünf Kontinente，2014 年前的旧名
   "州立民族学博物馆"）。"1577 年"来自馆藏的**来源/入藏记录**，不是测年得出的制造年代；
   "世界最老"的比较取决于各家断代口径。
-  ^[https://en.wikipedia.org/wiki/Kayak]^[pipeline/reviews/kayak-gpt-1114.md]
+  [^1]
 - 词名上，qajaq 是**格陵兰语里皮划艇的通名**，与其他因纽特/尤皮克语言同源。"男人的船 /
   猎人的船"是常见的功能性解读，不是已证实的词源拆解——先记住它是猎具就够了。
-  ^[pipeline/reviews/kayak-gpt-1114.md]
+  
 
 ## 量身建造：尺寸出自身体
 
@@ -54,13 +54,13 @@ contested: true
 | 深 | 立拳 + 拇指 | ~18 cm |
 
 \*示例值只是部分艇型/教学方案的概略。馆藏历史艇在长宽深与艏艉形态上地域差异显著，
-"深"的测量位置各资料不一，别和舱圈高度混用。^[pipeline/reviews/kayak-gpt-1114.md]
+"深"的测量位置各资料不一，别和舱圈高度混用。
 
 另有一条并列口径：纪录片《Kayak》（1987，阿拉斯加州立博物馆，Zimmerly/Heath 讲解）记
 某社区"长度=两个半臂展、宽度=肘到小指尖"——与上表"臂展×3"并非同一体系。两条经验法并存
 本身就是最好的证据：**量尺法因地区与讲述者而异，没有唯一标准答案**。
 （[影片逐句译注](kayak-1987-transcript.md) t=481，原话自带"该特定社区"限定。
-^[raw/sources/alaska-film/]）
+）
 
 合身真正影响什么？**显著的膝/腿/髋接触改善控艇与力量传递，并降低部分滚法的难度。**
 注意措辞——它不是"不合身必然滚不起来"的物理定律。滚法体系见[滚法入门](../greenland/roll-list.md)；
@@ -75,7 +75,7 @@ contested: true
 2. **策略层**：寒冷水域里，**避免离艇、用滚转或同伴协助恢复**是核心生存策略。民族志记载中
    不少猎人水性有限，落水后的冷休克与失温窗口极短；滚转熟练度因人因地而异，
    扶艇借力的同伴救援同样见于记载。
-   ^[https://en.wikipedia.org/wiki/Kayak]^[pipeline/reviews/kayak-gpt-1114.md]
+   [^1]
 
 现代尼龙/氯丁橡胶防浪裙继承了"艇口密封"这一层——但**给不了 tuilik 的全身与头部防护**，
 两者不是等价替代。
@@ -86,19 +86,19 @@ contested: true
 
 - **猎什么**：以海豹为主；部分地区涉及鲸类（大型鲸猎常配合敞口大艇与集体协作）与内陆
   水域的驯鹿——后者不是典型海上皮艇活动。
-  ^[https://en.wikipedia.org/wiki/Kayak]^[pipeline/reviews/kayak-gpt-1114.md]
+  [^1]
 - **用什么造**：格陵兰大部分沿海缺乏适用造船木材，**漂流木是框架主材**（骨/角补特定构件，
   历史后期进口木材渐入）；蒙皮以海豹皮为主。注意："蒙皮技术造不了大船"是个伪命题——
   载多人货物的 **umiak** 就是反例。
-  ^[pipeline/reviews/kayak-gpt-1114.md]
+  
   （手搓书第1章"鲸鱼皮、水獭皮包骨架"按研究通口径修正为海豹皮为主，留档备查。
-  ^[raw/books/hand-build-kayak/第1章-设计因素对于皮划艇性能的影响.md]）
+  ）
 - **为什么安静**：低噪声是蒙皮艇的实际优势之一（定性经验，非测量结论）。今天仍有格陵兰
-  猎人以 qajaq 实猎。^[https://en.wikipedia.org/wiki/Kayak]^[pipeline/reviews/kayak-gpt-1114.md]
+  猎人以 qajaq 实猎。[^1]
 
 手搓书第1章还给出一条环境-设计因果链：北冰洋的材料与环境约束决定了小体积、单人、
 机动安静的船型，猎人以划技补稳定性，换速度与灵活——可作**该书作者的比较解释**参考。
-^[raw/books/hand-build-kayak/第1章-设计因素对于皮划艇性能的影响.md]
+
 
 ## 船头即辨识线索
 
@@ -108,7 +108,7 @@ contested: true
 
 三个边界记牢：西格陵兰内部变化很大（典型轮廓≠全境身份证）；当代艇型高度融合（风格溯源
 只剩大体线索）；分叉艏也非阿留申独有（邻近阿拉斯加艇传统中亦见相近形态）。
-^[https://en.wikipedia.org/wiki/Kayak]^[pipeline/reviews/kayak-gpt-1114.md]
+[^1]
 （手搓书第1章"格陵兰岛上的阿留申人"系表述粗疏——阿留申人（Unangan/Unangas）世居阿留申
 群岛及阿拉斯加半岛部分区域；格陵兰居民是因纽特人（卡拉利特 Kalaallit，东/北格陵兰另有
 地方群体）。）
@@ -120,7 +120,7 @@ contested: true
 竞技化保存——它是复兴的**核心推动力量之一**，但不是唯一源头：博物馆研究、民族志、
 欧美建造者与划手交流皆有参与，部分活动早于 1984 年。今天全球的 Greenland Style 复兴
 （GP桨、蒙皮自造、滚法研习）与这场运动深度交织。见[演变路线](index.md)第五站。
-^[https://en.wikipedia.org/wiki/Kayak]^[pipeline/reviews/kayak-gpt-1114.md]
+[^1]
 
 ## 本页三条原则（小结）
 
@@ -133,6 +133,6 @@ contested: true
 
 - [滚法入门](../greenland/roll-list.md) · [格陵兰专栏](../greenland/index.md) · [演变路线](index.md)
 
----
-*争议与修订记录：v3（2026-11-14）按 Claude/Anthropic 文档风格重排（开篇导读+每节路线句+
-小结原则），事实内容与 v2 一致（GPT-6.1-sol 审阅口径不变）。v1/v2 存 git 历史。*
+## 来源
+
+[^1]: [Wikipedia: Kayak](https://en.wikipedia.org/wiki/Kayak)

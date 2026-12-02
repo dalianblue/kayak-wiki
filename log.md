@@ -248,3 +248,4 @@
 - selfcheck七路造坏: 401/认证CSRF/无CSRF 403/穿越拒绝/staging保存/staging发布400政策拒 = 全PASS; publish真弹e2e(about.md加行→push→还原→再push)验证通过
 - 凭据: editor用户, 密码/root/.kayak-admin-auth(600); 本地仓/root/workspace/kayak-editor(不推GitHub, 施主1202定调)
 - 1202晚 nav标签治理: 澎逸羽船去括注(署名留页内); "Blog"两处根因=插件区块名(嵌套nav写法修)+插件索引页H1(docs/blog/index.md本尊改); kayakpedia vhost缓存分级 HTML 1h→5min/css·js 7d(hash文件名)/图片1h(同名可替换)——编辑闭环改动≤5分钟可见, 免"手机看旧页"误判
+- 1202晚 evolution两页显示层清理(施主令): ①^[pipeline/...]内部审稿指针20处删除(留frontmatter sources元数据, 不渲染) ②"争议与修订记录"节删除(git历史留档) ③^[https://...]裸引用→正规脚注(去重编号+页尾"来源"节) ④^[raw/...]内部路径指针3处删除。教训: 批量文本清理禁全局空格折叠(曾压平缩进+把raw/books内部路径误转脚注链接→strict拦下, 回滚重做v2)
