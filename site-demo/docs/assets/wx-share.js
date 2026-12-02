@@ -32,7 +32,7 @@ function beacon(obj) {
             success: function (r) { beacon({ ok: 'checkJsApi:' + JSON.stringify(r.checkResult) }); },
             fail: function (r) { beacon({ err: 'checkJsApi fail:' + JSON.stringify(r) }); }
           });
-          var img = document.querySelector('.md-content img, article img');
+          var img = document.querySelector('.md-content img[src$=".jpg"], .md-content img[src$=".jpeg"], .md-content img[src$=".png"], article img[src$=".jpg"], article img[src$=".png"]');
           var imgUrl = 'https://kayakpedia.cn/assets/logo-share.jpg';
           if (img && img.getAttribute('src')) {
             imgUrl = new URL(img.getAttribute('src'), location.href).href;

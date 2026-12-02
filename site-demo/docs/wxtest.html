@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微信分享卡对照实验页</title>
+</head>
+<body style="font-family:-apple-system,sans-serif;padding:24px;line-height:1.6;">
+<h2>微信分享卡对照实验页</h2>
+<p>本页注册<strong>固定分享数据</strong>：标题=测试卡片KAYAKPEDIA / 图=logo / 描述=最小参数对照（无任何动态逻辑）。</p>
+<p>请在微信内操作：等2秒 → 右上角「⋯」→「转发给朋友」→ 选文件传输助手，<strong>观察确认面板是否出现卡片预览</strong>。</p>
+<p>同时请用另一台手机（安卓/iOS普通微信）打开本页做同样操作——两台对比可定位是"账号/域名层降级"还是"鸿蒙客户端差异"。</p>
+<script src="https://res.wx.qq.com/open/js/jweixin-1.6.0.js"></script>
+<script>
+function beacon(o){o.url=location.href.split('#')[0];try{fetch('/wx-log.php',{method:'POST',body:JSON.stringify(o)});}catch(e){}}
+fetch('/wx-sign.php?url='+encodeURIComponent(location.href.split('#')[0]))
+ .then(function(r){return r.json();})
+ .then(function(d){
+   if(!d.ok){beacon({err:'wxtest sign:'+ (d.error||'')});return;}
+   wx.config({debug:false,appId:d.appId,timestamp:d.timestamp,nonceStr:d.nonceStr,signature:d.signature,
+     jsApiList:['updateAppMessageShareData','updateTimelineShareData']});
+   wx.ready(function(){
+     wx.updateAppMessageShareData({
+       title:'测试卡片KAYAKPEDIA',
+       desc:'wxtest最小参数对照',
+       link:'https://kayakpedia.cn/wxtest.html',
+       imgUrl:'https://kayakpedia.cn/assets/logo-share.jpg',
+       success:function(){beacon({ok:'wxtest appshare success'});},
+       fail:function(r){beacon({err:'wxtest appshare fail:'+((r&&r.errMsg)||'')});}
+     });
+     wx.updateTimelineShareData({
+       title:'测试卡片KAYAKPEDIA',
+       link:'https://kayakpedia.cn/wxtest.html',
+       imgUrl:'https://kayakpedia.cn/assets/logo-share.jpg',
+       success:function(){beacon({ok:'wxtest timeline success'});},
+       fail:function(r){beacon({err:'wxtest timeline fail:'+((r&&r.errMsg)||'')});}
+     });
+     beacon({ok:'wxtest ready'});
+   });
+   wx.error(function(e){beacon({err:'wxtest config:'+(e&&e.errMsg||'')});});
+ })
+ .catch(function(){beacon({err:'wxtest fetch fail'});});
+</script>
+</body>
+</html>
