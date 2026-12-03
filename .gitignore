@@ -18,6 +18,9 @@ __pycache__/
 !site-demo/docs/assets/*.webp
 !site-demo/docs/assets/diy/*.jpg
 !site-demo/docs/assets/aleut/*.jpg
+!site-demo/docs/assets/hunting/*.jpg
+!site-demo/docs/assets/thule/*.jpg
+!site-demo/docs/assets/thule/*.png
 site-demo/site/
 site-demo/.venv/
 
