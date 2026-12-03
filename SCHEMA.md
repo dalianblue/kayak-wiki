@@ -40,6 +40,7 @@ tags: [翻滚, 安全救援]    # 只能取自下方词表
 sources: [raw/books/<书slug>.md]
 confidence: high|medium|low
 contested: false         # 多书分歧=true，并在 contradictions 互指
+reviewed: 主编人工审阅 YYYY-MM-DD   # 可选；主编真机/通读审阅后由后台开关标记（AI生成页默认不标——未经主编审阅不得打此标；授权收录原文（handbuild/澎逸）不适用本字段）
 contradictions: []
 ---
 ```
