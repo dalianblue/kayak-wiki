@@ -1,0 +1,22 @@
+/* hero 叠层: 合影+底部渐变遮罩+标语 (1203 首页hero叠层, 借鉴浪脊站的层次感; 人物头部保持清晰, 遮罩只在下方) */
+.hero-stack { position: relative; margin: 0 0 0.6rem; }
+.hero-stack img { width: 100%; display: block; border-radius: 4px; }
+.hero-stack .hero-overlay {
+  position: absolute; inset: auto 0 0 0;
+  padding: 3.4rem 1.4rem 1.1rem;
+  background: linear-gradient(to top, rgba(10, 14, 20, 0.80), rgba(10, 14, 20, 0.30) 55%, transparent);
+  border-radius: 0 0 4px 4px;
+}
+.hero-stack .hero-slogan {
+  margin: 0; color: #fff; font-weight: 600; letter-spacing: 0.02em;
+  font-size: clamp(1.05rem, 2.6vw, 1.5rem);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+}
+.hero-stack .hero-sub {
+  margin: 0.3rem 0 0; color: rgba(255, 255, 255, 0.85);
+  font-size: clamp(0.8rem, 1.6vw, 0.95rem); letter-spacing: 0.14em;
+}
+/* 暗色模式: 遮罩略加深保证标语对比 */
+[data-md-color-scheme="slate"] .hero-stack .hero-overlay {
+  background: linear-gradient(to top, rgba(8, 10, 14, 0.88), rgba(8, 10, 14, 0.38) 55%, transparent);
+}
