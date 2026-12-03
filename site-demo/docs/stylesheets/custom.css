@@ -20,3 +20,31 @@
 [data-md-color-scheme="slate"] .hero-stack .hero-overlay {
   background: linear-gradient(to top, rgba(8, 10, 14, 0.88), rgba(8, 10, 14, 0.38) 55%, transparent);
 }
+
+/* 首页三入口卡片: 语义色条+浅底, 修"白色细边框视觉不明显"(1203施主反馈); 三色对应三条路径——海蓝=认识海洋舟/木褐=建造/冰青=格陵兰 */
+.md-typeset .grid.cards > ul { gap: 0.6rem; }
+.md-typeset .grid.cards > ul > li {
+  border: none;
+  border-left: 4px solid var(--card-accent, #2f6f8f);
+  background: var(--card-bg, #eef4f8);
+  border-radius: 6px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.10);
+}
+.md-typeset .grid.cards > ul > li:nth-child(1) { --card-accent: #2f6f8f; --card-bg: #eef4f8; }
+.md-typeset .grid.cards > ul > li:nth-child(1) strong { color: #275d79; }
+.md-typeset .grid.cards > ul > li:nth-child(2) { --card-accent: #8a6d3b; --card-bg: #f7f3ec; }
+.md-typeset .grid.cards > ul > li:nth-child(2) strong { color: #6e5528; }
+.md-typeset .grid.cards > ul > li:nth-child(3) { --card-accent: #3d7a72; --card-bg: #ecf3f2; }
+.md-typeset .grid.cards > ul > li:nth-child(3) strong { color: #2e635b; }
+/* 暗色模式: 深底+亮化accent, 浅色底不进暗色 */
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li { background: #1e242c; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(1) { --card-accent: #5b93ac; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(1) strong { color: #8cb6ca; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(2) { --card-accent: #b39a67; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(2) strong { color: #cfb88c; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(3) { --card-accent: #5ea79d; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(3) strong { color: #85c0b8; }
