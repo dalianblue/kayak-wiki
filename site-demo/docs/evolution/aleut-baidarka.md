@@ -189,12 +189,7 @@ contested: true
 
 *Photo: Bob Shaver, backpackingtechnology.com — [Building an Aleut Kayak](https://www.backpackingtechnology.com/blog/2018/10/29/building-an-aleut-kayak)*
 
-**素材**：Bob Shaver（backpackingtechnology.com）2018 年发布的《Building an Aleut Kayak》
-建造全记录（发布年份依博客页；具体建造年份以原文/照片说明为准）。
-**授权口径**：作者书面授权（2026-11-13）——非商业使用、逐张署名
-"Photo: Bob Shaver, backpackingtechnology.com"+原文回链、整页上线前经作者审阅。
-照片已依授权入位（非商业、逐张署名+回链原文）；依授权条款"整页送作者审"，
-本页上线时已同步送作者审阅。台账：RIGHTS.yaml，凭证见本地 raw/rights/（不进 git）。
+**素材**：Bob Shaver（backpackingtechnology.com）2018 年发布的《Building an Aleut Kayak》建造全记录，图片使用已获作者授权。
 
 ## 延伸
 
