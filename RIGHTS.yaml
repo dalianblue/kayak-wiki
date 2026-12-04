@@ -588,3 +588,4 @@ photos:
     ingested: 2026-12-04
     evidence: ['施主whisper-large-v3-turbo自行转写518段(剔除48静音幻觉)', 'B站页面元数据', '站内考证(演变页⑤⑤b+qajaqusa.org)']
     notes: 译注页(evolution/modern-greenland-kayaking-full.md)=施主转写+AI辅助初译待施主终审(页头已注明); 科普页(evolution/modern-greenland-kayaking.md)=自写综述; 与1987影片页姊妹篇
+    # 1204补: 格陵兰语(Kalaallisut)原声段站长拍板忽略不作听译; 英文段以线上初译版为准

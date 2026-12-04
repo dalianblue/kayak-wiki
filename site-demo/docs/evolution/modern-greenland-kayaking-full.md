@@ -22,7 +22,7 @@ contested: false
 > 记录格陵兰复兴约二十年后的生态:西西缪特全国冠军赛、绳操、马利基亚克·帕迪利亚、1998年访美连接、德尔马瓦静修营、SSTIKS、Qajaq USA与DIY建艇。
 > **B站搬运**:[BV1a44y1w7Mm](https://www.bilibili.com/video/BV1a44y1w7Mm/)(本页时间戳链接跳转至此;UP主"被风吹过的Jiakai")。
 > **转写**:站长以 whisper-large-v3-turbo 自行转写(518段, 剔除静音幻觉后401段);**中译**:AI辅助初译, **待站长终审**——格陵兰语原声段转写不可靠, 已标注;人名地名多处据转写音译(存疑处随文标注)。
-> **(2026-12-04 上线为初译版;终审后更新本注)**
+> **(2026-12-04 上线为初译版。格陵兰语(Kalaallisut)原声段经站长 1204 拍板忽略,不作听译,已以占位标注;英文段落如有误译欢迎指正。)**
 
 <div class="video-embed" id="kayak-video-box">
   <iframe src="https://player.bilibili.com/player.html?bvid=BV1a44y1w7Mm&page=1&high_quality=1&danmaku=0&autoplay=0" scrolling="no" frameborder="no" allowfullscreen="true" allow="encrypted-media; fullscreen; picture-in-picture"></iframe>
