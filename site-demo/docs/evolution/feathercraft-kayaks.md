@@ -10,7 +10,7 @@ sources:
   - Doug Simpson《The Seas & Us》中译稿(站长提供, 44章; 译权待确认——站内仅作事实锚与短引, RIGHTS: seas-and-us-zh)
   - fullmoon.blogspot.com 2007 Doug Simpson 访谈 / Paddling Magazine 2020
   - raw/sources/feathercraft/PROVENANCE.md(图源与许可链)
-rights: own            # 仅指本站自写综述的原创表达; blog配图3张=Simpson授权使用(1204确认); 引文与中译版权=Doug Simpson及译者, 不随本站授权
+rights: own            # 自写综述与《The Seas & Us》中译表达=站长; blog配图3张=Simpson授权使用(1204确认); 原书英文内容©Doug Simpson, 引文保持短引
 license: CC BY-SA 4.0  # 仅适用于本站有权授权的原创表达; 第三方引文及译文除外
 confidence: medium
 contested: true        # 首售年份1981(官网)vs1982(2007访谈)两源并存; 量产完成年份待核
@@ -18,7 +18,7 @@ contested: true        # 首售年份1981(官网)vs1982(2007访谈)两源并存;
 
 # Feathercraft:把船背在背上的四十年
 
-> 本文是[演变路线](index.md)②站与[Klepper 百年船厂](klepper-folding-kayaks.md)的姊妹篇:Klepper 代表欧洲折叠艇的百年工业传统,Feathercraft 代表北美西海岸的四十年新传统。史源:官方页(our-story/assembly/hull/kayak-models,公司口径)、创始人 Doug Simpson 的自述(2007 年访谈与《The Seas & Us》中译稿——站长提供,译权待确认(引文保持短引);配图3张经 Simpson 授权使用(站长 1204 转达))、《Paddling Magazine》2020 年回顾。本站原创正文采用 CC BY-SA 4.0;第三方引文及译文不包含在本站授权范围内,权利归相应权利人。
+> 本文是[演变路线](index.md)②站与[Klepper 百年船厂](klepper-folding-kayaks.md)的姊妹篇:Klepper 代表欧洲折叠艇的百年工业传统,Feathercraft 代表北美西海岸的四十年新传统。史源:官方页(our-story/assembly/hull/kayak-models,公司口径)、创始人 Doug Simpson 的自述(2007 年访谈与《The Seas & Us》中译稿——站长亲译(中译表达归本站;原书英文内容©Doug Simpson);配图3张经 Simpson 授权使用(站长 1204 转达))、《Paddling Magazine》2020 年回顾。本站原创正文采用 CC BY-SA 4.0;第三方引文及译文不包含在本站授权范围内,权利归相应权利人。
 
 ## 七岁时,邻居的两条旧艇
 
