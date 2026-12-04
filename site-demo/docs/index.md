@@ -2,11 +2,10 @@
 
 <div class="hero-stack">
   <img src="assets/hero.jpg" alt="2026浪脊嘉年华合影，浙江台州大陈岛">
-  <div class="hero-overlay">
-    <p class="hero-slogan">认识一条艇，也认识它从哪里来。</p>
-    <p class="hero-sub">历史与经验档案 · 为失去而建</p>
-  </div>
 </div>
+
+<p class="hero-slogan">认识一条艇，也认识它从哪里来。</p>
+<p class="hero-sub">历史与经验档案 · 为失去而建</p>
 
 *封面故事：2026浪脊嘉年华合影，浙江台州大陈岛。（摄影：沈海松）*
 
