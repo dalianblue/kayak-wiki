@@ -11,7 +11,7 @@
 | 站 | 年代 | 代表船型 | 关键技术 | 来源 / 详页入口 |
 |---|---|---|---|---|
 | ① 格陵兰狩猎艇 | 起源难考；16世纪已有藏品记录 | qajaq（海豹皮木框） | 狩猎滚法体系、量体裁衣 | 《Eastern Arctic Kayaks》Heath & Arima 2004；[详页](greenland-qajaq.md) |
-| ② 欧洲折叠艇 | 1907起（Klepper商业化） | Klepper 折叠艇 | 便携化、军用与远征 | 《Alone at Sea》Lindemann 1958 |
+| ② 欧洲折叠艇 | 1907起（Klepper商业化） | Klepper 折叠艇 | 便携化、军用与远征 | 《Alone at Sea》Lindemann 1958；专题：[Klepper 百年船厂](klepper-folding-kayaks.md) / [Feathercraft 四十年](feathercraft-kayaks.md) |
 | ③ 英国海划革命 | 1970s | Anas Acuta / Nordkapp | 远征级海划艇设计路线 | [英式海划革命详页](british-sea-kayak.md) |
 | ④ 现代艇型分化 | 1970s起（塑料艇先例，1980s扩展） | 塑料/复合量产艇 | 量产与品类细分 | 澎逸说明书（CC）/市售艇 |
 | ⑤ 格陵兰复兴 | 1984起（协会组织节点） | 传统工艺重建 | Qaannat Kattuffiat、滚法竞技化 | Qajaq USA / 格陵兰冠军赛 |
