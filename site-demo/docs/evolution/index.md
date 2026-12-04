@@ -56,7 +56,7 @@ Heurich 做出早期可用的折叠艇，1907 年起 Johann Klepper 将其商业
 远征叙事也同步升级：Franz Römer 1928 年驾六米余的改装折叠艇挂帆横渡大西洋约五千公里（通常被认为是首位乘皮划艇横渡大西洋者；续程中失踪）；Oskar Speck 1932–1939 年从德国划到澳洲，航程
 按澳大利亚国家海事博物馆口径约五万公里（另一口径记二万余公里，存疑并列）；1956 年
 Hannes Lindemann 又完成一次乘折叠艇的单人横渡（其 1958 年著作《Alone at Sea》记述此行）。
-整条线的详账在[英式海划革命](british-sea-kayak.md)的前半页。
+整条线的详账在[英式海划革命](british-sea-kayak.md)的前半页。这条生产线一个多世纪的完整企业史(Klepper),与北美西海岸的四十年新传统(Feathercraft),各有一篇专题:[Klepper:折叠艇的百年船厂](klepper-folding-kayaks.md) / [Feathercraft:把船背在背上的四十年](feathercraft-kayaks.md)。
 
 ## ③ 英国海划革命：远征级海划艇设计路线
 

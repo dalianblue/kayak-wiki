@@ -92,6 +92,7 @@ Aerius 系列是 Klepper 对自己的重新发明,也是整个折叠艇行当的
 
 ## 延伸阅读
 
+- [Feathercraft:把船背在背上的四十年](feathercraft-kayaks.md)——北美西海岸的四十年新传统(本站的对照样本)
 - [英式海划革命](british-sea-kayak.md)——折叠艇远征叙事(Römer/Speck/Lindemann)的完整详账
 - [演变路线](index.md)②站——折叠艇在皮划艇技术演变中的位置
 - [澎逸羽船](../build/pengyi/index.md)——同一原理的当代中国案例
