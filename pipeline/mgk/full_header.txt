@@ -1,0 +1,31 @@
+---
+title: "《现代格陵兰皮划艇运动》影片译注——逐句中译全文"
+created: 2026-12-04
+updated: 2026-12-04
+type: entity
+tags: [历史存档, 格陵兰, 复兴运动]
+sources:
+  - pipeline/mgk/translations_all.json (站长whisper转写→AI辅助初译)
+  - B站 BV1a44y1w7Mm (搬运源)
+rights: own            # 中译与转写=站长劳动产物(whisper转写+AI辅助初译, 待站长终审); 影像与原叙事版权=原制片方(2008, uncleared)
+license: CC BY-SA 4.0  # 译文部分随本站
+confidence: medium
+contested: false
+---
+
+# 《现代格陵兰皮划艇运动》影片译注——逐句中译全文
+
+> **本文是逐句中译底本**:科普解读版见 [现代格陵兰皮划艇](modern-greenland-kayaking.md);姊妹篇(复兴初期的技艺本体)见 [《Kayak》(1987)影片译注](kayak-1987-transcript-full.md)。
+>
+> **影片**:《Modern Greenland Kayaking》,2008年出品,68分钟(转写与片头信息;版权方待考,uncleared)。
+> 记录格陵兰复兴约二十年后的生态:西西缪特全国冠军赛、绳操、马利基亚克·帕迪利亚、1998年访美连接、德尔马瓦静修营、SSTIKS、Qajaq USA与DIY建艇。
+> **B站搬运**:[BV1a44y1w7Mm](https://www.bilibili.com/video/BV1a44y1w7Mm/)(本页时间戳链接跳转至此;UP主"被风吹过的Jiakai")。
+> **转写**:站长以 whisper-large-v3-turbo 自行转写(518段, 剔除静音幻觉后401段);**中译**:AI辅助初译, **待站长终审**——格陵兰语原声段转写不可靠, 已标注;人名地名多处据转写音译(存疑处随文标注)。
+> **(2026-12-04 上线为初译版;终审后更新本注)**
+
+<div class="video-embed" id="kayak-video-box">
+  <iframe src="https://player.bilibili.com/player.html?bvid=BV1a44y1w7Mm&page=1&high_quality=1&danmaku=0&autoplay=0" scrolling="no" frameborder="no" allowfullscreen="true" allow="encrypted-media; fullscreen; picture-in-picture"></iframe>
+</div>
+
+<p class="video-hint">🎬 播放器已内嵌——点击下方任何一句译文,视频自动跳到对应画面。</p>
+

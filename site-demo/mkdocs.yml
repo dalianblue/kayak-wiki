@@ -30,7 +30,7 @@ plugins:
 
 extra_javascript:
   - assets/wx-share.js?v=8
-  - assets/transcript-player.js?v=2
+  - assets/transcript-player.js?v=3
 extra_css:
   - stylesheets/custom.css?v=3
 
@@ -49,6 +49,8 @@ nav:
       - 格陵兰 qajaq: evolution/greenland-qajaq.md
       - 阿留申 iqyax: evolution/aleut-baidarka.md
       - Alutiiq 猎帽: evolution/alutiiq-hunting-hats.md
+      - 现代格陵兰皮划艇: evolution/modern-greenland-kayaking.md
+      - 现代格陵兰(译注): evolution/modern-greenland-kayaking-full.md
       - 英式海划革命: evolution/british-sea-kayak.md
       - 皮划艇五千年（科普）: evolution/kayak-1987-transcript.md
       - 《Kayak》影片逐句中译: evolution/kayak-1987-transcript-full.md

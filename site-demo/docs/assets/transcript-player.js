@@ -1,7 +1,6 @@
-/* transcript-player.js — 1987影片译注页专用: 站内B站播放器+译文时间戳联动
- * (1204施主拍板A增强版; 版权口径不变=iframe引用B站搬运, 影像本体仍不转载)
- * 依赖: 页面存在 #kayak-video iframe; 渐进增强——JS失效时译文链接保持跳B站原页
- * 样式自注入, 不依赖 custom.css(避免全站css bump)
+/* transcript-player.js — 影片译注页通用版(1204重构): 站内B站播放器+译文时间戳联动
+ * v3: 多片支持——从页面 iframe src 提取 bvid, 译文链接按同 bvid 匹配(1987页/现代格陵兰页共用)
+ * 版权口径不变=iframe引用B站搬运, 影像本体仍不转载; 渐进增强, JS失效时译文链接跳B站原页
  */
 (function () {
   function injectStyle() {
@@ -16,20 +15,23 @@
     document.head.appendChild(st);
   }
   function init() {
-    var frame = document.getElementById('kayak-video');
+    var frame = document.querySelector('.video-embed iframe');
     if (!frame) return;
+    var m = (frame.getAttribute('src') || '').match(/bvid=([A-Za-z0-9]+)/);
+    if (!m) return;
+    var bvid = m[1];
     injectStyle();
-    var base = 'https://player.bilibili.com/player.html?bvid=BV1rM4y1Y734&page=1&high_quality=1&danmaku=0';
-    document.querySelectorAll('.md-content a[href*="bilibili.com/video/BV1rM4y1Y734"], article a[href*="bilibili.com/video/BV1rM4y1Y734"]')
+    var base = 'https://player.bilibili.com/player.html?bvid=' + bvid + '&page=1&high_quality=1&danmaku=0';
+    document.querySelectorAll('.md-content a[href*="bilibili.com/video/' + bvid + '"], article a[href*="bilibili.com/video/' + bvid + '"]')
       .forEach(function (a) {
-        var m = a.href.match(/[?&]t=(\d+)/);
-        if (!m) return;  // 无时间戳(搬运主页)→保持跳转, 不做块化
+        var t = a.href.match(/[?&]t=(\d+)/);
+        if (!t) return;  // 无时间戳(搬运主页)→保持跳转, 不做块化
         a.classList.add('tline');
-        var sec = parseInt(m[1], 10);
+        var sec = parseInt(t[1], 10);
         a.dataset.ts = Math.floor(sec / 60) + ':' + ('0' + (sec % 60)).slice(-2);
         a.addEventListener('click', function (ev) {
           ev.preventDefault();
-          frame.src = base + '&autoplay=1&t=' + m[1];
+          frame.src = base + '&autoplay=1&t=' + t[1];
           frame.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
       });

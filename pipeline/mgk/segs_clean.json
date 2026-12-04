@@ -1,0 +1,2408 @@
+[
+ {
+  "sec": 30,
+  "ts": "00:00:30",
+  "en": "Hey, I'm not a snake.",
+  "end": 30
+ },
+ {
+  "sec": 42,
+  "ts": "00:00:42",
+  "en": "I'm not a snake.",
+  "end": 42
+ },
+ {
+  "sec": 45,
+  "ts": "00:00:45",
+  "en": "She's a snake. I'm not a snake.",
+  "end": 47
+ },
+ {
+  "sec": 64,
+  "ts": "00:01:04",
+  "en": "Ah, it's worth it too!",
+  "end": 64
+ },
+ {
+  "sec": 108,
+  "ts": "00:01:48",
+  "en": "Welcome to modern Greenland kayaking.",
+  "end": 108
+ },
+ {
+  "sec": 125,
+  "ts": "00:02:05",
+  "en": "I wouldn't recommend trying that maneuver at home.",
+  "end": 125
+ },
+ {
+  "sec": 128,
+  "ts": "00:02:08",
+  "en": "Even with five of your friends pulling, it's possible to get hurt or damage your gear.",
+  "end": 128
+ },
+ {
+  "sec": 133,
+  "ts": "00:02:13",
+  "en": "Making a living hunting by kayak was a dangerous occupation.",
+  "end": 133
+ },
+ {
+  "sec": 137,
+  "ts": "00:02:17",
+  "en": "Nowadays, we use kayaks mainly for recreation,",
+  "end": 137
+ },
+ {
+  "sec": 140,
+  "ts": "00:02:20",
+  "en": "usually with a paddle that looks something like this, or perhaps like this.",
+  "end": 140
+ },
+ {
+  "sec": 146,
+  "ts": "00:02:26",
+  "en": "But originally, kayak paddles looked more like this.",
+  "end": 146
+ },
+ {
+  "sec": 150,
+  "ts": "00:02:30",
+  "en": "That's not because it's hard to carve wood into a wider curved blade,",
+  "end": 150
+ },
+ {
+  "sec": 155,
+  "ts": "00:02:35",
+  "en": "but because centuries of development and refinement in a sea kayak environment",
+  "end": 155
+ },
+ {
+  "sec": 159,
+  "ts": "00:02:39",
+  "en": "perfected this paddle design and the techniques to go with it.",
+  "end": 159
+ },
+ {
+  "sec": 163,
+  "ts": "00:02:43",
+  "en": "Fortunately, those techniques haven't been lost.",
+  "end": 163
+ },
+ {
+  "sec": 166,
+  "ts": "00:02:46",
+  "en": "My mother's father was fisherman and hunter with the kayak in 1920s.",
+  "end": 166
+ },
+ {
+  "sec": 172,
+  "ts": "00:02:52",
+  "en": "My uncle, he was a big hunter anyway, he died in hunting.",
+  "end": 172
+ },
+ {
+  "sec": 181,
+  "ts": "00:03:01",
+  "en": "In the middle of the 50s, the kayak was being changed by engine boats.",
+  "end": 181
+ },
+ {
+  "sec": 187,
+  "ts": "00:03:07",
+  "en": "After a couple of decades, someone started to think, this is going to disappear.",
+  "end": 187
+ },
+ {
+  "sec": 194,
+  "ts": "00:03:14",
+  "en": "We have to, while we still can, pass forward to younger people.",
+  "end": 194
+ },
+ {
+  "sec": 200,
+  "ts": "00:03:20",
+  "en": "There was the awareness that if they didn't do something soon, that whole part of their culture would be lost.",
+  "end": 200
+ },
+ {
+  "sec": 208,
+  "ts": "00:03:28",
+  "en": "lost. And so from that came the Greenland kayak club and the beginnings of a national competition",
+  "end": 208
+ },
+ {
+  "sec": 217,
+  "ts": "00:03:37",
+  "en": "and a national training camp.",
+  "end": 217
+ },
+ {
+  "sec": 221,
+  "ts": "00:03:41",
+  "en": "It was started in the middle of the 80s to protect the cultural heritage of the Greenland",
+  "end": 221
+ },
+ {
+  "sec": 232,
+  "ts": "00:03:52",
+  "en": "kayak style and maintain the skills of kayaking with the skin of frame kayak.",
+  "end": 232
+ },
+ {
+  "sec": 239,
+  "ts": "00:03:59",
+  "en": "Well what gets me excited about kayaking is not specifically areas of dogma but rather",
+  "end": 239
+ },
+ {
+  "sec": 245,
+  "ts": "00:04:05",
+  "en": "the cross-pollination of ideas, getting ideas from one discipline to another and there's",
+  "end": 245
+ },
+ {
+  "sec": 250,
+  "ts": "00:04:10",
+  "en": "an extraordinarily huge amount of information that we can still learn from the Greenlanders.",
+  "end": 250
+ },
+ {
+  "sec": 256,
+  "ts": "00:04:16",
+  "en": "The older generation of kayak hunters, especially one man named Manessa Mateusin, managed to",
+  "end": 256
+ },
+ {
+  "sec": 261,
+  "ts": "00:04:21",
+  "en": "rekindle interest in kayaks among younger Greenlanders before it was too",
+  "end": 261
+ },
+ {
+  "sec": 265,
+  "ts": "00:04:25",
+  "en": "late. If that hadn't happened, we in the US would probably still be guessing it",
+  "end": 265
+ },
+ {
+  "sec": 270,
+  "ts": "00:04:30",
+  "en": "the best way to paddle and roll with a Greenland paddle and some of the",
+  "end": 270
+ },
+ {
+  "sec": 274,
+  "ts": "00:04:34",
+  "en": "advanced techniques we probably never would have conceived of let alone figure",
+  "end": 274
+ },
+ {
+  "sec": 278,
+  "ts": "00:04:38",
+  "en": "out how to actually do. I would say that Greenland totally appeals to me in terms",
+  "end": 278
+ },
+ {
+  "sec": 283,
+  "ts": "00:04:43",
+  "en": "of the style of equipment because of the cost, the simplicity, the light weight",
+  "end": 283
+ },
+ {
+  "sec": 289,
+  "ts": "00:04:49",
+  "en": "and then ultimately in paddling if you're going to do any long distance I",
+  "end": 289
+ },
+ {
+  "sec": 292,
+  "ts": "00:04:52",
+  "en": "really like the fact that you can go a lot further and you seem I mean it seems",
+  "end": 292
+ },
+ {
+  "sec": 297,
+  "ts": "00:04:57",
+  "en": "to me that I can go just as quickly as I can with the European style. It was easy",
+  "end": 297
+ },
+ {
+  "sec": 301,
+  "ts": "00:05:01",
+  "en": "it was affordable it's comfortable for me got into the whole rolling thing as",
+  "end": 301
+ },
+ {
+  "sec": 307,
+  "ts": "00:05:07",
+  "en": "just you know an extension of what it was all about. Of all the Arctic cultures",
+  "end": 307
+ },
+ {
+  "sec": 313,
+  "ts": "00:05:13",
+  "en": "that use kayaks the Greenlanders advanced rolling to the highest degree we know of.",
+  "end": 313
+ },
+ {
+  "sec": 316,
+  "ts": "00:05:16",
+  "en": "For them it was a matter of survival. If they capsized and lost the paddle or got",
+  "end": 316
+ },
+ {
+  "sec": 322,
+  "ts": "00:05:22",
+  "en": "their hands tangled in the harpoon line or broke an arm, they had to get back up",
+  "end": 322
+ },
+ {
+  "sec": 326,
+  "ts": "00:05:26",
+  "en": "without coming out of the kayak. But what a lot of these seal hunters from",
+  "end": 326
+ },
+ {
+  "sec": 330,
+  "ts": "00:05:30",
+  "en": "hundreds of years ago figured out, as many of us have today, is that rolling a",
+  "end": 330
+ },
+ {
+  "sec": 335,
+  "ts": "00:05:35",
+  "en": "kayak is a lot of fun. And the more ways you know how to roll, the more fun you",
+  "end": 335
+ },
+ {
+  "sec": 339,
+  "ts": "00:05:39",
+  "en": "can have. One of the main advantages of a Greenland paddle is there's never any",
+  "end": 339
+ },
+ {
+  "sec": 343,
+  "ts": "00:05:43",
+  "en": "confusion as to how it's oriented underwater. Whether you're holding just the loom or the",
+  "end": 343
+ },
+ {
+  "sec": 349,
+  "ts": "00:05:49",
+  "en": "blade, there's never any question as to which direction that the blades are facing.",
+  "end": 349
+ },
+ {
+  "sec": 354,
+  "ts": "00:05:54",
+  "en": "You know it's in the kinetic paddling. It's always the same way because you might",
+  "end": 354
+ },
+ {
+  "sec": 361,
+  "ts": "00:06:01",
+  "en": "check this way, even if you're blind.",
+  "end": 361
+ },
+ {
+  "sec": 364,
+  "ts": "00:06:04",
+  "en": "I originally learned how to surf with a Euroblade and sometimes after being may-tagged in the",
+  "end": 364
+ },
+ {
+  "sec": 368,
+  "ts": "00:06:08",
+  "en": "surf I'd actually have to reach forward to feel where the feather blade was facing.",
+  "end": 368
+ },
+ {
+  "sec": 373,
+  "ts": "00:06:13",
+  "en": "With practice you can mitigate that but in use the Greenland paddle it's never an issue",
+  "end": 373
+ },
+ {
+  "sec": 377,
+  "ts": "00:06:17",
+  "en": "because to roll with these you're extending the blade you're holding it in your hand and",
+  "end": 377
+ },
+ {
+  "sec": 382,
+  "ts": "00:06:22",
+  "en": "it's very easy to tell the orientation of the blade.",
+  "end": 382
+ },
+ {
+  "sec": 385,
+  "ts": "00:06:25",
+  "en": "It seems like the Greenland style paddle is really for me.",
+  "end": 385
+ },
+ {
+  "sec": 390,
+  "ts": "00:06:30",
+  "en": "It feels really good too. I just love the feel.",
+  "end": 390
+ },
+ {
+  "sec": 394,
+  "ts": "00:06:34",
+  "en": "Oh man, an edge sweep. It's like, oh gosh.",
+  "end": 394
+ },
+ {
+  "sec": 399,
+  "ts": "00:06:39",
+  "en": "Did you know that there was this many people outside of Greenland",
+  "end": 399
+ },
+ {
+  "sec": 403,
+  "ts": "00:06:43",
+  "en": "that were interested in Greenland kayaks?",
+  "end": 403
+ },
+ {
+  "sec": 406,
+  "ts": "00:06:46",
+  "en": "I was actually surprised that it was more than I had expected.",
+  "end": 406
+ },
+ {
+  "sec": 413,
+  "ts": "00:06:53",
+  "en": "Can't really talk about traditional kayaking in the U.S.",
+  "end": 413
+ },
+ {
+  "sec": 416,
+  "ts": "00:06:56",
+  "en": "without the name Maligyak Padilla coming up sooner or later.",
+  "end": 416
+ },
+ {
+  "sec": 419,
+  "ts": "00:06:59",
+  "en": "Maligiak Padilla is a young kayaker from Greenland who won the national kayaking championship",
+  "end": 419
+ },
+ {
+  "sec": 425,
+  "ts": "00:07:05",
+  "en": "there for several years running. John Heath, a well-known kayak historian, brought Maligiak to Seattle several years ago",
+  "end": 427
+ },
+ {
+  "sec": 432,
+  "ts": "00:07:12",
+  "en": "when I had the chance to meet Maligiak and see him perform.",
+  "end": 432
+ },
+ {
+  "sec": 436,
+  "ts": "00:07:16",
+  "en": "I'd been paddling Greenland kayaks for quite some time by then, but Maligiak opened my",
+  "end": 436
+ },
+ {
+  "sec": 440,
+  "ts": "00:07:20",
+  "en": "eyes to a lot of the possibilities that I hadn't even considered doing aboard a Greenland",
+  "end": 440
+ },
+ {
+  "sec": 445,
+  "ts": "00:07:25",
+  "en": "kayak. This night we have the inaugural symphonic inauguration",
+  "end": 446
+ },
+ {
+  "sec": 450,
+  "ts": "00:07:30",
+  "en": "that will be held in the village of Yalzá, in the Casa de la Cultura.",
+  "end": 450
+ },
+ {
+  "sec": 456,
+  "ts": "00:07:36",
+  "en": "My name is Ander, I come from the Basque Country, I like Greenland Padre",
+  "end": 456
+ },
+ {
+  "sec": 461,
+  "ts": "00:07:41",
+  "en": "and I think it's the most beautiful form of moving over the water.",
+  "end": 461
+ },
+ {
+  "sec": 467,
+  "ts": "00:07:47",
+  "en": "I think it's the more natural way of paddling.",
+  "end": 467
+ },
+ {
+  "sec": 596,
+  "ts": "00:09:56",
+  "en": "People in his family got the back broken from the pool from big seals.",
+  "end": 596
+ },
+ {
+  "sec": 605,
+  "ts": "00:10:05",
+  "en": "Several of his family died because of that.",
+  "end": 605
+ },
+ {
+  "sec": 616,
+  "ts": "00:10:16",
+  "en": "This is called Alnariyagat Danok.",
+  "end": 616
+ },
+ {
+  "sec": 619,
+  "ts": "00:10:19",
+  "en": "That means playing ropes. It was used for maintaining flexibility, condition and muscle mass during winter time when you had no option for paddling or rolling.",
+  "end": 621
+ },
+ {
+  "sec": 633,
+  "ts": "00:10:33",
+  "en": "At the same time the audience got a lot of entertainment from that.",
+  "end": 633
+ },
+ {
+  "sec": 651,
+  "ts": "00:10:51",
+  "en": "My name is Hakola Dimple, I'm coming from Germany near Kassel and I'm starting with Greenland",
+  "end": 651
+ },
+ {
+  "sec": 664,
+  "ts": "00:11:04",
+  "en": "paddling about 1989 and I visited to Greenland at 19... 10 years later and I like it.",
+  "end": 664
+ },
+ {
+  "sec": 674,
+  "ts": "00:11:14",
+  "en": "My name is Gitte, I'm from Copenhagen, Denmark and I'm here in Spain to learn all the Greenlandic techniques.",
+  "end": 674
+ },
+ {
+  "sec": 683,
+  "ts": "00:11:23",
+  "en": "My name is Christophe Kleiss, I'm a French guy and I've been battling and building Greenland boats and by the car for about 10 years.",
+  "end": 683
+ },
+ {
+  "sec": 692,
+  "ts": "00:11:32",
+  "en": "I have fun with these boats first because they are things of beauty and then because they are fun to battle and roll.",
+  "end": 692
+ },
+ {
+  "sec": 698,
+  "ts": "00:11:38",
+  "en": "I know many Queenslanders didn't know how to make kayakers.",
+  "end": 698
+ },
+ {
+  "sec": 709,
+  "ts": "00:11:49",
+  "en": "I know they began more and more all the world making.",
+  "end": 709
+ },
+ {
+  "sec": 716,
+  "ts": "00:11:56",
+  "en": "My name is Chris Cunningham. In 1989 I was asked to be the editor of Sea Kayaker magazine",
+  "end": 717
+ },
+ {
+  "sec": 722,
+  "ts": "00:12:02",
+  "en": "and shifted a lot of my attention to building sea kayaks.",
+  "end": 722
+ },
+ {
+  "sec": 726,
+  "ts": "00:12:06",
+  "en": "I wrote an article on building a replica of a skin-on-frame Greenland kayak that was very popular",
+  "end": 726
+ },
+ {
+  "sec": 732,
+  "ts": "00:12:12",
+  "en": "and then followed that up with writing a book on the topic called Greenland Kayak, a manual for its construction and use.",
+  "end": 732
+ },
+ {
+  "sec": 739,
+  "ts": "00:12:19",
+  "en": "The Greenland kayak is a traditional kayak made up of a lot of pieces of wood, lashings and pegs.",
+  "end": 739
+ },
+ {
+  "sec": 745,
+  "ts": "00:12:25",
+  "en": "The design of the Greenland kayak is fairly low to the water, so it doesn't have a lot of windage,",
+  "end": 745
+ },
+ {
+  "sec": 751,
+  "ts": "00:12:31",
+  "en": "and you'll find that these boats are very, very capable in rough conditions.",
+  "end": 751
+ },
+ {
+  "sec": 755,
+  "ts": "00:12:35",
+  "en": "The advantage of building your own kayak, aside from getting to learn a bit about some woodworking",
+  "end": 755
+ },
+ {
+  "sec": 760,
+  "ts": "00:12:40",
+  "en": "and the pride of having your own boat, is that you can get a boat that's custom fit to you.",
+  "end": 760
+ },
+ {
+  "sec": 764,
+  "ts": "00:12:44",
+  "en": "Building your own sea kayak is actually quite economical.",
+  "end": 764
+ },
+ {
+  "sec": 768,
+  "ts": "00:12:48",
+  "en": "If you want to get on the water for a couple of hundred bucks, it's a great way to go.",
+  "end": 768
+ },
+ {
+  "sec": 772,
+  "ts": "00:12:52",
+  "en": "The materials run about sixty, seventy dollars for lumber, and the skin and the coating might",
+  "end": 772
+ },
+ {
+  "sec": 779,
+  "ts": "00:12:59",
+  "en": "run about a hundred and twenty on top of that.",
+  "end": 779
+ },
+ {
+  "sec": 782,
+  "ts": "00:13:02",
+  "en": "The project doesn't take an inordinate amount of time.",
+  "end": 782
+ },
+ {
+  "sec": 785,
+  "ts": "00:13:05",
+  "en": "I was teaching classes in different places around the world and I could get students",
+  "end": 785
+ },
+ {
+  "sec": 791,
+  "ts": "00:13:11",
+  "en": "who had no woodworking experience at all through the entire process in a week.",
+  "end": 791
+ },
+ {
+  "sec": 795,
+  "ts": "00:13:15",
+  "en": "And that's working fairly long days. But if you're working just weekends and evenings, you'd be able to finish up in a month, a month",
+  "end": 797
+ },
+ {
+  "sec": 801,
+  "ts": "00:13:21",
+  "en": "and a half without too much trouble. It doesn't take a lot of tools to build a Greenland kayak.",
+  "end": 803
+ },
+ {
+  "sec": 806,
+  "ts": "00:13:26",
+  "en": "It's helpful to have a table saw to mill out all the parts.",
+  "end": 806
+ },
+ {
+  "sec": 809,
+  "ts": "00:13:29",
+  "en": "But beyond that, having an electric drill, a couple of planes, and a few files will get",
+  "end": 809
+ },
+ {
+  "sec": 815,
+  "ts": "00:13:35",
+  "en": "you through most of the process. When I first started looking into instructions for building Greenland kayaks, I read a book",
+  "end": 817
+ },
+ {
+  "sec": 823,
+  "ts": "00:13:43",
+  "en": "by Hussie Petersen of Greenland, and it was a documentation of how the Greenlanders built",
+  "end": 823
+ },
+ {
+  "sec": 829,
+  "ts": "00:13:49",
+  "en": "boats. And when they came to discussing how the ribs were bent, the builders were very silent on",
+  "end": 830
+ },
+ {
+  "sec": 835,
+  "ts": "00:13:55",
+  "en": "that. There were a lot of trade secrets on that. So that's a step in the process that still has a bit of mystery for a lot of people.",
+  "end": 837
+ },
+ {
+  "sec": 842,
+  "ts": "00:14:02",
+  "en": "Steam bending is really a lot of fun to do. You get wood wet, put it in a steam box and cook it up until it's at boiling temperature.",
+  "end": 844
+ },
+ {
+  "sec": 850,
+  "ts": "00:14:10",
+  "en": "The wood fibers are then very pliable so that the wood can be bent around a surprisingly",
+  "end": 850
+ },
+ {
+  "sec": 854,
+  "ts": "00:14:14",
+  "en": "tight radius. So you can bend by hand and by eye, which is the way the original Greenlanders did it,",
+  "end": 856
+ },
+ {
+  "sec": 862,
+  "ts": "00:14:22",
+  "en": "but you can also make jigs to make that job a lot easier and a lot faster.",
+  "end": 862
+ },
+ {
+  "sec": 866,
+  "ts": "00:14:26",
+  "en": "There's a kind of a false presentation and a sense, I guess, that Greenland boats are all built this sort of certain way.",
+  "end": 866
+ },
+ {
+  "sec": 875,
+  "ts": "00:14:35",
+  "en": "And when you get into the drawings, nothing is farther from the truth.",
+  "end": 875
+ },
+ {
+  "sec": 878,
+  "ts": "00:14:38",
+  "en": "Things are nailed together, they're lashed together, they're stuck together.",
+  "end": 878
+ },
+ {
+  "sec": 884,
+  "ts": "00:14:44",
+  "en": "Things happen in so many different exciting ways.",
+  "end": 884
+ },
+ {
+  "sec": 887,
+  "ts": "00:14:47",
+  "en": "People may think of them as primitive boats, but actually they're quite fast and quite capable of taking on a lot of rough water.",
+  "end": 887
+ },
+ {
+  "sec": 895,
+  "ts": "00:14:55",
+  "en": "After I had built this boat, I met a lot of people online through the different forums on building boats.",
+  "end": 895
+ },
+ {
+  "sec": 902,
+  "ts": "00:15:02",
+  "en": "And they all said, hey, you should come to this event.",
+  "end": 902
+ },
+ {
+  "sec": 905,
+  "ts": "00:15:05",
+  "en": "It's called STICS, the South Sound Traditional Inuit Kayak Symposium.",
+  "end": 905
+ },
+ {
+  "sec": 910,
+  "ts": "00:15:10",
+  "en": "Okay, what's that? I'd like to welcome everybody to STICS, the fourth annual STICS, South Sound Traditional Inuit Kayak Symposium.",
+  "end": 912
+ },
+ {
+  "sec": 920,
+  "ts": "00:15:20",
+  "en": "So on the schedule for the afternoon, of course rolling demo, we'll see if we use the full hour.",
+  "end": 920
+ },
+ {
+  "sec": 927,
+  "ts": "00:15:27",
+  "en": "And then 2.30 to 4.30 is the next instructional session.",
+  "end": 927
+ },
+ {
+  "sec": 933,
+  "ts": "00:15:33",
+  "en": "And then 4.30 to 5.30 is games and race.",
+  "end": 933
+ },
+ {
+  "sec": 937,
+  "ts": "00:15:37",
+  "en": "So that's what's on tap for the afternoon.",
+  "end": 937
+ },
+ {
+  "sec": 950,
+  "ts": "00:15:50",
+  "en": "As I said, the trick is you want to practice it and you don't fake it the first time.",
+  "end": 950
+ },
+ {
+  "sec": 956,
+  "ts": "00:15:56",
+  "en": "You just switch it to the other hand and it will pull you up.",
+  "end": 956
+ },
+ {
+  "sec": 960,
+  "ts": "00:16:00",
+  "en": "It was an all Greenland event and kind of our first introduction to Greenland paddles,",
+  "end": 960
+ },
+ {
+  "sec": 982,
+  "ts": "00:16:22",
+  "en": "our first introduction to skin on frame boats.",
+  "end": 982
+ },
+ {
+  "sec": 986,
+  "ts": "00:16:26",
+  "en": "And we went there with the two of us and our daughter and just kind of really something",
+  "end": 986
+ },
+ {
+  "sec": 991,
+  "ts": "00:16:31",
+  "en": "about it really hit us. I think part of it is the crowd was a really kind of interesting mix of people.",
+  "end": 992
+ },
+ {
+  "sec": 1000,
+  "ts": "00:16:40",
+  "en": "I mean I kind of like the whole do it yourself kind of ethic of building and just a real",
+  "end": 1000
+ },
+ {
+  "sec": 1006,
+  "ts": "00:16:46",
+  "en": "fun atmosphere and we've been involved with it since. I've been an instructor with STICS for since 2004.",
+  "end": 1008
+ },
+ {
+  "sec": 1014,
+  "ts": "00:16:54",
+  "en": "been symposiums kind of now all over all over the country and paddling all over",
+  "end": 1014
+ },
+ {
+  "sec": 1019,
+  "ts": "00:16:59",
+  "en": "the world now. Now I'll hold the plane at a shallow angle cut to this line right",
+  "end": 1019
+ },
+ {
+  "sec": 1026,
+  "ts": "00:17:06",
+  "en": "right here so I'm watching that line closer you get to the line smaller",
+  "end": 1026
+ },
+ {
+  "sec": 1033,
+  "ts": "00:17:13",
+  "en": "mistakes you want to make. So rough cut it and then set it to a fine cut. This is about an eighth of an inch and that's about a quarter of an inch.",
+  "end": 1033
+ },
+ {
+  "sec": 1042,
+  "ts": "00:17:22",
+  "en": "Now, if you make this thinner, then when you grip it for rolling, it'll hurt.",
+  "end": 1042
+ },
+ {
+  "sec": 1049,
+  "ts": "00:17:29",
+  "en": "It'll cut you. Right? If you make it thicker, it's a real comfortable grip for rolling, but for paddling, you don't",
+  "end": 1051
+ },
+ {
+  "sec": 1056,
+  "ts": "00:17:36",
+  "en": "get the power and the light out. And I really like the economy of the Greenland style, having had a husband who built a cedar",
+  "end": 1058
+ },
+ {
+  "sec": 1063,
+  "ts": "00:17:43",
+  "en": "strip which took 300 hours when he decided, I'm going to build a skin-on frame, and by",
+  "end": 1063
+ },
+ {
+  "sec": 1068,
+  "ts": "00:17:48",
+  "en": "By comparison, it was 30 to 40 hours, and even less for children's boats.",
+  "end": 1068
+ },
+ {
+  "sec": 1072,
+  "ts": "00:17:52",
+  "en": "To me, that was really appealing because it was less time away from the family.",
+  "end": 1072
+ },
+ {
+  "sec": 1077,
+  "ts": "00:17:57",
+  "en": "And it even got better because our daughter got involved with building the kayaks.",
+  "end": 1077
+ },
+ {
+  "sec": 1080,
+  "ts": "00:18:00",
+  "en": "What's really exciting is, you know, the group that we originally started in with were all around our age,",
+  "end": 1080
+ },
+ {
+  "sec": 1088,
+  "ts": "00:18:08",
+  "en": "some a little older, some a little younger, but not a real broad band.",
+  "end": 1088
+ },
+ {
+  "sec": 1091,
+  "ts": "00:18:11",
+  "en": "But through that, we all, almost everybody had kids, some of them very, very young, up through kind of teens.",
+  "end": 1091
+ },
+ {
+  "sec": 1098,
+  "ts": "00:18:18",
+  "en": "My dad showed us the ropes after he went to a kayak symposium on the Hood Canal.",
+  "end": 1098
+ },
+ {
+  "sec": 1105,
+  "ts": "00:18:25",
+  "en": "And he brought them back and we set them up and we caught on really fast.",
+  "end": 1105
+ },
+ {
+  "sec": 1110,
+  "ts": "00:18:30",
+  "en": "And it's really, really fun.",
+  "end": 1110
+ },
+ {
+  "sec": 1113,
+  "ts": "00:18:33",
+  "en": "A lot of these kids coming in with greater flexibility, less fear,",
+  "end": 1113
+ },
+ {
+  "sec": 1118,
+  "ts": "00:18:38",
+  "en": "greater strength to weight ratios, they're able to pull things off so much faster",
+  "end": 1118
+ },
+ {
+  "sec": 1123,
+  "ts": "00:18:43",
+  "en": "and with so much more finesse that the bar of what's achievable is just being pushed completely off the charts now.",
+  "end": 1123
+ },
+ {
+  "sec": 1131,
+  "ts": "00:18:51",
+  "en": "And it's really pretty exciting to work with our daughter and I work with a lot of kids on these techniques.",
+  "end": 1131
+ },
+ {
+  "sec": 1138,
+  "ts": "00:18:58",
+  "en": "And it's really just exciting to see them grow and then continue to push us farther and farther as boat builders",
+  "end": 1138
+ },
+ {
+  "sec": 1146,
+  "ts": "00:19:06",
+  "en": "or as paddle makers or as instructors to constantly come up with new ways to keep ahead of them",
+  "end": 1146
+ },
+ {
+  "sec": 1154,
+  "ts": "00:19:14",
+  "en": "so they learn new skills, whether it's in the water or off the water, ropes, whatever they are.",
+  "end": 1154
+ },
+ {
+  "sec": 1160,
+  "ts": "00:19:20",
+  "en": "I'd just like to give you all a special thanks because it's really an honor to be here, to",
+  "end": 1160
+ },
+ {
+  "sec": 1182,
+  "ts": "00:19:42",
+  "en": "be invited and see all you being interested in the green and kayaking.",
+  "end": 1182
+ },
+ {
+  "sec": 1187,
+  "ts": "00:19:47",
+  "en": "Very thrilling.",
+  "end": 1187
+ },
+ {
+  "sec": 1190,
+  "ts": "00:19:50",
+  "en": "There are several traditional paddling events like sticks that have sprung up across North America.",
+  "end": 1190
+ },
+ {
+  "sec": 1197,
+  "ts": "00:19:57",
+  "en": "They all stem from the largest, longest running and historically most important event in the U.S., the Delmarva Paddlers Retreat.",
+  "end": 1197
+ },
+ {
+  "sec": 1206,
+  "ts": "00:20:06",
+  "en": "If anybody needs a spare paddle, there's a lot of water coming in.",
+  "end": 1206
+ },
+ {
+  "sec": 1212,
+  "ts": "00:20:12",
+  "en": "So the Rolling Rodeo is sort of an inspiration.",
+  "end": 1212
+ },
+ {
+  "sec": 1218,
+  "ts": "00:20:18",
+  "en": "It's an inspiration to everybody. You'll see different kinds of boats.",
+  "end": 1220
+ },
+ {
+  "sec": 1222,
+  "ts": "00:20:22",
+  "en": "You'll see different body styles, body shapes, ages.",
+  "end": 1222
+ },
+ {
+  "sec": 1226,
+  "ts": "00:20:26",
+  "en": "You'll see some pretty exciting stuff because what the Rolling Rodeo has done has inspired people to go back the next year and work hard.",
+  "end": 1226
+ },
+ {
+  "sec": 1234,
+  "ts": "00:20:34",
+  "en": "Well, Charlie and I had a business.",
+  "end": 1234
+ },
+ {
+  "sec": 1237,
+  "ts": "00:20:37",
+  "en": "We started the first retreat, Camp Arrowhead.",
+  "end": 1237
+ },
+ {
+  "sec": 1241,
+  "ts": "00:20:41",
+  "en": "Actually, Charlie went there as a counselor years ago. That's how we knew about the camp.",
+  "end": 1241
+ },
+ {
+  "sec": 1245,
+  "ts": "00:20:45",
+  "en": "It was really the ideal spot for it.",
+  "end": 1245
+ },
+ {
+  "sec": 1248,
+  "ts": "00:20:48",
+  "en": "The first retreat, we had less than 30 people.",
+  "end": 1248
+ },
+ {
+  "sec": 1252,
+  "ts": "00:20:52",
+  "en": "I know we lost money, but it was very important to us to show people some safety things",
+  "end": 1252
+ },
+ {
+  "sec": 1257,
+  "ts": "00:20:57",
+  "en": "because we felt like we were sending a lot of people out there with very little knowledge.",
+  "end": 1257
+ },
+ {
+  "sec": 1262,
+  "ts": "00:21:02",
+  "en": "Actually, rolling was a very minimal part of it then.",
+  "end": 1262
+ },
+ {
+  "sec": 1265,
+  "ts": "00:21:05",
+  "en": "and we had a couple guys that knew how to roll, and they would teach it in the pool all day long.",
+  "end": 1265
+ },
+ {
+  "sec": 1273,
+  "ts": "00:21:13",
+  "en": "We had Alan Anderson from Betsy Bay Kayaks call us,",
+  "end": 1273
+ },
+ {
+  "sec": 1278,
+  "ts": "00:21:18",
+  "en": "and he kept telling us we should try one of his boats, try one of his boats.",
+  "end": 1278
+ },
+ {
+  "sec": 1283,
+  "ts": "00:21:23",
+  "en": "He said, when you get in this, you'll never go back, and he was right.",
+  "end": 1283
+ },
+ {
+  "sec": 1287,
+  "ts": "00:21:27",
+  "en": "We never went back, and then the more we got into that style, the more we, you know, it was just so much better.",
+  "end": 1287
+ },
+ {
+  "sec": 1295,
+  "ts": "00:21:35",
+  "en": "Look at some of these rolls we're doing and get inspired.",
+  "end": 1295
+ },
+ {
+  "sec": 1299,
+  "ts": "00:21:39",
+  "en": "There's nothing else, just to learn to roll.",
+  "end": 1299
+ },
+ {
+  "sec": 1303,
+  "ts": "00:21:43",
+  "en": "Each year it got bigger and more well-known.",
+  "end": 1303
+ },
+ {
+  "sec": 1306,
+  "ts": "00:21:46",
+  "en": "We met John Heath then. And in the old days they used a kayak as a hunting craft.",
+  "end": 1308
+ },
+ {
+  "sec": 1312,
+  "ts": "00:21:52",
+  "en": "It evolved as a hunting craft, not primarily for transportation,",
+  "end": 1312
+ },
+ {
+  "sec": 1316,
+  "ts": "00:21:56",
+  "en": "although it's used for transportation. He actually showed us how Greenlanders would teach the rolling,",
+  "end": 1318
+ },
+ {
+  "sec": 1324,
+  "ts": "00:22:04",
+  "en": "which actually made a huge difference because we could get people in a boat",
+  "end": 1325
+ },
+ {
+  "sec": 1327,
+  "ts": "00:22:07",
+  "en": "and they would start rolling the same day.",
+  "end": 1327
+ },
+ {
+  "sec": 1330,
+  "ts": "00:22:10",
+  "en": "First of all, it was a Greenland paddle and we took it backwards.",
+  "end": 1332
+ },
+ {
+  "sec": 1335,
+  "ts": "00:22:15",
+  "en": "Like we'd start people, we'd stand in the water with them.",
+  "end": 1335
+ },
+ {
+  "sec": 1338,
+  "ts": "00:22:18",
+  "en": "You start with a sculling and once they could get themselves up from sculling,",
+  "end": 1340
+ },
+ {
+  "sec": 1343,
+  "ts": "00:22:23",
+  "en": "then we would dip them a little further and a little further till they were doing a one-sided roll.",
+  "end": 1345
+ },
+ {
+  "sec": 1347,
+  "ts": "00:22:27",
+  "en": "It's really sharing. You know, people were helping other people.",
+  "end": 1349
+ },
+ {
+  "sec": 1351,
+  "ts": "00:22:31",
+  "en": "It was just a very nice atmosphere.",
+  "end": 1351
+ },
+ {
+  "sec": 1354,
+  "ts": "00:22:34",
+  "en": "John became a very, very close friend. He was very special. He taught us a lot.",
+  "end": 1354
+ },
+ {
+  "sec": 1359,
+  "ts": "00:22:39",
+  "en": "He was very good at coming to the retreat and explaining things exactly as he saw them and understood them in Greenland.",
+  "end": 1359
+ },
+ {
+  "sec": 1367,
+  "ts": "00:22:47",
+  "en": "And also imparting to us the importance of the cultural aspect of it.",
+  "end": 1367
+ },
+ {
+  "sec": 1374,
+  "ts": "00:22:54",
+  "en": "Not just this was a phase that we were going through, but he wanted it to be understood how important every aspect of it was",
+  "end": 1374
+ },
+ {
+  "sec": 1382,
+  "ts": "00:23:02",
+  "en": "that we not only have a tradition, but we also have the culture going along with it,",
+  "end": 1382
+ },
+ {
+  "sec": 1389,
+  "ts": "00:23:09",
+  "en": "and that that was very important to continue to carry through that meaning.",
+  "end": 1389
+ },
+ {
+  "sec": 1395,
+  "ts": "00:23:15",
+  "en": "I think the retreat was very special to us, and we knew that it was a good thing.",
+  "end": 1395
+ },
+ {
+  "sec": 1399,
+  "ts": "00:23:19",
+  "en": "I mean, people were loving it, and we were ready to pass it on, but we didn't want to stop it.",
+  "end": 1399
+ },
+ {
+  "sec": 1406,
+  "ts": "00:23:26",
+  "en": "So you did eight, and then at your eighth year, we were at the pool, and you said, do you want to take it over?",
+  "end": 1406
+ },
+ {
+  "sec": 1416,
+  "ts": "00:23:36",
+  "en": "And I didn't skip a beat, because the first thing that I thought of was, I can't imagine there not being a retreat.",
+  "end": 1416
+ },
+ {
+  "sec": 1423,
+  "ts": "00:23:43",
+  "en": "It was just something that I looked forward to so much, and it meant so much to me to have this.",
+  "end": 1423
+ },
+ {
+  "sec": 1427,
+  "ts": "00:23:47",
+  "en": "But I know the first two years, I think I checked with you every step.",
+  "end": 1427
+ },
+ {
+  "sec": 1431,
+  "ts": "00:23:51",
+  "en": "And then about the third year, you were just kind of like, Robin, you got it.",
+  "end": 1431
+ },
+ {
+  "sec": 1434,
+  "ts": "00:23:54",
+  "en": "Robin Snow, if she could please stand up right now, is here with us tonight.",
+  "end": 1434
+ },
+ {
+  "sec": 1442,
+  "ts": "00:24:02",
+  "en": "An outstanding person who ran this event for eight years, right? Eight years.",
+  "end": 1442
+ },
+ {
+  "sec": 1453,
+  "ts": "00:24:13",
+  "en": "So while you had the Greenlanders running their national kayak championships starting in 1985,",
+  "end": 1453
+ },
+ {
+  "sec": 1459,
+  "ts": "00:24:19",
+  "en": "interest in the U.S. in traditional skills was picking up during the 1990s.",
+  "end": 1459
+ },
+ {
+  "sec": 1464,
+  "ts": "00:24:24",
+  "en": "But there wasn't a whole lot of interaction between what the Greenlanders were doing and what was happening in this country.",
+  "end": 1464
+ },
+ {
+  "sec": 1470,
+  "ts": "00:24:30",
+  "en": "We sort of knew some things, but we had some misconceptions and inaccuracies.",
+  "end": 1470
+ },
+ {
+  "sec": 1475,
+  "ts": "00:24:35",
+  "en": "Things didn't really get connected until 1998.",
+  "end": 1475
+ },
+ {
+  "sec": 1478,
+  "ts": "00:24:38",
+  "en": "We were trying to figure out who we were going to have as a guest for the retreat.",
+  "end": 1478
+ },
+ {
+  "sec": 1483,
+  "ts": "00:24:43",
+  "en": "And we suggested I call John, and John suggested I call Moidiak.",
+  "end": 1483
+ },
+ {
+  "sec": 1487,
+  "ts": "00:24:47",
+  "en": "So because he said he's a young kid, but he just won the Green Kayak Champions as best overall athlete.",
+  "end": 1487
+ },
+ {
+  "sec": 1494,
+  "ts": "00:24:54",
+  "en": "And so that's when we brought him into the picture.",
+  "end": 1494
+ },
+ {
+  "sec": 1497,
+  "ts": "00:24:57",
+  "en": "It took a lot of phone calls to Greenland and Robin and various people.",
+  "end": 1497
+ },
+ {
+  "sec": 1503,
+  "ts": "00:25:03",
+  "en": "Roll with that. He may try that a little bit later.",
+  "end": 1503
+ },
+ {
+  "sec": 1507,
+  "ts": "00:25:07",
+  "en": "But there's a little bit of a language barrier here.",
+  "end": 1507
+ },
+ {
+  "sec": 1511,
+  "ts": "00:25:11",
+  "en": "This part out with some of the doobas they do in the championship.",
+  "end": 1511
+ },
+ {
+  "sec": 1518,
+  "ts": "00:25:18",
+  "en": "The first time that we saw him in the pool and saw him do the ropes at the beach, everyone",
+  "end": 1518
+ },
+ {
+  "sec": 1525,
+  "ts": "00:25:25",
+  "en": "was just absolutely mesmerized watching him and watching the performance.",
+  "end": 1525
+ },
+ {
+  "sec": 1530,
+  "ts": "00:25:30",
+  "en": "His energy level and just he was doing something that we had never seen before.",
+  "end": 1530
+ },
+ {
+  "sec": 1535,
+  "ts": "00:25:35",
+  "en": "And then he just saw these people staring at him and he was young and he just took off with it.",
+  "end": 1535
+ },
+ {
+  "sec": 1540,
+  "ts": "00:25:40",
+  "en": "with it he loved the spotlight.",
+  "end": 1540
+ },
+ {
+  "sec": 1543,
+  "ts": "00:25:43",
+  "en": "Six men run so I",
+  "end": 1543
+ },
+ {
+  "sec": 1547,
+  "ts": "00:25:47",
+  "en": "The rift's going out and the rift's going around.",
+  "end": 1547
+ },
+ {
+  "sec": 1551,
+  "ts": "00:25:51",
+  "en": "So I and break my bottle",
+  "end": 1553
+ },
+ {
+  "sec": 1558,
+  "ts": "00:25:58",
+  "en": "break my bottle",
+  "end": 1558
+ },
+ {
+  "sec": 1561,
+  "ts": "00:26:01",
+  "en": "so I But when you're doing...",
+  "end": 1563
+ },
+ {
+  "sec": 1566,
+  "ts": "00:26:06",
+  "en": "This is a hot boat. Great.",
+  "end": 1568
+ },
+ {
+  "sec": 1569,
+  "ts": "00:26:09",
+  "en": "Good eye. And I wanted to say that we've all messed around in this pool for a lot of years, and",
+  "end": 1570
+ },
+ {
+  "sec": 1575,
+  "ts": "00:26:15",
+  "en": "this morning to see Maligliak in the pool in an authentic sealskin boat was a thrill",
+  "end": 1575
+ },
+ {
+  "sec": 1584,
+  "ts": "00:26:24",
+  "en": "that we thought we'd never see, and that was a real honor for us.",
+  "end": 1584
+ },
+ {
+  "sec": 1588,
+  "ts": "00:26:28",
+  "en": "And then when Maligiak left and went back and reported to everybody in Greenland about what enthusiasts were, they didn't believe him.",
+  "end": 1588
+ },
+ {
+  "sec": 1597,
+  "ts": "00:26:37",
+  "en": "They just couldn't comprehend that this had taken off so much.",
+  "end": 1597
+ },
+ {
+  "sec": 1601,
+  "ts": "00:26:41",
+  "en": "We are very, very pleased to have somebody from Florida more and more interested about Greenland Fire.",
+  "end": 1601
+ },
+ {
+  "sec": 1610,
+  "ts": "00:26:50",
+  "en": "I know I always had to reinforce that this is not a symposium, it's not commercial, you're not going to come here to buy boats and buy gear.",
+  "end": 1610
+ },
+ {
+  "sec": 1617,
+  "ts": "00:26:57",
+  "en": "and Cindy and I were always on the same page as far as that went,",
+  "end": 1617
+ },
+ {
+  "sec": 1620,
+  "ts": "00:27:00",
+  "en": "that it was not to be commercial, that there wasn't to be items for sale,",
+  "end": 1620
+ },
+ {
+  "sec": 1623,
+  "ts": "00:27:03",
+  "en": "and we didn't want big signs and banners,",
+  "end": 1623
+ },
+ {
+  "sec": 1626,
+  "ts": "00:27:06",
+  "en": "but this was really a retreat that you could come,",
+  "end": 1626
+ },
+ {
+  "sec": 1630,
+  "ts": "00:27:10",
+  "en": "and if you wanted to look at things, you could try somebody else's gear.",
+  "end": 1630
+ },
+ {
+  "sec": 1633,
+  "ts": "00:27:13",
+  "en": "And I kept saying to you, I think we're ready to incorporate more Greenland,",
+  "end": 1633
+ },
+ {
+  "sec": 1637,
+  "ts": "00:27:17",
+  "en": "and I think we're ready to go all Greenland. So one year at the end of the retreat, I was standing in front of the dining hall,",
+  "end": 1639
+ },
+ {
+  "sec": 1644,
+  "ts": "00:27:24",
+  "en": "And this one gentleman to this day, I don't remember his name, but he got out of his car and he came over and he shook my hand.",
+  "end": 1644
+ },
+ {
+  "sec": 1650,
+  "ts": "00:27:30",
+  "en": "And he said, I'm a Euroblade paddler. And he said, as far as I was concerned, this was a waste of my time and money.",
+  "end": 1652
+ },
+ {
+  "sec": 1655,
+  "ts": "00:27:35",
+  "en": "And there just wasn't enough here for Euroblade paddling.",
+  "end": 1655
+ },
+ {
+  "sec": 1658,
+  "ts": "00:27:38",
+  "en": "And he said, and if you want to learn how to run a retreat, he said, call me next year in advance.",
+  "end": 1658
+ },
+ {
+  "sec": 1663,
+  "ts": "00:27:43",
+  "en": "And I'll be happy to set you up with what you need as far as instructions for Euroblade.",
+  "end": 1663
+ },
+ {
+  "sec": 1668,
+  "ts": "00:27:48",
+  "en": "And I said, thank you very much. And he started to drive out.",
+  "end": 1670
+ },
+ {
+  "sec": 1671,
+  "ts": "00:27:51",
+  "en": "And I was like, next year's all green. That's it.",
+  "end": 1673
+ },
+ {
+  "sec": 1674,
+  "ts": "00:27:54",
+  "en": "and I saw where people's interest was, and I saw where mine was,",
+  "end": 1674
+ },
+ {
+  "sec": 1678,
+  "ts": "00:27:58",
+  "en": "and I thought, even if I have to eat the difference,",
+  "end": 1678
+ },
+ {
+  "sec": 1681,
+  "ts": "00:28:01",
+  "en": "I'll pay for the difference to make this an all-Greenland event.",
+  "end": 1681
+ },
+ {
+  "sec": 1684,
+  "ts": "00:28:04",
+  "en": "From then, it took on a life of its own, but I think people felt more secure that this is what it was evolving into.",
+  "end": 1686
+ },
+ {
+  "sec": 1691,
+  "ts": "00:28:11",
+  "en": "So Cindy did eight years, and then I did eight years,",
+  "end": 1691
+ },
+ {
+  "sec": 1694,
+  "ts": "00:28:14",
+  "en": "and so we've seen a lot of people come and go,",
+  "end": 1694
+ },
+ {
+  "sec": 1698,
+  "ts": "00:28:18",
+  "en": "and a lot of new instructors, and now Ed Zikowski's taking it over and taking it to a new level.",
+  "end": 1699
+ },
+ {
+  "sec": 1705,
+  "ts": "00:28:25",
+  "en": "Let's hear it for our kitchen staff!",
+  "end": 1705
+ },
+ {
+  "sec": 1717,
+  "ts": "00:28:37",
+  "en": "Man, jeez.",
+  "end": 1717
+ },
+ {
+  "sec": 1721,
+  "ts": "00:28:41",
+  "en": "I gave it a 9.5.",
+  "end": 1721
+ },
+ {
+  "sec": 1724,
+  "ts": "00:28:44",
+  "en": "Oh, there it is. Oh, that was a 10.",
+  "end": 1725
+ },
+ {
+  "sec": 1729,
+  "ts": "00:28:49",
+  "en": "I like it. I'm really, really pleased.",
+  "end": 1729
+ },
+ {
+  "sec": 1740,
+  "ts": "00:29:00",
+  "en": "In 2000, Kayak USA was approached, or the people that would form Kayak USA rather, were approached by Kalarak Beck, who was the president of Kwanakatufiyat.",
+  "end": 1740
+ },
+ {
+  "sec": 1751,
+  "ts": "00:29:11",
+  "en": "and we were asked if we'd be interested in forming a club that would keep Kwanakatufiad and Greenland as its center.",
+  "end": 1751
+ },
+ {
+  "sec": 1757,
+  "ts": "00:29:17",
+  "en": "We were very interested and a year later, Kayak USA was formed.",
+  "end": 1757
+ },
+ {
+  "sec": 1762,
+  "ts": "00:29:22",
+  "en": "I hope this will come more to Greenland for competing.",
+  "end": 1762
+ },
+ {
+  "sec": 1770,
+  "ts": "00:29:30",
+  "en": "Our daughter is pretty hot to go to the Greenland Games",
+  "end": 1770
+ },
+ {
+  "sec": 1777,
+  "ts": "00:29:37",
+  "en": "and so she's talked about 2008 or 2009 for wanting to compete in the Greenland Games.",
+  "end": 1777
+ },
+ {
+  "sec": 1784,
+  "ts": "00:29:44",
+  "en": "And when we were coming to this event and we told her that Campe, the head judge, was here,",
+  "end": 1784
+ },
+ {
+  "sec": 1789,
+  "ts": "00:29:49",
+  "en": "she wanted to make sure that we put in a good word for her and let him know that she was coming.",
+  "end": 1789
+ },
+ {
+  "sec": 1793,
+  "ts": "00:29:53",
+  "en": "The first one ever championship was kept in my hometown, Asiat, in 97, not like 87.",
+  "end": 1793
+ },
+ {
+  "sec": 1804,
+  "ts": "00:30:04",
+  "en": "The competition is divided into eight different events. There are several races. There's rolling, harpoon throwing, and ropes. The age groups, there's nine different categories. The 79-year-old kids, then it goes all the way up to the over 60 adults. The women and girls compete separately from the men and boys. The foreigners are scored separately from the Greenlanders. And in each of these different categories, there's a first, second, and third place determined.",
+  "end": 1804
+ },
+ {
+  "sec": 1832,
+  "ts": "00:30:32",
+  "en": "So you've got so many different little sections there.",
+  "end": 1832
+ },
+ {
+  "sec": 1835,
+  "ts": "00:30:35",
+  "en": "By the end, it's pretty hard not to be a winner in something.",
+  "end": 1835
+ },
+ {
+  "sec": 1838,
+  "ts": "00:30:38",
+  "en": "But just when you think you've got it all figured out, they change the rules.",
+  "end": 1838
+ },
+ {
+  "sec": 1842,
+  "ts": "00:30:42",
+  "en": "For anybody who goes to Greenland, they need to expect to have a wonderful experience.",
+  "end": 1842
+ },
+ {
+  "sec": 1847,
+  "ts": "00:30:47",
+  "en": "But what you need to expect is that things will fold and unfold on their own time.",
+  "end": 1847
+ },
+ {
+  "sec": 1852,
+  "ts": "00:30:52",
+  "en": "So go as a guest. Go knowing that you're not going to the Olympics, but you're going to a family gathering and an athletic event.",
+  "end": 1854
+ },
+ {
+  "sec": 1861,
+  "ts": "00:31:01",
+  "en": "and go and just simply enjoy the experience.",
+  "end": 1861
+ },
+ {
+  "sec": 1864,
+  "ts": "00:31:04",
+  "en": "So we feel always so big family, big family.",
+  "end": 1864
+ },
+ {
+  "sec": 1872,
+  "ts": "00:31:12",
+  "en": "You don't know exactly what you're going to get, but you know you're going to have a gathering of kayakers,",
+  "end": 1874
+ },
+ {
+  "sec": 1876,
+  "ts": "00:31:16",
+  "en": "you're going to fit into it somehow, and you're going to have a great time.",
+  "end": 1878
+ },
+ {
+  "sec": 1879,
+  "ts": "00:31:19",
+  "en": "So go and enjoy it.",
+  "end": 1879
+ },
+ {
+  "sec": 1891,
+  "ts": "00:31:31",
+  "en": "Ladies, we'll come with these commercials. I'm going to say, you know, I'm doing it.",
+  "end": 1893
+ },
+ {
+  "sec": 1895,
+  "ts": "00:31:35",
+  "en": "I'm going to...",
+  "end": 1895
+ },
+ {
+  "sec": 1919,
+  "ts": "00:31:59",
+  "en": "Go!",
+  "end": 1919
+ },
+ {
+  "sec": 1949,
+  "ts": "00:32:29",
+  "en": "The weather report Thursday July 6th for Sissi Mu today.",
+  "end": 1949
+ },
+ {
+  "sec": 1977,
+  "ts": "00:32:57",
+  "en": "rainy and cloudy, maximum day temperatures around 10 degrees Celsius,",
+  "end": 1977
+ },
+ {
+  "sec": 1982,
+  "ts": "00:33:02",
+  "en": "minimum night temperatures around 4 degrees Celsius.",
+  "end": 1982
+ },
+ {
+  "sec": 2007,
+  "ts": "00:33:27",
+  "en": "Really big kayak hunters.",
+  "end": 2007
+ },
+ {
+  "sec": 2012,
+  "ts": "00:33:32",
+  "en": "It's been always quiet about themselves.",
+  "end": 2012
+ },
+ {
+  "sec": 2016,
+  "ts": "00:33:36",
+  "en": "What do you do? How hard you have been.",
+  "end": 2016
+ },
+ {
+  "sec": 2020,
+  "ts": "00:33:40",
+  "en": "Don't say nothing. It's very important that everyone who comes here",
+  "end": 2022
+ },
+ {
+  "sec": 2026,
+  "ts": "00:33:46",
+  "en": "feels a deep respect for the Greenland Lake way of life.",
+  "end": 2026
+ },
+ {
+  "sec": 2067,
+  "ts": "00:34:27",
+  "en": "The end of the day is the end of the day.",
+  "end": 2067
+ },
+ {
+  "sec": 2097,
+  "ts": "00:34:57",
+  "en": "Amen, Lord, as you are,",
+  "end": 2097
+ },
+ {
+  "sec": 2106,
+  "ts": "00:35:06",
+  "en": "and you are the Lord.",
+  "end": 2106
+ },
+ {
+  "sec": 2157,
+  "ts": "00:35:57",
+  "en": "What's your name?",
+  "end": 2157
+ },
+ {
+  "sec": 2182,
+  "ts": "00:36:22",
+  "en": "Is this the first year that you competed in the competition?",
+  "end": 2182
+ },
+ {
+  "sec": 2187,
+  "ts": "00:36:27",
+  "en": "How old are you?",
+  "end": 2187
+ },
+ {
+  "sec": 2194,
+  "ts": "00:36:34",
+  "en": "11 years old?",
+  "end": 2194
+ },
+ {
+  "sec": 2199,
+  "ts": "00:36:39",
+  "en": "Tell me your name.",
+  "end": 2199
+ },
+ {
+  "sec": 2203,
+  "ts": "00:36:43",
+  "en": "What's the hardest move that you know how to do?",
+  "end": 2203
+ },
+ {
+  "sec": 2208,
+  "ts": "00:36:48",
+  "en": "Can you do ropes?",
+  "end": 2208
+ },
+ {
+  "sec": 2222,
+  "ts": "00:37:02",
+  "en": "No.",
+  "end": 2222
+ },
+ {
+  "sec": 2395,
+  "ts": "00:39:55",
+  "en": "This is a chicken.",
+  "end": 2395
+ },
+ {
+  "sec": 2399,
+  "ts": "00:39:59",
+  "en": "This is sweet.",
+  "end": 2399
+ },
+ {
+  "sec": 2415,
+  "ts": "00:40:15",
+  "en": "I want to be a chicken.",
+  "end": 2415
+ },
+ {
+  "sec": 2425,
+  "ts": "00:40:25",
+  "en": "No semi magic good",
+  "end": 2425
+ },
+ {
+  "sec": 2435,
+  "ts": "00:40:35",
+  "en": "No semi king of good",
+  "end": 2435
+ },
+ {
+  "sec": 2444,
+  "ts": "00:40:44",
+  "en": "No semi not fast",
+  "end": 2444
+ },
+ {
+  "sec": 2450,
+  "ts": "00:40:50",
+  "en": "I semi magic good",
+  "end": 2450
+ },
+ {
+  "sec": 2455,
+  "ts": "00:40:55",
+  "en": "I said make you go good",
+  "end": 2455
+ },
+ {
+  "sec": 2467,
+  "ts": "00:41:07",
+  "en": "I said make no fall at the world",
+  "end": 2467
+ },
+ {
+  "sec": 2470,
+  "ts": "00:41:10",
+  "en": "I said",
+  "end": 2470
+ },
+ {
+  "sec": 2547,
+  "ts": "00:42:27",
+  "en": "I don't know what the fuck",
+  "end": 2547
+ },
+ {
+  "sec": 2607,
+  "ts": "00:43:27",
+  "en": "I'm sorry.",
+  "end": 2607
+ },
+ {
+  "sec": 2637,
+  "ts": "00:43:57",
+  "en": "Did you hear about Maligiac?",
+  "end": 2637
+ },
+ {
+  "sec": 2665,
+  "ts": "00:44:25",
+  "en": "He's hurt. I don't think he'll be able to compete.",
+  "end": 2665
+ },
+ {
+  "sec": 2671,
+  "ts": "00:44:31",
+  "en": "He was in a boat that went out a few days ago.",
+  "end": 2671
+ },
+ {
+  "sec": 2675,
+  "ts": "00:44:35",
+  "en": "It crashed on rocks. Yeah, and he's in the hospital.",
+  "end": 2677
+ },
+ {
+  "sec": 2681,
+  "ts": "00:44:41",
+  "en": "That's bad. Yeah.",
+  "end": 2682
+ },
+ {
+  "sec": 2685,
+  "ts": "00:44:45",
+  "en": "Is it severe?",
+  "end": 2685
+ },
+ {
+  "sec": 2688,
+  "ts": "00:44:48",
+  "en": "I don't think so. They say he didn't break anything, but he just got hurt.",
+  "end": 2690
+ },
+ {
+  "sec": 2692,
+  "ts": "00:44:52",
+  "en": "Yeah. You know, so.",
+  "end": 2693
+ },
+ {
+  "sec": 2695,
+  "ts": "00:44:55",
+  "en": "Wow, damn.",
+  "end": 2695
+ },
+ {
+  "sec": 2725,
+  "ts": "00:45:25",
+  "en": "Hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey",
+  "end": 2725
+ },
+ {
+  "sec": 2795,
+  "ts": "00:46:35",
+  "en": "Ready, go, go, go.",
+  "end": 2795
+ },
+ {
+  "sec": 2905,
+  "ts": "00:48:25",
+  "en": "When Malikiak got hurt, it was like we all got hurt.",
+  "end": 2905
+ },
+ {
+  "sec": 2933,
+  "ts": "00:48:53",
+  "en": "You're feeling always so big family, big family.",
+  "end": 2933
+ },
+ {
+  "sec": 2941,
+  "ts": "00:49:01",
+  "en": "He almost certainly would have been getting his seventh title as kayak man of the year",
+  "end": 2941
+ },
+ {
+  "sec": 2945,
+  "ts": "00:49:05",
+  "en": "if it hadn't been for the motorboat accident just a day before the competition started.",
+  "end": 2945
+ },
+ {
+  "sec": 3023,
+  "ts": "00:50:23",
+  "en": "Oh, wow.",
+  "end": 3023
+ },
+ {
+  "sec": 3053,
+  "ts": "00:50:53",
+  "en": "Who's the best in your... in Kayak Sisimiyu?",
+  "end": 3053
+ },
+ {
+  "sec": 3068,
+  "ts": "00:51:08",
+  "en": "I'm a big guy.",
+  "end": 3068
+ },
+ {
+  "sec": 3071,
+  "ts": "00:51:11",
+  "en": "Kayak Sisimiyu. He's a big guy.",
+  "end": 3073
+ },
+ {
+  "sec": 3075,
+  "ts": "00:51:15",
+  "en": "Yeah, but I don't know what happened to his baby.",
+  "end": 3075
+ },
+ {
+  "sec": 3079,
+  "ts": "00:51:19",
+  "en": "He wanna be with racing again this time, but I said no.",
+  "end": 3079
+ },
+ {
+  "sec": 3087,
+  "ts": "00:51:27",
+  "en": "I wanna say no from doctor he may.",
+  "end": 3087
+ },
+ {
+  "sec": 3091,
+  "ts": "00:51:31",
+  "en": "After all, somebody sick or somebody hurt may not come to teaching.",
+  "end": 3091
+ },
+ {
+  "sec": 3100,
+  "ts": "00:51:40",
+  "en": "Not safely. No, if it suddenly hurt again, his family will be broken.",
+  "end": 3101
+ },
+ {
+  "sec": 3108,
+  "ts": "00:51:48",
+  "en": "Yeah, yeah. So, we don't like it.",
+  "end": 3109
+ },
+ {
+  "sec": 3161,
+  "ts": "00:52:41",
+  "en": "There's someone for us, I would stop there.",
+  "end": 3161
+ },
+ {
+  "sec": 3431,
+  "ts": "00:57:11",
+  "en": "The End",
+  "end": 3431
+ },
+ {
+  "sec": 3515,
+  "ts": "00:58:35",
+  "en": "I was able to do it. I was able to do it. I was able to do it.",
+  "end": 3515
+ },
+ {
+  "sec": 3523,
+  "ts": "00:58:43",
+  "en": "I was able to do it. I was able to do it.",
+  "end": 3523
+ },
+ {
+  "sec": 3531,
+  "ts": "00:58:51",
+  "en": "The first time when they started on the ropes,",
+  "end": 3531
+ },
+ {
+  "sec": 3536,
+  "ts": "00:58:56",
+  "en": "they thought the only thing that worked was only the low ropes.",
+  "end": 3536
+ },
+ {
+  "sec": 3540,
+  "ts": "00:59:00",
+  "en": "But since that they have seen it, it's also high roast that everything comes when you make",
+  "end": 3540
+ },
+ {
+  "sec": 3551,
+  "ts": "00:59:11",
+  "en": "Now we have some kids that have a big future that sells in India.",
+  "end": 3551
+ },
+ {
+  "sec": 3571,
+  "ts": "00:59:31",
+  "en": "That's the kids, they are joking to show all the world how our culture is.",
+  "end": 3571
+ },
+ {
+  "sec": 3601,
+  "ts": "01:00:01",
+  "en": "The kayak woman and the men of the year will get braces.",
+  "end": 3601
+ },
+ {
+  "sec": 3622,
+  "ts": "01:00:22",
+  "en": "I'm going to give you a chance to win the championship.",
+  "end": 3622
+ },
+ {
+  "sec": 3629,
+  "ts": "01:00:29",
+  "en": "What? What? What?",
+  "end": 3629
+ },
+ {
+  "sec": 3636,
+  "ts": "01:00:36",
+  "en": "What? What?",
+  "end": 3636
+ },
+ {
+  "sec": 3650,
+  "ts": "01:00:50",
+  "en": "What?",
+  "end": 3650
+ },
+ {
+  "sec": 3685,
+  "ts": "01:01:25",
+  "en": "I'm not going to say that Christian D. Yousafz.",
+  "end": 3685
+ },
+ {
+  "sec": 3775,
+  "ts": "01:02:55",
+  "en": "Yeshua, who I see you,",
+  "end": 3775
+ },
+ {
+  "sec": 3779,
+  "ts": "01:02:59",
+  "en": "I will die.",
+  "end": 3779
+ },
+ {
+  "sec": 3785,
+  "ts": "01:03:05",
+  "en": "Thank you for writing. Oh, no problem.",
+  "end": 3787
+ },
+ {
+  "sec": 3795,
+  "ts": "01:03:15",
+  "en": "Whenever I'm getting there, I'm going to work up there.",
+  "end": 3795
+ },
+ {
+  "sec": 3798,
+  "ts": "01:03:18",
+  "en": "No, no, no. How long do you think?",
+  "end": 3799
+ },
+ {
+  "sec": 3801,
+  "ts": "01:03:21",
+  "en": "A few weeks? I don't know. I hope I'm too long.",
+  "end": 3803
+ },
+ {
+  "sec": 3804,
+  "ts": "01:03:24",
+  "en": "Yeah. That time when I left the city in 1998, there's no road in airplane.",
+  "end": 3805
+ },
+ {
+  "sec": 3814,
+  "ts": "01:03:34",
+  "en": "There's no helicopter. When I come back in 1999, there are all the way in the road.",
+  "end": 3815
+ },
+ {
+  "sec": 3819,
+  "ts": "01:03:39",
+  "en": "Life is cool. Change. Yeah.",
+  "end": 3821
+ },
+ {
+  "sec": 3823,
+  "ts": "01:03:43",
+  "en": "For all the people in America, we want to thank you for all that you've done for kayaking.",
+  "end": 3823
+ },
+ {
+  "sec": 3828,
+  "ts": "01:03:48",
+  "en": "If you didn't come in 1998, most of us wouldn't even know about this and be doing it.",
+  "end": 3828
+ },
+ {
+  "sec": 3833,
+  "ts": "01:03:53",
+  "en": "That's for sure. Yes.",
+  "end": 3834
+ },
+ {
+  "sec": 3836,
+  "ts": "01:03:56",
+  "en": "Thank you for joining us. Yes.",
+  "end": 3838
+ },
+ {
+  "sec": 3840,
+  "ts": "01:04:00",
+  "en": "Thank you for joining us.",
+  "end": 3840
+ },
+ {
+  "sec": 3856,
+  "ts": "01:04:16",
+  "en": "Kayak USA is a chapter of Kwanak Ketufiyat. And in Greenlandic, Kwanak Ketufiyat means the Kayaks Club.",
+  "end": 3858
+ },
+ {
+  "sec": 3862,
+  "ts": "01:04:22",
+  "en": "It's a collection of 25 clubs in Greenland.",
+  "end": 3862
+ },
+ {
+  "sec": 3865,
+  "ts": "01:04:25",
+  "en": "There's actually different kayak clubs that are forming around the world.",
+  "end": 3865
+ },
+ {
+  "sec": 3869,
+  "ts": "01:04:29",
+  "en": "There's Kayak Japan, there's Kayak New Zealand, and some others.",
+  "end": 3869
+ },
+ {
+  "sec": 3873,
+  "ts": "01:04:33",
+  "en": "And recently we had Kempe Epsilonsen, who's the chief competition judge,",
+  "end": 3873
+ },
+ {
+  "sec": 3877,
+  "ts": "01:04:37",
+  "en": "here at Delmarva for an event. And he said Kwanakatufiyat is very interested to see more foreign or external kayak clubs",
+  "end": 3879
+ },
+ {
+  "sec": 3886,
+  "ts": "01:04:46",
+  "en": "affiliated with Kwanakatufiyat. So that's an exciting development that we hope to see in the future.",
+  "end": 3888
+ },
+ {
+  "sec": 3891,
+  "ts": "01:04:51",
+  "en": "In Greenland, when creep and dubstep coming to Greenland and Sierra and Turner, I know",
+  "end": 3891
+ },
+ {
+  "sec": 3901,
+  "ts": "01:05:01",
+  "en": "many of them surprised how good they are to roll him.",
+  "end": 3901
+ },
+ {
+  "sec": 3905,
+  "ts": "01:05:05",
+  "en": "Ask him if he would like to someday come to America and show the rope moves that he can",
+  "end": 3905
+ },
+ {
+  "sec": 3912,
+  "ts": "01:05:12",
+  "en": "do. I was a kid in the US, and I was a kid in the US.",
+  "end": 3913
+ },
+ {
+  "sec": 3920,
+  "ts": "01:05:20",
+  "en": "I was a kid in the US.",
+  "end": 3920
+ },
+ {
+  "sec": 3923,
+  "ts": "01:05:23",
+  "en": "Yeah, he was. The one that really got me was, she's never done a volleyball.",
+  "end": 3924
+ },
+ {
+  "sec": 3927,
+  "ts": "01:05:27",
+  "en": "Really? She's just like, I'll do it. She's just so comfortable underwater that it's like, you know.",
+  "end": 3929
+ },
+ {
+  "sec": 3932,
+  "ts": "01:05:32",
+  "en": "Yeah, you can really tell. Yeah, so she's definitely put a couple of weeks of practice into it.",
+  "end": 3933
+ },
+ {
+  "sec": 3937,
+  "ts": "01:05:37",
+  "en": "into it. So I think there's been a lot of really encouraging talk about people's",
+  "end": 3937
+ },
+ {
+  "sec": 3943,
+  "ts": "01:05:43",
+  "en": "travel to Greenland and she's gotten a greater exposure to it from you know",
+  "end": 3943
+ },
+ {
+  "sec": 3948,
+  "ts": "01:05:48",
+  "en": "just from the different guests that we've had at different symposiums the",
+  "end": 3948
+ },
+ {
+  "sec": 3951,
+  "ts": "01:05:51",
+  "en": "different films that we've seen slide shows and things like that from",
+  "end": 3951
+ },
+ {
+  "sec": 3955,
+  "ts": "01:05:55",
+  "en": "different people's trips where I mean I would have never expected you know four",
+  "end": 3955
+ },
+ {
+  "sec": 3959,
+  "ts": "01:05:59",
+  "en": "or five years ago that she would ever say hey one day I want to compete in",
+  "end": 3959
+ },
+ {
+  "sec": 3963,
+  "ts": "01:06:03",
+  "en": "the Greenland Games. And she is in sixth grade so she's now studying earth",
+  "end": 3963
+ },
+ {
+  "sec": 3967,
+  "ts": "01:06:07",
+  "en": "science and she's concerned about the global change and she said mom I want to",
+  "end": 3967
+ },
+ {
+  "sec": 3971,
+  "ts": "01:06:11",
+  "en": "get there before it all melts",
+  "end": 3971
+ }
+]

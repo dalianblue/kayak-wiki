@@ -14,7 +14,7 @@ contested: false
 
 # 《Kayak》（1987）影片译注——逐句中译全文
 
-> **本文是逐句中译底本**：科普解读版见 [《皮划艇五千年》](kayak-1987-transcript.md)。
+> **本文是逐句中译底本**：科普解读版见 [《皮划艇五千年》](kayak-1987-transcript.md)。姊妹篇(复兴二十年后的世界生态):[《现代格陵兰皮划艇运动》](modern-greenland-kayaking-full.md)(2008)。
 >
 > **影片**：《Kayak》（ASL-0355-Video），1987年，阿拉斯加州教育部 / Pacific Communications 出品，
 > 阿拉斯加州立博物馆展览配套，28分36秒。讲解：**David W. Zimmerly 与 John Heath**
