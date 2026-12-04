@@ -21,7 +21,7 @@ contested: false
 > **影片**:《Modern Greenland Kayaking》,2008年出品,68分钟(转写与片头信息;影片版权归相应权利人,权利主体待核;本页嵌入 B 站搬运,上传授权未核实)。
 > 记录格陵兰复兴约二十年后的生态:西西缪特全国冠军赛、绳操、马利基亚克·帕迪利亚、1998年访美连接、德尔马瓦静修营、SSTIKS、Qajaq USA与DIY建艇。
 > **B站搬运**:[BV1a44y1w7Mm](https://www.bilibili.com/video/BV1a44y1w7Mm/)(本页时间戳链接跳转至此;UP主"被风吹过的Jiakai")。
-> **转写**:站长以 whisper-large-v3-turbo 自行转写(518段, 剔除静音幻觉后401段);**中译**:AI辅助初译, **待站长终审**——格陵兰语原声段转写不可靠, 已标注;人名地名多处据转写音译(存疑处随文标注)。
+> **转写**:站长以 whisper-large-v3-turbo 自行转写(518段, 剔除静音幻觉后401段; 1204施主提供增注版, Kalaallisut段标注占位来源);**中译**:AI辅助初译, **待站长终审**——格陵兰语原声段转写不可靠, 已标注;人名地名多处据转写音译(存疑处随文标注)。
 > **(2026-12-04 上线为初译版。格陵兰语(Kalaallisut)原声段经站长 1204 拍板忽略,不作听译,已以占位标注;英文段落如有误译欢迎指正。)**
 
 <div class="video-embed" id="kayak-video-box">
@@ -198,9 +198,9 @@ contested: false
 
 [我喜欢这些船,首先因为它们美,其次因为划它们、滚它们都很有趣。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=692)
 
-[我知道,很多格陵兰人自己反倒不知道怎么造艇了,](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=698)
+[⟨Kalaallisut 原声:Maligiaq 采访(格陵兰语),此处为whisper音近幻觉,站长拍板忽略⟩](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=698)
 
-[而我知道,世界各地造艇的人越来越多。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=709)
+[⟨Kalaallisut 原声承上,不可信⟩](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=709)
 
 [我叫克里斯·坎宁安。1989 年我受邀出任《Sea Kayaker》杂志主编,](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=716)
 
@@ -648,19 +648,19 @@ contested: false
 
 [我想当小鸡。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2415)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2425)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2425)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2435)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2435)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2444)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2444)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2450)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2450)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2455)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2455)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2467)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2467)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2470)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2470)
 
 [[格陵兰语原声]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2547)
 
@@ -726,7 +726,7 @@ contested: false
 
 [后来大家看到了,高绳同样能玩出一切。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3540)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3551)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3551)
 
 [这些孩子,是要把我们的文化展示给全世界看的。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3571)
 
@@ -740,11 +740,11 @@ contested: false
 
 [什么?](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3650)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3685)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3685)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3775)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3775)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3779)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3779)
 
 [感谢来信。哦,没问题。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3785)
 
@@ -790,9 +790,9 @@ contested: false
 
 [问他愿不愿意哪天去美国,表演他的绳技。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3905)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3912)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3912)
 
-[[格陵兰语原声,转写不可靠]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3920)
+[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3920)
 
 [真正让我服的是,她从来没玩过那个动作(转写:volleyball,疑为某滚法名)。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3923)
 

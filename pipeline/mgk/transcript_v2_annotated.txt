@@ -1,0 +1,533 @@
+《Modern Greenland Kayaking》(2008) 台词转写
+源: BV1a44y1w7Mm | 模型: whisper-large-v3-turbo (mlx) | 语言: English
+共 518 段 | 已剔除 Music/静音幻觉段与连续重复段
+============================================================
+
+[00:01:48] Welcome to modern Greenland kayaking.
+[00:02:05] I wouldn't recommend trying that maneuver at home.
+[00:02:08] Even with five of your friends pulling, it's possible to get hurt or damage your gear.
+[00:02:13] Making a living hunting by kayak was a dangerous occupation.
+[00:02:17] Nowadays, we use kayaks mainly for recreation,
+[00:02:20] usually with a paddle that looks something like this, or perhaps like this.
+[00:02:26] But originally, kayak paddles looked more like this.
+[00:02:30] That's not because it's hard to carve wood into a wider curved blade,
+[00:02:35] but because centuries of development and refinement in a sea kayak environment
+[00:02:39] perfected this paddle design and the techniques to go with it.
+[00:02:43] Fortunately, those techniques haven't been lost.
+[00:02:46] My mother's father was fisherman and hunter with the kayak in 1920s.
+[00:02:52] My uncle, he was a big hunter anyway, he died in hunting.
+[00:03:01] In the middle of the 50s, the kayak was being changed by engine boats.
+[00:03:07] After a couple of decades, someone started to think, this is going to disappear.
+[00:03:14] We have to, while we still can, pass forward to younger people.
+[00:03:20] There was the awareness that if they didn't do something soon, that whole part of their culture would be lost.
+[00:03:28] lost. And so from that came the Greenland kayak club and the beginnings of a national competition
+[00:03:37] and a national training camp.
+[00:03:41] It was started in the middle of the 80s to protect the cultural heritage of the Greenland
+[00:03:52] kayak style and maintain the skills of kayaking with the skin of frame kayak.
+[00:03:59] Well what gets me excited about kayaking is not specifically areas of dogma but rather
+[00:04:05] the cross-pollination of ideas, getting ideas from one discipline to another and there's
+[00:04:10] an extraordinarily huge amount of information that we can still learn from the Greenlanders.
+[00:04:16] The older generation of kayak hunters, especially one man named Manessa Mateusin, managed to
+[00:04:21] rekindle interest in kayaks among younger Greenlanders before it was too
+[00:04:25] late. If that hadn't happened, we in the US would probably still be guessing it
+[00:04:30] the best way to paddle and roll with a Greenland paddle and some of the
+[00:04:34] advanced techniques we probably never would have conceived of let alone figure
+[00:04:38] out how to actually do. I would say that Greenland totally appeals to me in terms
+[00:04:43] of the style of equipment because of the cost, the simplicity, the light weight
+[00:04:49] and then ultimately in paddling if you're going to do any long distance I
+[00:04:52] really like the fact that you can go a lot further and you seem I mean it seems
+[00:04:57] to me that I can go just as quickly as I can with the European style. It was easy
+[00:05:01] it was affordable it's comfortable for me got into the whole rolling thing as
+[00:05:07] just you know an extension of what it was all about. Of all the Arctic cultures
+[00:05:13] that use kayaks the Greenlanders advanced rolling to the highest degree we know of.
+[00:05:16] For them it was a matter of survival. If they capsized and lost the paddle or got
+[00:05:22] their hands tangled in the harpoon line or broke an arm, they had to get back up
+[00:05:26] without coming out of the kayak. But what a lot of these seal hunters from
+[00:05:30] hundreds of years ago figured out, as many of us have today, is that rolling a
+[00:05:35] kayak is a lot of fun. And the more ways you know how to roll, the more fun you
+[00:05:39] can have. One of the main advantages of a Greenland paddle is there's never any
+[00:05:43] confusion as to how it's oriented underwater. Whether you're holding just the loom or the
+[00:05:49] blade, there's never any question as to which direction that the blades are facing.
+[00:05:54] You know it's in the kinetic paddling. It's always the same way because you might
+[00:06:01] check this way, even if you're blind.
+[00:06:04] I originally learned how to surf with a Euroblade and sometimes after being may-tagged in the
+[00:06:08] surf I'd actually have to reach forward to feel where the feather blade was facing.
+[00:06:13] With practice you can mitigate that but in use the Greenland paddle it's never an issue
+[00:06:17] because to roll with these you're extending the blade you're holding it in your hand and
+[00:06:22] it's very easy to tell the orientation of the blade.
+[00:06:25] It seems like the Greenland style paddle is really for me.
+[00:06:30] It feels really good too. I just love the feel.
+[00:06:34] Oh man, an edge sweep. It's like, oh gosh.
+[00:06:39] Did you know that there was this many people outside of Greenland
+[00:06:43] that were interested in Greenland kayaks?
+[00:06:46] I was actually surprised that it was more than I had expected.
+[00:06:53] Can't really talk about traditional kayaking in the U.S.
+[00:06:56] without the name Maligyak Padilla coming up sooner or later.
+[00:06:59] Maligiak Padilla is a young kayaker from Greenland who won the national kayaking championship
+[00:07:05] there for several years running.
+[00:07:07] John Heath, a well-known kayak historian, brought Maligiak to Seattle several years ago
+[00:07:12] when I had the chance to meet Maligiak and see him perform.
+[00:07:16] I'd been paddling Greenland kayaks for quite some time by then, but Maligiak opened my
+[00:07:20] eyes to a lot of the possibilities that I hadn't even considered doing aboard a Greenland
+[00:07:25] kayak.
+[00:07:26] This night we have the inaugural symphonic inauguration
+[00:07:30] that will be held in the village of Yalzá, in the Casa de la Cultura.
+[00:07:36] My name is Ander, I come from the Basque Country, I like Greenland Padre
+[00:07:41] and I think it's the most beautiful form of moving over the water.
+[00:07:47] I think it's the more natural way of paddling.
+[00:07:56] The
+[00:08:26] Thank you.
+[00:08:56] The
+[00:09:26] Thank you.
+[00:09:56] People in his family got the back broken from the pool from big seals.
+[00:10:05] Several of his family died because of that.
+[00:10:16] This is called Alnariyagat Danok.
+[00:10:19] That means playing ropes.
+[00:10:21] It was used for maintaining flexibility, condition and muscle mass during winter time when you had no option for paddling or rolling.
+[00:10:33] At the same time the audience got a lot of entertainment from that.
+[00:10:51] My name is Hakola Dimple, I'm coming from Germany near Kassel and I'm starting with Greenland
+[00:11:04] paddling about 1989 and I visited to Greenland at 19... 10 years later and I like it.
+[00:11:14] My name is Gitte, I'm from Copenhagen, Denmark and I'm here in Spain to learn all the Greenlandic techniques.
+[00:11:23] My name is Christophe Kleiss, I'm a French guy and I've been battling and building Greenland boats and by the car for about 10 years.
+    ↳ [Kalaallisut/非语言] Maligiaq 采访开场(格陵兰语)
+[00:11:32] I have fun with these boats first because they are things of beauty and then because they are fun to battle and roll.
+    ↳ [Kalaallisut/非语言] Maligiaq 采访开场(格陵兰语)
+[00:11:38] I know many Queenslanders didn't know how to make kayakers.
+    ↳ [Kalaallisut/非语言] Maligiaq 采访开场(格陵兰语)
+[00:11:49] I know they began more and more all the world making.
+    ↳ [Kalaallisut/非语言] Maligiaq 被硬转英文的音近幻觉,原文不可信
+[00:11:56] My name is Chris Cunningham.
+[00:11:57] In 1989 I was asked to be the editor of Sea Kayaker magazine
+[00:12:02] and shifted a lot of my attention to building sea kayaks.
+[00:12:06] I wrote an article on building a replica of a skin-on-frame Greenland kayak that was very popular
+[00:12:12] and then followed that up with writing a book on the topic called Greenland Kayak, a manual for its construction and use.
+[00:12:19] The Greenland kayak is a traditional kayak made up of a lot of pieces of wood, lashings and pegs.
+[00:12:25] The design of the Greenland kayak is fairly low to the water, so it doesn't have a lot of windage,
+[00:12:31] and you'll find that these boats are very, very capable in rough conditions.
+[00:12:35] The advantage of building your own kayak, aside from getting to learn a bit about some woodworking
+[00:12:40] and the pride of having your own boat, is that you can get a boat that's custom fit to you.
+[00:12:44] Building your own sea kayak is actually quite economical.
+[00:12:48] If you want to get on the water for a couple of hundred bucks, it's a great way to go.
+[00:12:52] The materials run about sixty, seventy dollars for lumber, and the skin and the coating might
+[00:12:59] run about a hundred and twenty on top of that.
+[00:13:02] The project doesn't take an inordinate amount of time.
+[00:13:05] I was teaching classes in different places around the world and I could get students
+[00:13:11] who had no woodworking experience at all through the entire process in a week.
+[00:13:15] And that's working fairly long days.
+[00:13:17] But if you're working just weekends and evenings, you'd be able to finish up in a month, a month
+[00:13:21] and a half without too much trouble.
+[00:13:23] It doesn't take a lot of tools to build a Greenland kayak.
+[00:13:26] It's helpful to have a table saw to mill out all the parts.
+[00:13:29] But beyond that, having an electric drill, a couple of planes, and a few files will get
+[00:13:35] you through most of the process.
+[00:13:37] When I first started looking into instructions for building Greenland kayaks, I read a book
+[00:13:43] by Hussie Petersen of Greenland, and it was a documentation of how the Greenlanders built
+[00:13:49] boats.
+[00:13:50] And when they came to discussing how the ribs were bent, the builders were very silent on
+[00:13:55] that.
+[00:13:56] There were a lot of trade secrets on that.
+[00:13:57] So that's a step in the process that still has a bit of mystery for a lot of people.
+[00:14:02] Steam bending is really a lot of fun to do.
+[00:14:04] You get wood wet, put it in a steam box and cook it up until it's at boiling temperature.
+[00:14:10] The wood fibers are then very pliable so that the wood can be bent around a surprisingly
+[00:14:14] tight radius.
+[00:14:16] So you can bend by hand and by eye, which is the way the original Greenlanders did it,
+[00:14:22] but you can also make jigs to make that job a lot easier and a lot faster.
+[00:14:26] There's a kind of a false presentation and a sense, I guess, that Greenland boats are all built this sort of certain way.
+[00:14:35] And when you get into the drawings, nothing is farther from the truth.
+[00:14:38] Things are nailed together, they're lashed together, they're stuck together.
+[00:14:44] Things happen in so many different exciting ways.
+[00:14:47] People may think of them as primitive boats, but actually they're quite fast and quite capable of taking on a lot of rough water.
+[00:14:55] After I had built this boat, I met a lot of people online through the different forums on building boats.
+[00:15:02] And they all said, hey, you should come to this event.
+[00:15:05] It's called STICS, the South Sound Traditional Inuit Kayak Symposium.
+[00:15:10] Okay, what's that?
+[00:15:12] I'd like to welcome everybody to STICS, the fourth annual STICS, South Sound Traditional Inuit Kayak Symposium.
+[00:15:20] So on the schedule for the afternoon, of course rolling demo, we'll see if we use the full hour.
+[00:15:27] And then 2.30 to 4.30 is the next instructional session.
+[00:15:33] And then 4.30 to 5.30 is games and race.
+[00:15:37] So that's what's on tap for the afternoon.
+[00:15:50] As I said, the trick is you want to practice it and you don't fake it the first time.
+[00:15:56] You just switch it to the other hand and it will pull you up.
+[00:16:00] It was an all Greenland event and kind of our first introduction to Greenland paddles,
+[00:16:22] our first introduction to skin on frame boats.
+[00:16:26] And we went there with the two of us and our daughter and just kind of really something
+[00:16:31] about it really hit us.
+[00:16:32] I think part of it is the crowd was a really kind of interesting mix of people.
+[00:16:40] I mean I kind of like the whole do it yourself kind of ethic of building and just a real
+[00:16:46] fun atmosphere and we've been involved with it since.
+[00:16:48] I've been an instructor with STICS for since 2004.
+[00:16:54] been symposiums kind of now all over all over the country and paddling all over
+[00:16:59] the world now. Now I'll hold the plane at a shallow angle cut to this line right
+[00:17:06] right here so I'm watching that line closer you get to the line smaller
+[00:17:13] mistakes you want to make. So rough cut it and then set it to a fine cut. This is about an eighth of an inch and that's about a quarter of an inch.
+[00:17:22] Now, if you make this thinner, then when you grip it for rolling, it'll hurt.
+[00:17:29] It'll cut you.
+[00:17:30] Right?
+[00:17:31] If you make it thicker, it's a real comfortable grip for rolling, but for paddling, you don't
+[00:17:36] get the power and the light out.
+[00:17:38] And I really like the economy of the Greenland style, having had a husband who built a cedar
+[00:17:43] strip which took 300 hours when he decided, I'm going to build a skin-on frame, and by
+[00:17:48] By comparison, it was 30 to 40 hours, and even less for children's boats.
+[00:17:52] To me, that was really appealing because it was less time away from the family.
+[00:17:57] And it even got better because our daughter got involved with building the kayaks.
+[00:18:00] What's really exciting is, you know, the group that we originally started in with were all around our age,
+[00:18:08] some a little older, some a little younger, but not a real broad band.
+[00:18:11] But through that, we all, almost everybody had kids, some of them very, very young, up through kind of teens.
+[00:18:18] My dad showed us the ropes after he went to a kayak symposium on the Hood Canal.
+[00:18:25] And he brought them back and we set them up and we caught on really fast.
+[00:18:30] And it's really, really fun.
+[00:18:33] A lot of these kids coming in with greater flexibility, less fear,
+[00:18:38] greater strength to weight ratios, they're able to pull things off so much faster
+[00:18:43] and with so much more finesse that the bar of what's achievable is just being pushed completely off the charts now.
+[00:18:51] And it's really pretty exciting to work with our daughter and I work with a lot of kids on these techniques.
+[00:18:58] And it's really just exciting to see them grow and then continue to push us farther and farther as boat builders
+[00:19:06] or as paddle makers or as instructors to constantly come up with new ways to keep ahead of them
+[00:19:14] so they learn new skills, whether it's in the water or off the water, ropes, whatever they are.
+[00:19:20] I'd just like to give you all a special thanks because it's really an honor to be here, to
+[00:19:42] be invited and see all you being interested in the green and kayaking.
+[00:19:47] Very thrilling.
+[00:19:50] There are several traditional paddling events like sticks that have sprung up across North America.
+[00:19:57] They all stem from the largest, longest running and historically most important event in the U.S., the Delmarva Paddlers Retreat.
+[00:20:06] If anybody needs a spare paddle, there's a lot of water coming in.
+[00:20:12] So the Rolling Rodeo is sort of an inspiration.
+[00:20:18] It's an inspiration to everybody.
+[00:20:20] You'll see different kinds of boats.
+[00:20:22] You'll see different body styles, body shapes, ages.
+[00:20:26] You'll see some pretty exciting stuff because what the Rolling Rodeo has done has inspired people to go back the next year and work hard.
+[00:20:34] Well, Charlie and I had a business.
+[00:20:37] We started the first retreat, Camp Arrowhead.
+[00:20:41] Actually, Charlie went there as a counselor years ago. That's how we knew about the camp.
+[00:20:45] It was really the ideal spot for it.
+[00:20:48] The first retreat, we had less than 30 people.
+[00:20:52] I know we lost money, but it was very important to us to show people some safety things
+[00:20:57] because we felt like we were sending a lot of people out there with very little knowledge.
+[00:21:02] Actually, rolling was a very minimal part of it then.
+[00:21:05] and we had a couple guys that knew how to roll, and they would teach it in the pool all day long.
+[00:21:13] We had Alan Anderson from Betsy Bay Kayaks call us,
+[00:21:18] and he kept telling us we should try one of his boats, try one of his boats.
+[00:21:23] He said, when you get in this, you'll never go back, and he was right.
+[00:21:27] We never went back, and then the more we got into that style, the more we, you know, it was just so much better.
+[00:21:35] Look at some of these rolls we're doing and get inspired.
+[00:21:39] There's nothing else, just to learn to roll.
+[00:21:43] Each year it got bigger and more well-known.
+[00:21:46] We met John Heath then.
+[00:21:48] And in the old days they used a kayak as a hunting craft.
+[00:21:52] It evolved as a hunting craft, not primarily for transportation,
+[00:21:56] although it's used for transportation.
+[00:21:58] He actually showed us how Greenlanders would teach the rolling,
+[00:22:04] which actually made a huge difference
+[00:22:05] because we could get people in a boat
+[00:22:07] and they would start rolling the same day.
+[00:22:10] First of all, it was a Greenland paddle
+[00:22:12] and we took it backwards.
+[00:22:15] Like we'd start people, we'd stand in the water with them.
+[00:22:18] You start with a sculling
+[00:22:20] and once they could get themselves up from sculling,
+[00:22:23] then we would dip them a little further
+[00:22:24] and a little further
+[00:22:25] till they were doing a one-sided roll.
+[00:22:27] It's really sharing.
+[00:22:29] You know, people were helping other people.
+[00:22:31] It was just a very nice atmosphere.
+[00:22:34] John became a very, very close friend. He was very special. He taught us a lot.
+[00:22:39] He was very good at coming to the retreat and explaining things exactly as he saw them and understood them in Greenland.
+[00:22:47] And also imparting to us the importance of the cultural aspect of it.
+[00:22:54] Not just this was a phase that we were going through, but he wanted it to be understood how important every aspect of it was
+[00:23:02] that we not only have a tradition, but we also have the culture going along with it,
+[00:23:09] and that that was very important to continue to carry through that meaning.
+[00:23:15] I think the retreat was very special to us, and we knew that it was a good thing.
+[00:23:19] I mean, people were loving it, and we were ready to pass it on, but we didn't want to stop it.
+[00:23:26] So you did eight, and then at your eighth year, we were at the pool, and you said, do you want to take it over?
+[00:23:36] And I didn't skip a beat, because the first thing that I thought of was, I can't imagine there not being a retreat.
+[00:23:43] It was just something that I looked forward to so much, and it meant so much to me to have this.
+[00:23:47] But I know the first two years, I think I checked with you every step.
+[00:23:51] And then about the third year, you were just kind of like, Robin, you got it.
+[00:23:54] Robin Snow, if she could please stand up right now, is here with us tonight.
+[00:24:02] An outstanding person who ran this event for eight years, right? Eight years.
+[00:24:13] So while you had the Greenlanders running their national kayak championships starting in 1985,
+[00:24:19] interest in the U.S. in traditional skills was picking up during the 1990s.
+[00:24:24] But there wasn't a whole lot of interaction between what the Greenlanders were doing and what was happening in this country.
+[00:24:30] We sort of knew some things, but we had some misconceptions and inaccuracies.
+[00:24:35] Things didn't really get connected until 1998.
+[00:24:38] We were trying to figure out who we were going to have as a guest for the retreat.
+[00:24:43] And we suggested I call John, and John suggested I call Moidiak.
+[00:24:47] So because he said he's a young kid, but he just won the Green Kayak Champions as best overall athlete.
+[00:24:54] And so that's when we brought him into the picture.
+[00:24:57] It took a lot of phone calls to Greenland and Robin and various people.
+[00:25:03] Roll with that. He may try that a little bit later.
+[00:25:07] But there's a little bit of a language barrier here.
+[00:25:11] This part out with some of the doobas they do in the championship.
+[00:25:18] The first time that we saw him in the pool and saw him do the ropes at the beach, everyone
+[00:25:25] was just absolutely mesmerized watching him and watching the performance.
+[00:25:30] His energy level and just he was doing something that we had never seen before.
+[00:25:35] And then he just saw these people staring at him and he was young and he just took off with it.
+[00:25:40] with it he loved the spotlight.
+[00:25:43] Six men run so I
+[00:25:47] The rift's going out and the rift's going around.
+[00:25:51] So I
+[00:25:53] and break my bottle
+[00:25:58] break my bottle
+[00:26:01] so I
+[00:26:03] But when you're doing...
+[00:26:06] This is a hot boat.
+[00:26:08] Great.
+[00:26:09] Good eye.
+[00:26:10] And I wanted to say that we've all messed around in this pool for a lot of years, and
+[00:26:15] this morning to see Maligliak in the pool in an authentic sealskin boat was a thrill
+[00:26:24] that we thought we'd never see, and that was a real honor for us.
+[00:26:28] And then when Maligiak left and went back and reported to everybody in Greenland about what enthusiasts were, they didn't believe him.
+[00:26:37] They just couldn't comprehend that this had taken off so much.
+[00:26:41] We are very, very pleased to have somebody from Florida more and more interested about Greenland Fire.
+[00:26:50] I know I always had to reinforce that this is not a symposium, it's not commercial, you're not going to come here to buy boats and buy gear.
+[00:26:57] and Cindy and I were always on the same page as far as that went,
+[00:27:00] that it was not to be commercial, that there wasn't to be items for sale,
+[00:27:03] and we didn't want big signs and banners,
+[00:27:06] but this was really a retreat that you could come,
+[00:27:10] and if you wanted to look at things, you could try somebody else's gear.
+[00:27:13] And I kept saying to you, I think we're ready to incorporate more Greenland,
+[00:27:17] and I think we're ready to go all Greenland.
+[00:27:19] So one year at the end of the retreat, I was standing in front of the dining hall,
+[00:27:24] And this one gentleman to this day, I don't remember his name, but he got out of his car and he came over and he shook my hand.
+[00:27:30] And he said, I'm a Euroblade paddler.
+[00:27:32] And he said, as far as I was concerned, this was a waste of my time and money.
+[00:27:35] And there just wasn't enough here for Euroblade paddling.
+[00:27:38] And he said, and if you want to learn how to run a retreat, he said, call me next year in advance.
+[00:27:43] And I'll be happy to set you up with what you need as far as instructions for Euroblade.
+[00:27:48] And I said, thank you very much.
+[00:27:50] And he started to drive out.
+[00:27:51] And I was like, next year's all green.
+[00:27:53] That's it.
+[00:27:54] and I saw where people's interest was, and I saw where mine was,
+[00:27:58] and I thought, even if I have to eat the difference,
+[00:28:01] I'll pay for the difference to make this an all-Greenland event.
+[00:28:04] From then, it took on a life of its own,
+[00:28:06] but I think people felt more secure that this is what it was evolving into.
+[00:28:11] So Cindy did eight years, and then I did eight years,
+[00:28:14] and so we've seen a lot of people come and go,
+[00:28:18] and a lot of new instructors,
+[00:28:19] and now Ed Zikowski's taking it over and taking it to a new level.
+[00:28:25] Let's hear it for our kitchen staff!
+[00:28:37] Man, jeez.
+[00:28:41] I gave it a 9.5.
+[00:28:44] Oh, there it is.
+[00:28:45] Oh, that was a 10.
+[00:28:49] I like it. I'm really, really pleased.
+[00:29:00] In 2000, Kayak USA was approached, or the people that would form Kayak USA rather, were approached by Kalarak Beck, who was the president of Kwanakatufiyat.
+[00:29:11] and we were asked if we'd be interested in forming a club that would keep Kwanakatufiad and Greenland as its center.
+[00:29:17] We were very interested and a year later, Kayak USA was formed.
+[00:29:22] I hope this will come more to Greenland for competing.
+[00:29:30] Our daughter is pretty hot to go to the Greenland Games
+[00:29:37] and so she's talked about 2008 or 2009 for wanting to compete in the Greenland Games.
+[00:29:44] And when we were coming to this event and we told her that Campe, the head judge, was here,
+[00:29:49] she wanted to make sure that we put in a good word for her and let him know that she was coming.
+[00:29:53] The first one ever championship was kept in my hometown, Asiat, in 97, not like 87.
+[00:30:04] The competition is divided into eight different events. There are several races. There's rolling, harpoon throwing, and ropes. The age groups, there's nine different categories. The 79-year-old kids, then it goes all the way up to the over 60 adults. The women and girls compete separately from the men and boys. The foreigners are scored separately from the Greenlanders. And in each of these different categories, there's a first, second, and third place determined.
+[00:30:32] So you've got so many different little sections there.
+[00:30:35] By the end, it's pretty hard not to be a winner in something.
+[00:30:38] But just when you think you've got it all figured out, they change the rules.
+[00:30:42] For anybody who goes to Greenland, they need to expect to have a wonderful experience.
+[00:30:47] But what you need to expect is that things will fold and unfold on their own time.
+[00:30:52] So go as a guest.
+[00:30:54] Go knowing that you're not going to the Olympics, but you're going to a family gathering and an athletic event.
+[00:31:01] and go and just simply enjoy the experience.
+    ↳ [Kalaallisut/非语言] 现场民谣/传统歌唱(非语言)
+[00:31:04] So we feel always so big family, big family.
+    ↳ [Kalaallisut/非语言] 现场民谣/传统歌唱(非语言)
+[00:31:12] You don't know exactly what you're going to get,
+    ↳ [Kalaallisut/非语言] 现场民谣/传统歌唱(非语言)
+[00:31:14] but you know you're going to have a gathering of kayakers,
+    ↳ [Kalaallisut/非语言] 现场民谣/传统歌唱(非语言)
+[00:31:16] you're going to fit into it somehow,
+[00:31:18] and you're going to have a great time.
+[00:31:19] So go and enjoy it.
+[00:31:31] Ladies, we'll come with these commercials.
+[00:31:33] I'm going to say, you know, I'm doing it.
+[00:31:35] I'm going to...
+[00:31:59] Go!
+[00:32:29] The weather report Thursday July 6th for Sissi Mu today.
+[00:32:57] rainy and cloudy, maximum day temperatures around 10 degrees Celsius,
+[00:33:02] minimum night temperatures around 4 degrees Celsius.
+[00:33:27] Really big kayak hunters.
+    ↳ [Kalaallisut/非语言] Kaffemik 社交现场声(非语言)
+[00:33:32] It's been always quiet about themselves.
+    ↳ [Kalaallisut/非语言] Kaffemik 社交现场声(非语言)
+[00:33:36] What do you do? How hard you have been.
+[00:33:40] Don't say nothing.
+[00:33:42] It's very important that everyone who comes here
+[00:33:46] feels a deep respect for the Greenland Lake way of life.
+[00:33:57] I'm going to go.
+[00:34:27] The end of the day is the end of the day.
+[00:34:57] Amen, Lord, as you are,
+[00:35:06] and you are the Lord.
+[00:35:27] Thank you.
+[00:35:57] What's your name?
+[00:36:22] Is this the first year that you competed in the competition?
+[00:36:27] How old are you?
+[00:36:34] 11 years old?
+[00:36:39] Tell me your name.
+[00:36:43] What's the hardest move that you know how to do?
+[00:36:48] Can you do ropes?
+[00:37:02] No.
+[00:37:18] I'm going to get a little bit of a
+[00:37:48] I'm going to go to the front.
+[00:38:18] I'm going to get a little bit of a drink.
+[00:38:42] I'm going to go to the beach.
+[00:38:55] I'm going to go to the city of the city of the city.
+[00:39:25] HAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA
+[00:39:55] This is a chicken.
+[00:39:59] This is sweet.
+[00:40:15] I want to be a chicken.
+    ↳ [Kalaallisut/非语言] Maligiaq 连续独白(格陵兰语)
+[00:40:25] No semi magic good
+    ↳ [Kalaallisut/非语言] Maligiaq 连续独白(格陵兰语)
+[00:40:35] No semi king of good
+    ↳ [Kalaallisut/非语言] Maligiaq 连续独白(格陵兰语)
+[00:40:44] No semi not fast
+    ↳ [Kalaallisut/非语言] Maligiaq 独白续(格陵兰语)
+[00:40:50] I semi magic good
+    ↳ [Kalaallisut/非语言] Maligiaq 独白续(格陵兰语)
+[00:40:55] I said make you go good
+[00:41:07] I said make no fall at the world
+[00:41:10] I said
+[00:41:17] I'm going to go to the next one.
+[00:41:42] I'm going to go to the river.
+[00:42:02] I'm going to go to the house.
+[00:42:27] I don't know what the fuck
+[00:42:57] I'm going to get out of here.
+[00:43:27] I'm sorry.
+[00:43:57] Did you hear about Maligiac?
+[00:44:25] He's hurt. I don't think he'll be able to compete.
+[00:44:30] Okay.
+[00:44:31] He was in a boat that went out a few days ago.
+[00:44:35] It crashed on rocks.
+[00:44:36] Okay.
+[00:44:37] Yeah, and he's in the hospital.
+[00:44:41] That's bad.
+[00:44:42] Yeah.
+[00:44:44] Okay.
+[00:44:45] Is it severe?
+[00:44:48] I don't think so.
+[00:44:50] They say he didn't break anything, but he just got hurt.
+[00:44:52] Yeah.
+[00:44:53] You know, so.
+[00:44:55] Wow, damn.
+[00:45:25] Hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey
+[00:45:55] We stand right!
+[00:46:25] I'm going to get you ready, but I'm going to stop.
+[00:46:27] I'm going to get you ready.
+[00:46:29] I'm going to get you ready, I'm going to get you ready.
+[00:46:31] I'm going to get you ready.
+[00:46:33] Ready to start.
+[00:46:35] Ready, go, go, go.
+[00:46:55] Come on!
+[00:47:19] Come on, Elias!
+[00:47:25] Woo!
+[00:47:55] 1, 2, 1, go!
+[00:48:25] When Malikiak got hurt, it was like we all got hurt.
+[00:48:53] You're feeling always so big family, big family.
+    ↳ [Kalaallisut/非语言] 结绳训练现场声(非语言)
+[00:49:01] He almost certainly would have been getting his seventh title as kayak man of the year
+    ↳ [Kalaallisut/非语言] 结绳训练现场声(非语言)
+[00:49:05] if it hadn't been for the motorboat accident just a day before the competition started.
+    ↳ [Kalaallisut/非语言] 结绳训练现场声(非语言)
+[00:49:23] The
+[00:50:23] Oh, wow.
+[00:50:53] Who's the best in your... in Kayak Sisimiyu?
+[00:51:08] I'm a big guy.
+[00:51:11] Kayak Sisimiyu.
+[00:51:13] He's a big guy.
+[00:51:15] Yeah, but I don't know what happened to his baby.
+[00:51:19] He wanna be with racing again this time, but I said no.
+[00:51:27] I wanna say no from doctor he may.
+[00:51:31] After all, somebody sick or somebody hurt may not come to teaching.
+[00:51:40] Not safely.
+[00:51:41] No, if it suddenly hurt again, his family will be broken.
+[00:51:48] Yeah, yeah.
+[00:51:49] So, we don't like it.
+[00:52:11] I'm going to go.
+[00:52:41] There's someone for us, I would stop there.
+[00:53:11] Thank you.
+[00:54:41] guitar solo
+[00:55:11] Thank you.
+[00:56:11] guitar solo
+[00:56:41] Thank you.
+[00:57:11] The End
+[00:57:41] Thank you.
+[00:58:11] I'm going to go to the next episode.
+[00:58:35] I was able to do it. I was able to do it. I was able to do it.
+[00:58:43] I was able to do it. I was able to do it.
+[00:58:51] The first time when they started on the ropes,
+[00:58:56] they thought the only thing that worked was only the low ropes.
+[00:59:00] But since that they have seen it, it's also high roast that everything comes when you make
+[00:59:11] Now we have some kids that have a big future that sells in India.
+[00:59:31] That's the kids, they are joking to show all the world how our culture is.
+[01:00:01] The kayak woman and the men of the year will get braces.
+[01:00:22] I'm going to give you a chance to win the championship.
+[01:00:29] What? What? What?
+[01:00:36] What? What?
+[01:00:50] What?
+[01:00:59] Thank you.
+[01:01:25] I'm not going to say that Christian D. Yousafz.
+[01:01:55] I'm going to go to the next episode.
+[01:02:25] Thank you.
+[01:02:55] Yeshua, who I see you,
+[01:02:59] I will die.
+[01:03:05] Thank you for writing.
+[01:03:07] Oh, no problem.
+[01:03:15] Whenever I'm getting there, I'm going to work up there.
+[01:03:18] No, no, no.
+[01:03:19] How long do you think?
+[01:03:21] A few weeks?
+[01:03:22] I don't know.
+[01:03:23] I hope I'm too long.
+[01:03:24] Yeah.
+[01:03:25] That time when I left the city in 1998, there's no road in airplane.
+[01:03:34] There's no helicopter.
+[01:03:35] When I come back in 1999, there are all the way in the road.
+[01:03:39] Life is cool.
+[01:03:41] Change.
+[01:03:41] Yeah.
+[01:03:43] For all the people in America, we want to thank you for all that you've done for kayaking.
+[01:03:48] If you didn't come in 1998, most of us wouldn't even know about this and be doing it.
+[01:03:53] That's for sure.
+[01:03:54] Yes.
+[01:03:56] Thank you for joining us.
+[01:03:58] Yes.
+[01:04:00] Thank you for joining us.
+[01:04:04] Thank you.
+[01:04:16] Kayak USA is a chapter of Kwanak Ketufiyat.
+[01:04:18] And in Greenlandic, Kwanak Ketufiyat means the Kayaks Club.
+[01:04:22] It's a collection of 25 clubs in Greenland.
+[01:04:25] There's actually different kayak clubs that are forming around the world.
+[01:04:29] There's Kayak Japan, there's Kayak New Zealand, and some others.
+[01:04:33] And recently we had Kempe Epsilonsen, who's the chief competition judge,
+[01:04:37] here at Delmarva for an event.
+[01:04:39] And he said Kwanakatufiyat is very interested to see more foreign or external kayak clubs
+[01:04:46] affiliated with Kwanakatufiyat.
+[01:04:48] So that's an exciting development that we hope to see in the future.
+[01:04:51] In Greenland, when creep and dubstep coming to Greenland and Sierra and Turner, I know
+[01:05:01] many of them surprised how good they are to roll him.
+[01:05:05] Ask him if he would like to someday come to America and show the rope moves that he can
+[01:05:12] do.
+[01:05:13] I was a kid in the US, and I was a kid in the US.
+[01:05:20] I was a kid in the US.
+[01:05:23] Yeah, he was.
+[01:05:24] The one that really got me was, she's never done a volleyball.
+[01:05:27] Really?
+[01:05:28] She's just like, I'll do it.
+[01:05:29] She's just so comfortable underwater that it's like, you know.
+[01:05:32] Yeah, you can really tell.
+[01:05:33] Yeah, so she's definitely put a couple of weeks of practice into it.
+[01:05:37] into it. So I think there's been a lot of really encouraging talk about people's
+[01:05:43] travel to Greenland and she's gotten a greater exposure to it from you know
+[01:05:48] just from the different guests that we've had at different symposiums the
+[01:05:51] different films that we've seen slide shows and things like that from
+[01:05:55] different people's trips where I mean I would have never expected you know four
+[01:05:59] or five years ago that she would ever say hey one day I want to compete in
+[01:06:03] the Greenland Games. And she is in sixth grade so she's now studying earth
+[01:06:07] science and she's concerned about the global change and she said mom I want to
+[01:06:11] get there before it all melts
+[01:06:37] I'm going to go.
+[01:07:07] Thank you.
+[01:07:37] I'm going to go.
