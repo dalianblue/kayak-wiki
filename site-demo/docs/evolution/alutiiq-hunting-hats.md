@@ -18,7 +18,9 @@ contested: false
 
 1816–1817 年,随 Kotzebue 考察航行的画家 Louis Choris 画下了阿留申群岛的岛民:其中一名男子头戴一顶木质帽具——帽身前伸,帽顶竖有装饰。Choris 的版画后来成为今天人们了解这类帽具最早的形象记录之一。
 
-![Louis Choris 绘(1816–1817,Kotzebue 考察),阿留申岛民戴帽场景。公有领域,Atwood Resource Center 藏(AL+CA 8211)。](../assets/alutiiq-hats/wearing_1816_8211.jpg)
+![Choris 绘:戴木质猎帽的阿留申岛民](../assets/alutiiq-hats/wearing_1816_8211.jpg)
+
+*Louis Choris 绘,1816–1817 年 Kotzebue 考察期间。左侧男子头顶木质猎帽、帽顶竖有装饰,身穿海豹肠制成的防水服——这是这类帽具最早的形象记录之一。公有领域(Atwood Resource Center 藏,AL+CA 8211)。*
 
 这类帽具在 Chugachmiut 的教学材料里被归为 Alutiiq 海上狩猎传统的核心装备。教学材料引述历史学家 Lydia T. Black 的判断——Black 在《Glory Remembered: Wooden Headgear of Alaska Sea Hunters》(1992)中写道:"所有猎装在效果上都是一副面具,它把佩戴者变成一个强大的猎手,足以直面海洋与它的危险;它同时也藏起他的人类身份,并赋予他特殊的视觉。"[^black]
 
@@ -32,19 +34,29 @@ contested: false
 
 教学材料介绍了三类帽具:**弯木帽(bentwood visor)**、**整木掏空的盔(helmet)**与**云杉根编织帽**。弯木帽的做法,是把整块云杉板雕薄,再用蒸汽软化弯折成形,不拼不接;Chugach 地区最流行敞顶长檐式。盔类则由整段木头掏空而成,帽顶常雕成海豹的脸。云杉根帽以编织成形,图中一顶可见清晰的同心圆纹与羽束。
 
-![彩绘弯木帽,帽面为螺旋与波纹纹样。芬兰国家博物馆 Etholén collection,摄影 Daderot(CC0)。](../assets/alutiiq-hats/etholen_04918.jpg)
+![彩绘弯木猎帽](../assets/alutiiq-hats/etholen_04918.jpg)
 
-![云杉根编织帽俯视图,可见同心圆纹与羽束。芬兰国家博物馆 Etholén collection,摄影 Daderot(CC0)。](../assets/alutiiq-hats/spruce_root_04923.jpg)
+*芬兰国家博物馆 Etholén 收藏的弯木猎帽(19 世纪):浅色底上绘蓝红黄螺旋与波纹纹样。摄影 Daderot,CC0。*
+
+![云杉根编织帽俯视图](../assets/alutiiq-hats/spruce_root_04923.jpg)
+
+*云杉根编织帽的俯视图:细劈的云杉根编出圆穹形帽体,同心圆彩绘与羽束清晰可见。芬兰国家博物馆 Etholén 收藏,摄影 Daderot,CC0。*
 
 ## 帽面上累积的一生
 
 教学材料指出,帽具的装饰与彩绘会随猎人的生涯不断添加和修改,体现着高度的个人性。装饰材料包括海狮须、珠子、象牙雕件、编织流苏与羽毛;彩绘题材包括几何纹样、海洋兽类与狩猎场景。
 
-![Choris 绘猎帽版画,法文题注译文:"阿留申群岛居民的帽子,上面绘着各种海洋动物"。公有领域,Atwood Resource Center 藏(AL+CA 8209)。](../assets/alutiiq-hats/painted_1816_8209.jpg)
+![Choris 绘制的猎帽版画](../assets/alutiiq-hats/painted_1816_8209.jpg)
 
-![Etholén collection 藏弯木帽,可见帽背羽簇与侧面骨雕饰件。摄影 Daderot(CC0)。](../assets/alutiiq-hats/etholen_04917.jpg)
+*Choris 绘制的猎帽版画:帽面上绘着鲸、海獭、海豹与持矛猎人。法文题注意为"阿留申群岛居民的帽子,上面绘着各种海洋动物"。公有领域(Atwood Resource Center 藏,AL+CA 8209)。*
 
-![Princeton University Art Museum 藏猎帽,横纹与圆圈"眼"形彩绘。摄影 Daderot(CC0)。](../assets/alutiiq-hats/princeton_hat.jpg)
+![弯木帽的羽饰与骨雕](../assets/alutiiq-hats/etholen_04917.jpg)
+
+*Etholén 收藏中的另一顶弯木帽:帽背的长羽簇与侧面的骨雕饰件。摄影 Daderot,CC0。*
+
+![Princeton 藏猎帽](../assets/alutiiq-hats/princeton_hat.jpg)
+
+*Princeton 大学艺术博物馆藏猎帽:红黑横纹之间的圆圈"眼"形彩绘。摄影 Daderot,CC0。*
 
 ## 复刻的工序
 
