@@ -6,7 +6,7 @@ type: entity
 tags: [历史存档, 历史存档]
 sources:
   - raw/sources/alaska-film/transcript_zh_dalianblue.md
-rights: own            # 中译=施主译作; 影像与原叙事版权=阿拉斯加州教育部(1987), 原片免费公开
+rights: own            # 中译=站长译作; 影像与原叙事版权=阿拉斯加州教育部(1987), 原片免费公开
 license: CC BY-SA 4.0  # 译文部分随本站
 confidence: high
 contested: false
@@ -23,7 +23,7 @@ contested: false
 > [YouTube](https://www.youtube.com/watch?v=hT8_SrPG-5U) ·
 > [B站搬运](https://www.bilibili.com/video/BV1rM4y1Y734/)（本页时间戳链接跳转至此）。
 >
-> **译注说明**：中文为施主逐句翻译（时间戳链接可跳转原片对应时刻），收录方式=逐字照录。
+> **译注说明**：中文为站长逐句翻译（时间戳链接可跳转原片对应时刻），收录方式=逐字照录。
 > 影像与原叙事版权归出品方所有；本页为中译学习笔记，供中文读者对照原片使用，
 > 权利方如有异议请联系即下架。阿留申详页（编排中，待原作者审阅后上线）的"影片口径"事实均以本页为准。
 
