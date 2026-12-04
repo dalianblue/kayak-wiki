@@ -16,6 +16,8 @@ transcript_review: kalaallisut_ignored  # 站长1204拍板: 格陵兰语段忽�
 
 # 现代格陵兰皮划艇运动——复兴二十年后的世界
 
+> 🧭 **新手路径 · 第 3 站**:读完本页即可继续;[逐句译注全文](modern-greenland-kayaking-full.md)是深入材料,新手可跳过。上一站:[时间轴总览](index.md) · 下一站:[Klepper 折叠艇](klepper-folding-kayaks.md)。
+
 > **影片**:《Modern Greenland Kayaking》,2008 年出品,68 分钟(本站[逐句中译全文](modern-greenland-kayaking-full.md)以此片为底本)。影片版权归相应权利人,权利主体待核。中文世界里有一份[B站搬运](https://www.bilibili.com/video/BV1a44y1w7Mm/)(UP主"被风吹过的Jiakai"),本文时间戳都跳到那里;内嵌播放器与逐句联动的[全文译注页](modern-greenland-kayaking-full.md)在此。上传授权与影片权利归属本站均未核实。
 > 本站将此片与 1987 年的《Kayak》对照阅读:1987 那部讲复兴初期的技艺与使用方式(讲解人 John Heath),这一部讲复兴约二十年后的跨国交流与参与者——Heath 本人在片中再度出场。
 
