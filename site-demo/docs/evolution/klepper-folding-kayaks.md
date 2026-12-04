@@ -1,5 +1,6 @@
 ---
 title: "Klepper:折叠艇的百年船厂"
+description: "从裁缝阁楼到世界第一大折叠艇厂:120.75马克的第一条艇、奥运奖牌、两次跨洋、马岛战火、大火与复活——Klepper百年企业史综述。"
 created: 2026-12-04
 updated: 2026-12-04
 type: entity

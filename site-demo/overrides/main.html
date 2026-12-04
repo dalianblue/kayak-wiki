@@ -1,14 +1,15 @@
 {% extends "base.html" %}
 
 {% block extrahead %}
+  {% set pg_desc = (page.meta.description if page and page.meta else none) or (page.description if page else none) %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.site_name }}">
   <meta property="og:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
-  <meta property="og:description" content="{{ page.description | default(config.site_description, true) }}">
+  <meta property="og:description" content="{{ pg_desc | default(config.site_description, true) }}">
   <meta property="og:url" content="{{ page.canonical_url }}">
   <meta property="og:image" content="https://kayakpedia.cn/assets/logo-share.jpg">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
-  <meta name="twitter:description" content="{{ page.description | default(config.site_description, true) }}">
+  <meta name="twitter:description" content="{{ pg_desc | default(config.site_description, true) }}">
   <meta name="twitter:image" content="https://kayakpedia.cn/assets/logo-share.jpg">
 {% endblock %}
