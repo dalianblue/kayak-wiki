@@ -31,7 +31,7 @@ plugins:
 extra_javascript:
   - assets/wx-share.js?v=7
 extra_css:
-  - stylesheets/custom.css
+  - stylesheets/custom.css?v=2
 
 markdown_extensions:
   - attr_list

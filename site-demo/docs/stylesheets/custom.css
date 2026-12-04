@@ -28,11 +28,17 @@
   border-left: 4px solid var(--card-accent, #2f6f8f);
   background: var(--card-bg, #eef4f8);
   border-radius: 6px;
-  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-left-color 0.18s ease;
 }
-.md-typeset .grid.cards > ul > li:hover {
+/* 悬停: material 主题自带 .grid.cards li:hover { border-color: #0000 } 会把左色条抹掉
+   （"边框消失换阴影"的官方视觉语言）——这里显式保住色条并提亮，视觉锚点连续；
+   focus-within（键盘 Tab）同款处理；不支持 color-mix 的旧浏览器整条声明无效，
+   回落为基础色条，线不会消失 */
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ul > li:focus-within {
   transform: translateY(-2px);
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.10);
+  border-left-color: color-mix(in srgb, var(--card-accent, #2f6f8f) 78%, #fff);
 }
 .md-typeset .grid.cards > ul > li:nth-child(1) { --card-accent: #2f6f8f; --card-bg: #eef4f8; }
 .md-typeset .grid.cards > ul > li:nth-child(1) strong { color: #275d79; }
