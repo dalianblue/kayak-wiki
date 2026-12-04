@@ -1,5 +1,6 @@
 ---
 title: "Feathercraft:把船背在背上的四十年"
+description: "从七岁邻居的木框帆布艇,到温哥华格兰维尔岛的阁楼船坞:加拿大折叠艇传奇Feathercraft的四十年——K1/K2远征、K-Light轻量革命、蒙皮活体设计哲学与2016年散场。"
 created: 2026-12-04
 updated: 2026-12-04
 type: entity
