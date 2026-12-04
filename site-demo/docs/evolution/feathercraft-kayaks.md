@@ -51,7 +51,9 @@ contested: true        # 首售年份1981(官网)vs1982(2007访谈)两源并存;
 
 ## 产品体系:三条变化线
 
-Feathercraft 的型号谱系围绕"远征-轻量"两个极点展开。以下选取官方 assembly 页中的代表型号展开,不做全表。
+Feathercraft 的型号谱系围绕“远征-轻量”两个极点展开。以下选取官方 assembly 页中的代表型号展开,不做全表。
+
+![Feathercraft 产品资料图:"蒙皮艇的传奇性能"。《The Seas & Us》第 18 章插图,© Doug Simpson,授权使用](../assets/feathercraft/fc_brand_ad.jpg)*Feathercraft 产品资料图:"蒙皮艇的传奇性能"(THE LEGENDARY PERFORMANCE OF SKIN KAYAKS),蒙皮下可见艇架结构。《The Seas & Us》第 18 章插图,© Doug Simpson,授权使用。*
 
 **K1 Expedition(单人远征线)**:官方档案列初代于 1980 年——15 英尺 10 英寸、48 磅,拉链甲板配内置防浪裙。1990 年改玻璃钢座圈,并加入艏艉舱口与海袜(sea sock,蒙皮艇使用海袜在当时是新鲜事物,按官方回顾口径);1998 年骨架重新设计,艇身加长至 16 英尺 6 英寸、艏部上翘,**骨架更轻**(指改款骨架,不据此推定整艇轻于初代的 48 磅);2000 年蒙皮全面改用可焊接聚氨酯;2006 年玻璃钢座圈再改为内置座圈系统。
 
