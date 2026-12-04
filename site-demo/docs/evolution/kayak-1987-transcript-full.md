@@ -27,6 +27,12 @@ contested: false
 > 影像与原叙事版权归出品方所有；本页为中译学习笔记，供中文读者对照原片使用，
 > 权利方如有异议请联系即下架。阿留申详页（编排中，待原作者审阅后上线）的"影片口径"事实均以本页为准。
 
+<div class="video-embed" id="kayak-video-box">
+  <iframe id="kayak-video" src="https://player.bilibili.com/player.html?bvid=BV1rM4y1Y734&page=1&high_quality=1&danmaku=0&autoplay=0" scrolling="no" frameborder="no" allowfullscreen="true" allow="encrypted-media; fullscreen; picture-in-picture"></iframe>
+</div>
+
+<p class="video-hint">🎬 播放器已内嵌——点击下方任何一句译文，视频自动跳到对应画面。</p>
+
 
 
 [[音乐播放] 演示者 1：阿拉斯加皮划艇的发展已有 5，000 多年的](https://www.bilibili.com/video/BV1rM4y1Y734/?t=0)
