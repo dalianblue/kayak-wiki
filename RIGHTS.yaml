@@ -589,3 +589,13 @@ photos:
     evidence: ['施主whisper-large-v3-turbo自行转写518段(剔除48静音幻觉)', 'B站页面元数据', '站内考证(演变页⑤⑤b+qajaqusa.org)']
     notes: 译注页(evolution/modern-greenland-kayaking-full.md)=施主转写+AI辅助初译待施主终审(页头已注明); 科普页(evolution/modern-greenland-kayaking.md)=自写综述; 与1987影片页姊妹篇
     # 1204补: 格陵兰语(Kalaallisut)原声段站长拍板忽略不作听译; 英文段以线上初译版为准
+
+  seas-and-us-zh:
+    title: 《The Seas & Us》/《海洋与我们:划桨者的探险之旅&我们如何停止伤害海洋》(Doug Simpson 著, 44章中译稿)
+    author: Doug Simpson (©); 中译=站长提供(译权状态待确认)
+    rights: uncleared   # 站内用法=事实锚+短引署名("辛普森在《The Seas & Us》中写道"), 不转录大段; 中译引文的转载权随译权确认后升级
+    scope: reference
+    ingested: 2026-12-04
+    evidence: ['施主提供protect-ocean-master.zip(44章md+img, 中译)', '官网our-story/assembly/hull', 'fullmoon 2007访谈', 'PaddlingMag 2020']
+    notes: 用于evolution/feathercraft-kayaks页; blog仓库存/tmp/fc_blog(临时)+关键引文已随稿件入库; 建议施主确认Simpson译权后升级RIGHTS
+    # 1204补: 施主确认"这里的图片都可以用,simpson老爷子授权过"——blog图片授权成立(挚友转达免凭证口径); blog配图3张已入assets/feathercraft; 中译文本译权仍待确认, 引文保持短引口径
