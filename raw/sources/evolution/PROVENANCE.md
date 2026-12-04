@@ -1,0 +1,6 @@
+# 演变总览页配图 (1204)
+1. faltboote01.jpg → assets/evolution/faltboot.jpg — Faltboote01.jpg, Commons, CC BY-SA 3.0 (de.wikipedia M.Kenneweg)
+2. nordkapp_river.jpg → assets/evolution/nordkapp.jpg — Kayak,Nordkapp,kajak,river.jpg, Commons, CC BY-SA 4.0 (Jepz11)
+3. blue_kayak_ckws.jpg → assets/evolution/modern_seakayaks.jpg — Blue Kayak in CKWS A 299.jpg, Commons, CC BY-SA 4.0 (Ciacho5)
+站内复用: thule/fig-covering-kayak.jpg(①站) + arctic-origin/krabbe_ammassalik.jpg(⑤站)
+- modern_seakayaks.jpg (Blue Kayak CKWS): vision复核=室内船库悬挂的传统木骨架蒙皮艇, 非"现代量产海划艇"——④站弃用不入库(1204)
