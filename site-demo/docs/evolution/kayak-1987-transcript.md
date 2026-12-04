@@ -5,7 +5,7 @@ updated: 2026-12-02
 type: concept
 tags: [历史存档, 科普, 演变路线]
 sources:
-  - evolution/kayak-1987-transcript-full.md（施主逐句中译，本站 own 资产）
+  - evolution/kayak-1987-transcript-full.md（站长逐句中译，本站 own 资产）
   - 《Kayak》(ASL-0355-Video)，1987，阿拉斯加州教育部 / Pacific Communications 出品；Zimmerly & Heath 讲解
 rights: own            # 本页文字=本站自写科普；影像与原叙事版权=阿拉斯加州教育部(1987)，原片免费公开
 license: CC BY-SA 4.0
