@@ -18,6 +18,7 @@ __pycache__/
 !site-demo/docs/assets/*.webp
 !site-demo/docs/assets/diy/*.jpg
 !site-demo/docs/assets/alutiiq-hats/*.jpg
+!site-demo/docs/assets/arctic-origin/*.jpg
 !site-demo/docs/assets/aleut/*.jpg
 !site-demo/docs/assets/hunting/*.jpg
 !site-demo/docs/assets/thule/*.jpg
