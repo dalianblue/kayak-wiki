@@ -27,6 +27,9 @@ function beacon(obj) {
         var d;
         try { d = JSON.parse(t); } catch (e) { beacon({ err: 'sign json fail' }); return; }
         if (!d.ok) { beacon({ err: 'sign:' + (d.error || 'unknown') }); return; }
+        beacon({ probe: 'config_called' });
+        var readySeen = false;
+        setTimeout(function () { if (!readySeen) beacon({ probe: 'config_timeout' }); }, 10000);
         wx.config({
           debug: false,
           appId: d.appId,
@@ -37,6 +40,7 @@ function beacon(obj) {
                       'onMenuShareAppMessage', 'onMenuShareTimeline']
         });
         wx.ready(function () {
+          beacon({ probe: 'ready' }); readySeen = true;
           var img = document.querySelector('.md-content img[src$=".jpg"], .md-content img[src$=".jpeg"], .md-content img[src$=".png"], article img[src$=".jpg"], article img[src$=".png"]');
           var imgUrl = 'https://kayakpedia.cn/assets/logo-share.jpg';
           if (img && img.getAttribute('src')) {
@@ -44,28 +48,31 @@ function beacon(obj) {
           }
           var descMeta = document.querySelector('meta[property="og:description"], meta[name="description"]');
           var link = location.href.split('#')[0];
-          var title = document.title.replace(/ - 皮划艇知识库$/, '') || '皮划艇知识库';
+          var title = '诊断A-1205 ' + (document.title.replace(/ - 皮划艇知识库$/, '') || '皮划艇知识库');
           var shareData = {
             title: title,
             desc: (descMeta && descMeta.content) || '皮划艇历史与经验档案——新手入门、划行日志、船型谱系',
             link: link,
             imgUrl: imgUrl
           };
-          // 新接口(1.6): 失败回传诊断, 成功静默
+          // 新接口(1.6): v9诊断期成功/失败均回传(收案后恢复成功静默)
           wx.updateAppMessageShareData({
             title: shareData.title,
             desc: shareData.desc,
             link: shareData.link,
             imgUrl: shareData.imgUrl,
+            success: function () { beacon({ probe: 'appshare_set:success' }); },
             fail: function (res) { beacon({ err: 'appshare:fail:' + ((res && res.errMsg) || '') }); }
           });
           wx.updateTimelineShareData({
             title: title, link: link, imgUrl: imgUrl,
+            success: function () { beacon({ probe: 'timeline_set:success' }); },
             fail: function (res) { beacon({ err: 'timeline:fail:' + ((res && res.errMsg) || '') }); }
           });
           // 旧接口双挂兜底(注册不生效的客户端由旧接口接管)
           if (wx.onMenuShareAppMessage) wx.onMenuShareAppMessage(shareData);
           if (wx.onMenuShareTimeline) wx.onMenuShareTimeline({ title: title, link: link, imgUrl: imgUrl });
+          beacon({ probe: 'oldmenu_set:ok' });
         });
         wx.error(function (e) { beacon({ err: 'config:' + ((e && e.errMsg) || '') }); });
       })
