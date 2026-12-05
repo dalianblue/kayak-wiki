@@ -42,4 +42,4 @@ raw/rights/
 .deploy.lock
 
 # Qajaq Journal 源PDF(会员刊物版权, 仅本地)
-source_docs/
+source_docs/*.pdf
