@@ -49,4 +49,37 @@ ls -1dt /www/wwwroot/kayakpedia_bak_* 2>/dev/null | tail -n +2 | xargs -r mv -t 
 ls -1dt /www/kayakpedia_bak_archive/kayakpedia_bak_* 2>/dev/null | tail -n +4 | xargs -r rm -rf
 ls -1dt /www/kayakpedia_bak_archive/kayak_bak_* 2>/dev/null | tail -n +4 | xargs -r rm -rf
 ls -1dt /www/kw_precheck_* 2>/dev/null | tail -n +2 | xargs -r rm -rf
+# ⑥ IndexNow 推送(必应快速收录): 本次部署变更页面自动推送, 失败不阻塞
+IN_KEY="76c25938dc0aaf08f328d906e6d0a193"
+if [ "$LAST" != "none" ] && [ -f /www/wwwroot/kayakpedia/sitemap.xml ]; then
+  CHANGED=$(git diff --name-only "$LAST" "$TARGET" -- 'site-demo/docs/*.md' 2>/dev/null | head -20)
+  if [ -n "$CHANGED" ]; then
+    python3 - "$IN_KEY" $CHANGED <<'PYEOF' 2>/dev/null || LOG "注意: IndexNow推送失败(不阻塞部署)"
+import sys, json, re, urllib.request
+key = sys.argv[1]
+changed = sys.argv[2:]
+urls = re.findall(r'<loc>([^<]+)</loc>', open('/www/wwwroot/kayakpedia/sitemap.xml', encoding='utf-8').read())
+bystem = {u.replace('https://kayakpedia.cn/', '').rstrip('/'): u for u in urls}
+push = set()
+for f in changed:
+    stem = f.replace('site-demo/docs/', '').removesuffix('.md')
+    if stem in bystem:
+        push.add(bystem[stem])
+    else:
+        tail = stem.split('/')[-1]
+        for u in urls:
+            if u.rstrip('/').endswith('/' + tail):
+                push.add(u); break
+if not push:
+    sys.exit(0)
+body = json.dumps({"host": "kayakpedia.cn", "key": key,
+                   "keyLocation": f"https://kayakpedia.cn/{key}.txt",
+                   "urlList": sorted(push)}).encode()
+req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body,
+                             headers={'Content-Type': 'application/json; charset=utf-8'})
+r = urllib.request.urlopen(req, timeout=15)
+print(f"IndexNow: 推送{len(push)}个URL -> HTTP {r.status}")
+PYEOF
+  fi
+fi
 LOG "部署完成 $TARGET (旧版轮换至 /www/kayakpedia_bak_archive/)"
