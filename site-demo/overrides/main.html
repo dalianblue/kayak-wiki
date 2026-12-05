@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 
 {% block extrahead %}
+  <meta name="baidu-site-verification" content="codeva-ySeMtEXyaK" />
   {% set pg_desc = (page.meta.description if page and page.meta else none) or (page.description if page else none) %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.site_name }}">
