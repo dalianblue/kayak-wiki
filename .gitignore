@@ -40,3 +40,6 @@ raw/rights/
 !raw/books/**/images/*
 .deployed_sha
 .deploy.lock
+
+# Qajaq Journal 源PDF(会员刊物版权, 仅本地)
+source_docs/
