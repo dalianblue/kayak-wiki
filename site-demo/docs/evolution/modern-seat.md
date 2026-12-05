@@ -104,3 +104,4 @@ PaddlingMag 2026 年评测描述了 Flex 4 随划桨动作的弹性弯曲;其舒
 - [格陵兰 qajaq 详页](greenland-qajaq.md)——量体裁衣与"艇为猎人之衣"的源头
 - [演变路线](index.md)④站——现代艇型分化 / [英式海划革命](british-sea-kayak.md)——现代海划艇的设计源头
 - [澎逸:谱系对照下的可能演进方向](../build/pengyi/improvements.md)——折叠艇座舱可参考的部分接触与适配原则
+- [四类桨选购指南](paddle-selection.md)——格陵兰/阿留申/平叶/勺子桨的选购
