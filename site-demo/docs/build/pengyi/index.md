@@ -1,7 +1,7 @@
 ---
 title: "澎逸羽船系列·产品总览（转载）"
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-05
 type: entity
 tags: [建造, 装备演变, 历史存档]
 sources:
@@ -139,6 +139,10 @@ contested: false
 ### 改装指南
 - 🔧 [座椅改装指南](seat-mod.md) - 座椅系统改装教程
 - 🔧 [脚蹬改装指南](footrest-mod.md) - 脚蹬系统改装教程
+
+### 谱系对照
+- 📐 [三条技术路线:Klepper、Feathercraft 与澎逸](../../evolution/folding-tech-split.md) - 技术分野六维对照
+- 🔭 [可能演进方向:验证、维修与轻量化](improvements.md) - 谱系对照下的八条方向与安全红线(DIY 视角)
 
 ### 关于我们
 - 📖 [拾遗之羽船诞生](origin-story.md) - 羽船创始人的十年研发故事

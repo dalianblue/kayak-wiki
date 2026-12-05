@@ -2,7 +2,7 @@
 title: "Klepper:折叠艇的百年船厂"
 description: "从裁缝阁楼到世界第一大折叠艇厂:120.75马克的第一条艇、奥运奖牌、两次跨洋、马岛战火、大火与复活——Klepper百年企业史综述。"
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 type: entity
 tags: [历史存档, 船型, 装备演变]
 sources:
@@ -95,6 +95,7 @@ Aerius 系列是 Klepper 对自己的重新发明,也是整个折叠艇行当的
 ## 延伸阅读
 
 - [Feathercraft:把船背在背上的四十年](feathercraft-kayaks.md)——北美西海岸的四十年新传统(本站的对照样本)
+- [三条技术路线:Klepper、Feathercraft 与澎逸](folding-tech-split.md)——两系技术分野的六维对照与澎逸的谱系位置
 - [英式海划革命](british-sea-kayak.md)——折叠艇远征叙事(Römer/Speck/Lindemann)的完整详账
 - [演变路线](index.md)②站——折叠艇在皮划艇技术演变中的位置
 - [澎逸羽船](../build/pengyi/index.md)——同一原理的当代中国案例

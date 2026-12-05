@@ -2,7 +2,7 @@
 title: "Feathercraft:把船背在背上的四十年"
 description: "从七岁邻居的木框帆布艇,到温哥华格兰维尔岛的阁楼船坞:加拿大折叠艇传奇Feathercraft的四十年——K1/K2远征、K-Light轻量革命、蒙皮活体设计哲学与2016年散场。"
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 type: entity
 tags: [历史存档, 船型, 装备演变]
 sources:
@@ -82,11 +82,12 @@ Feathercraft 的用户画像,是"把艇装包、坐浮筒飞机、去硬壳艇�
 
 2016 年 12 月,格兰维尔岛的店铺关门;2017 年起不再生产整艇,四十年生产史结束。但故事没有落幕:官网至今挂着一行字——**"岛上的店关了,地下室还有一个活跃的零件商店"**,部分年代的替换件仍可购买(官网口径,动态信息)。停产的具体原因未见官方说明;此后的写作显示,辛普森把注意力更多转向海洋与环境——《The Seas & Us》四十四章,从海洋酸化写到原始森林、鲑鱼、原住民、冰川与珊瑚。
 
-而 Feathercraft 的设计基因也在继续旅行。在本站[中国支脉](../build/pengyi/index.md)的故事里,2016 年——恰是 Feathercraft 停产那年——澎逸的老吴想在国内做蒙皮艇,朋友 Kurt 从美国带回来一条 **1999 年的 K-Light**,无偿借他参考。那条 K-Light 成了早期设计参考之一。
+而 Feathercraft 的设计基因也在继续旅行。在本站[中国支脉](../build/pengyi/index.md)的故事里,2016 年 Feathercraft 停产的消息触动了澎逸的老吴;2021 年他在国内的首次尝试未成;2023 年 5 月,朋友 Kurt 从美国带回来一条 **1999 年的 K-Light**,无偿借他参考。那条 K-Light 成了早期设计参考之一(时间线按[羽船诞生记](../build/pengyi/origin-story.md)口径)。
 
 ## 延伸阅读
 
 - [Klepper:折叠艇的百年船厂](klepper-folding-kayaks.md)——欧洲传统的对照样本
+- [三条技术路线:Klepper、Feathercraft 与澎逸](folding-tech-split.md)——两系技术分野的六维对照与澎逸的谱系位置
 - [演变路线](index.md)②站——折叠艇在皮划艇技术演变中的位置 / [英式海划革命](british-sea-kayak.md)——远征叙事详账
 - [澎逸羽船](../build/pengyi/index.md)——K-Light 的中国后裔
 - Doug Simpson,《The Seas & Us》(海洋保护博客,44 章);官方档案:feathercraft.com(our-story / assembly / hull / kayak-models)
