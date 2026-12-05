@@ -13,7 +13,7 @@ sources:
   - paddling.com / touringkayaks.com / kayakacademy.com / rei.com(欧桨选购口径, 2026-12-05取档)
   - nigelfosterdesigns.com(Nigel Foster官网) / point65.com about页 / Wikipedia Nigel Foster (kayaker) / Point 65 Workbook 2025(Nigel Foster AIR/GS规格)
   - 本站 [演变路线](index.md) / [格陵兰 qajaq 详页](greenland-qajaq.md) / [阿留申 iqyax](aleut-baidarka.md)
-rights: own            # 正文为原创资料整理,非四类桨对比实测;引用观点按来源注明; 第五节含Nigel Foster签名桨站长实拍与体感口径
+rights: own            # 正文为原创资料整理,非四类桨对比实测;引用观点按来源注明; 第五节含Nigel Foster签名桨资料与体感口径(照片摄影:胡斌,绍兴)
 license: CC BY-SA 4.0
 confidence: medium
 contested: true        # 阿留申桨设计存在两说(tuktupaddles所述当代有肩形态 vs willowleaf论坛所述现行无肩+背脊设计); 格陵兰桨尺寸区间=所引桨匠口径非标准; "勺子桨"取spoon blade欧桨截面释义; 性能表述均为所引来源口径下的通常趋势
@@ -57,10 +57,10 @@ tuktupaddles 所述的当代有肩形态:叶面一侧微凸、另一侧近平且
 
 按 touringkayaks 的截面比较口径,勺形叶通常被概括为前冲有力,但在支撑、滚转等多样动作上的表现相对逊色;kayakacademy 的选购说明认为,其他条件相近时,叶面曲度越大通常越不容错。所引资料建议初学者可从平叶或二面角叶起步。
 
-![站长实拍:Point 65 Sweden Nigel Foster签名桨两叶,亮面发力面印Point 65标志,哑光背面印Nigel Foster草书](../assets/paddle-nigelfoster.jpg)
-*图:站长实拍——Point 65 Sweden Nigel Foster 签名桨的两面:亮面发力面印 Point 65 标志,哑光背面印设计师草书签名(站长摄)。*
+![胡斌摄(绍兴):Point 65 Sweden Nigel Foster签名桨两叶,亮面发力面印Point 65标志,哑光背面印Nigel Foster草书](../assets/paddle-nigelfoster.jpg)
+*图:Point 65 Sweden Nigel Foster 签名桨的两面:亮面发力面印 Point 65 标志,哑光背面印设计师草书签名(摄于绍兴,摄影:胡斌)。*
 
-**案例:Nigel Foster 签名桨——平叶与勺形之间的中间点。**英国海划先驱 Nigel Foster(1977 年首次环冰岛皮划艇,BCU 五级教练,多本海划教材作者;2007 年起任瑞典 Point 65 研发主管——官网与 Wikipedia 口径)设计了以自己名字命名的签名桨,分 AIR(全碳+泡沫芯叶,690–740g)与 GS(玻纤泡沫芯叶+碳杆,790–800g)两版,205–215cm、Vario 系统可调角度(Point 65 口径)。站长实拍与体感口径:这把桨的叶面截面**介于平叶与勺形之间**——发力面平滑微凹,比平叶多一分抱水,比深勺多一分容错(官网称泡沫芯叶的 smooth face and back 设计服务于精准操控),正好是本节光谱中间点的实物例证。
+**案例:Nigel Foster 签名桨——平叶与勺形之间的中间点。**英国海划先驱 Nigel Foster(1977 年首次环冰岛皮划艇,BCU 五级教练,多本海划教材作者;2007 年起任瑞典 Point 65 研发主管——官网与 Wikipedia 口径)设计了以自己名字命名的签名桨,分 AIR(全碳+泡沫芯叶,690–740g)与 GS(玻纤泡沫芯叶+碳杆,790–800g)两版,205–215cm、Vario 系统可调角度(Point 65 口径)。体感与实拍口径(摄影:胡斌):这把桨的叶面截面**介于平叶与勺形之间**——发力面平滑微凹,比平叶多一分抱水,比深勺多一分容错(官网称泡沫芯叶的 smooth face and back 设计服务于精准操控),正好是本节光谱中间点的实物例证。
 
 ![碳纤维欧桨的勺形叶面特写:发力面凹陷与碳纤维斜纹清晰可见](../assets/paddle-euro.jpg)
 *图:碳纤维欧桨的勺形叶面特写——发力面凹陷与碳纤维斜纹清晰可见(kayakacademy 口径:现代欧桨叶面普遍带一定曲度)(图片来源:Wikimedia Commons"Kajak-veslo-karbonsko-slika",摄影 Tijanaaaa997,CC BY-SA 4.0)。*
