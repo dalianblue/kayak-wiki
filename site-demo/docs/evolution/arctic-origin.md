@@ -1,5 +1,6 @@
 ---
 title: "海洋舟的北极起源"
+description: 海洋舟的北极起源——狩猎功能塑造的皮划艇设计史。
 created: 2026-12-04
 type: entity
 tags: [历史存档, 阿拉斯加, 格陵兰]

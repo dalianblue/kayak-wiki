@@ -1,5 +1,6 @@
 ---
 title: 阿留申 iqyax——分叉艏的活标本
+description: 阿留申iqyax皮划艇——分叉艏、漂流木骨架与海狮皮蒙皮的活标本。
 created: 2026-11-14
 updated: 2026-12-03
 type: concept

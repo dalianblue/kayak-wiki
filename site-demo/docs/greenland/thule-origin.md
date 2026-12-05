@@ -1,5 +1,6 @@
 ---
 title: 格陵兰因纽特人的起源：两次主要扩展，一次技术使能的东迁
+description: 格陵兰因纽特人起源——两次主要扩展与技术使能的东迁。
 created: 2026-11-16
 updated: 2026-12-03
 type: concept

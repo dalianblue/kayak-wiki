@@ -1,5 +1,6 @@
 ---
 title: "《Kayak》（1987）影片译注——皮划艇五千年（中译全文）"
+description: 《Kayak》(1987)影片逐句中译——北极皮划艇史纪录片台词与时间戳对照。
 created: 2026-11-14
 updated: 2026-11-14
 type: entity

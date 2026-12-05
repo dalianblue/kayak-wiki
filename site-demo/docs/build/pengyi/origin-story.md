@@ -1,5 +1,6 @@
 ---
 title: "拾遗之羽船诞生（创始人故事）（转载）"
+description: 澎逸羽船诞生拾遗——海帕龙定制与黄金梅丽号标志的缘分。
 created: 2026-11-14
 updated: 2026-11-14
 type: entity

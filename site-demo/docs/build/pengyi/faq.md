@@ -1,5 +1,6 @@
 ---
 title: "常见问题 FAQ（转载）"
+description: 澎逸羽船常见问题解答——甲板面料保养与使用答疑。
 created: 2026-11-14
 updated: 2026-11-14
 type: entity

@@ -1,5 +1,6 @@
 ---
 title: 做一顶 chagudax̂——阿留申弯木猎帽的现代复刻
+description: 阿留申弯木猎帽chagudax的现代复刻教程。
 created: 2026-12-03
 updated: 2026-12-03
 type: howto

@@ -1,5 +1,6 @@
 ---
 title: 复刻一支 Norsaq——投掷板的材料、尺寸与装填
+description: Norsaq投掷板复刻——材料、尺寸与装填,含Nansen《Eskimo Life》一手记载。
 created: 2026-11-16
 updated: 2026-12-02
 type: concept

@@ -1,5 +1,6 @@
 ---
 title: 装备系统：Nansen 笔下的狩猎装备（鱼镖/投掷板/浮囊/kaiak 构造）
+description: 格陵兰狩猎装备系统——Nansen俯视全装图与技术规格参考。
 created: 2026-11-15
 updated: 2026-12-03
 type: concept

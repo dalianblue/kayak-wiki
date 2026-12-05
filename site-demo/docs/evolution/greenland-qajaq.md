@@ -1,5 +1,6 @@
 ---
 title: 格陵兰 qajaq——猎人之衣
+description: 格陵兰qajaq详解——艇随猎人定制的猎具哲学与冰海生存设计。
 created: 2026-11-14
 updated: 2026-11-14
 type: concept

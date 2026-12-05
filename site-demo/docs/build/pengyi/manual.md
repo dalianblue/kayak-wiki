@@ -1,5 +1,6 @@
 ---
 title: "羽船系列组装说明书（转载）"
+description: 澎逸羽船系列说明书——组装与使用全流程。
 created: 2026-11-14
 updated: 2026-11-14
 type: entity

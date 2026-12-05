@@ -1,5 +1,6 @@
 ---
 title: "澎逸羽船系列·产品总览（转载）"
+description: 澎逸羽船系列——蒙皮折叠皮划艇,轻量便携,致敬阿拉斯加划艇旅行设计。
 created: 2026-11-14
 updated: 2026-12-05
 type: entity

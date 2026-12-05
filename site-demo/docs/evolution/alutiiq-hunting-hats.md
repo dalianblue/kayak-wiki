@@ -1,5 +1,6 @@
 ---
 title: "Alutiiq 猎帽:把猎人变成猎手的面具"
+description: Alutiiq猎帽——1816年Choris版画中的木质帽具考证。
 created: 2026-12-04
 type: entity
 tags: [历史存档, Alutiiq, 阿拉斯加]

@@ -1,5 +1,6 @@
 ---
 title: "吴树升简介（转载）"
+description: 吴树升简介——2003年起专注大众皮划艇运动的设计开发与推广。
 created: 2026-11-14
 updated: 2026-11-14
 type: entity

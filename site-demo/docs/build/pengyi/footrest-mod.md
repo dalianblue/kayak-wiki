@@ -1,5 +1,6 @@
 ---
 title: "羽船脚蹬改装指南（转载）"
+description: 澎逸羽船脚踏系统DIY改装——拆除原脚蹬与备用件保留步骤。
 created: 2026-11-14
 updated: 2026-11-14
 type: entity

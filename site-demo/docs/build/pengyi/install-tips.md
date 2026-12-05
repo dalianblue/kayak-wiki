@@ -1,5 +1,6 @@
 ---
 title: "安装技巧（转载）"
+description: 澎逸羽船装配技巧——型板插入方向、龙骨杆定位等易错点详解。
 created: 2026-11-14
 updated: 2026-11-14
 type: entity

@@ -1,5 +1,6 @@
 ---
 title: 狩猎一日：跟着 Boas 出海
+description: 狩猎一日——跟随Boas出海的格陵兰猎人日常。
 created: 2026-11-15
 updated: 2026-12-03
 type: concept

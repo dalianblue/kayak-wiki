@@ -1,5 +1,6 @@
 ---
 title: "羽船座椅改装指南（转载）"
+description: 澎逸羽船45座椅DIY改装指南——步骤与材料清单。
 created: 2026-11-14
 updated: 2026-11-14
 type: entity

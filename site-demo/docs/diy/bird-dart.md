@@ -1,5 +1,6 @@
 ---
 title: 复建一支格陵兰投掷镖——从选料到削尖
+description: 格陵兰投掷镖(鸟镖)复刻——从选料到削尖,含Nansen 1893年一手记录。
 created: 2026-11-15
 updated: 2026-12-02
 type: concept

@@ -1,5 +1,6 @@
 ---
 title: "格陵兰桨法:划法(Greenland Technique: Strokes)译注"
+description: 格陵兰桨划法译注——斜刃划法、握桨、抓水与划桨高度(Greg Stamer/Qajaq USA)。
 created: 2026-12-05
 type: entity
 tags: [格陵兰, 桨法, 译注]

@@ -1,5 +1,6 @@
 ---
 title: "皮划艇五千年——从一部1987年的影片说起"
+description: 皮划艇五千年——1987年阿拉斯加《Kayak》影片的科普解读。
 created: 2026-12-02
 updated: 2026-12-02
 type: concept

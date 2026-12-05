@@ -1,5 +1,6 @@
 ---
 title: "现代格陵兰皮划艇运动——复兴二十年后的世界"
+description: 现代格陵兰皮划艇运动解读——复兴二十年后的锦标赛、绳操与Qajaq USA生态。
 created: 2026-12-04
 updated: 2026-12-04
 type: entity

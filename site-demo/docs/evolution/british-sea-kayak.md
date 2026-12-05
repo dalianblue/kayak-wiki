@@ -1,5 +1,6 @@
 ---
 title: 英式海划革命——从 Rob Roy 到 Nordkapp
+description: 英式海划革命——从Rob Roy到Nordkapp的三步接力史。
 created: 2026-11-14
 updated: 2026-11-14
 type: concept
