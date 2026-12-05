@@ -8,6 +8,7 @@ set -u
 REPO=/root/workspace/kayak-wiki
 WT=$REPO/.deploy-wt
 STATE=$REPO/.deployed_sha          # 部署状态标记: 最后一次成功部署的origin/main SHA
+mkdir -p /www/kayakpedia_bak_archive 2>/dev/null
 LOG() { echo "$(date '+%F %T') $*"; }
 
 exec 9>"$REPO/.deploy.lock"
@@ -43,6 +44,9 @@ echo "$TARGET" > "$STATE"
 cd "$REPO" && git worktree remove --force "$WT"
 git merge --ff-only origin/main --quiet 2>/dev/null   # 本地快进, 防同提交反复重建
 # ⑤ backup单份轮换
-ls -1dt /www/wwwroot/kayak_bak_* 2>/dev/null | tail -n +2 | xargs -r mv -t /tmp/ 2>/dev/null
-ls -1dt /www/wwwroot/kayakpedia_bak_* 2>/dev/null | tail -n +2 | xargs -r mv -t /tmp/ 2>/dev/null
-LOG "部署完成 $TARGET (旧版轮换至 /tmp/)"
+ls -1dt /www/wwwroot/kayak_bak_* 2>/dev/null | tail -n +2 | xargs -r mv -t /www/kayakpedia_bak_archive/ 2>/dev/null
+ls -1dt /www/wwwroot/kayakpedia_bak_* 2>/dev/null | tail -n +2 | xargs -r mv -t /www/kayakpedia_bak_archive/ 2>/dev/null
+ls -1dt /www/kayakpedia_bak_archive/kayakpedia_bak_* 2>/dev/null | tail -n +4 | xargs -r rm -rf
+ls -1dt /www/kayakpedia_bak_archive/kayak_bak_* 2>/dev/null | tail -n +4 | xargs -r rm -rf
+ls -1dt /www/kw_precheck_* 2>/dev/null | tail -n +2 | xargs -r rm -rf
+LOG "部署完成 $TARGET (旧版轮换至 /www/kayakpedia_bak_archive/)"
