@@ -49,6 +49,8 @@
 
 ### 1.2 时间线（何年何地/影响力/中断）
 
+> ⚠ 出版年口径说明:§1.1 已明确"出版年卷内未见,据 Schulhof 1928 年文后'紧随其后出版'推定 1928–29";本节及下表的"1928"简写沿用该推定口径,非独立证据。站内页面一律采用"约1928–29(推定)"审慎写法。
+
 - **1927-07-30，首次公开演示翻滚复位**：原文开篇即宣布——"On July 30, 1927, to the amazement of the experienced paddling fraternity, I became the first European sportsman to successfully right himself in a kayak following an upset."（扫7）。**地点卷内未载**。⚠ 任务简报所记"1911年前后"与本卷原文不符——卷内唯一日期即 1927 年 7 月 30 日，站内引用一律按 1927。
 - **自学路径**：无爱斯基摩人传授——据编者，他"explored the Inuit origins of the kayak"并以爱斯基摩技法为"corrective"（扫4）；技法底本来自 Nansen《Eskimoleben》的观察描述（Pawlata 引 Nansen 原文并指出 Nansen 本人并不会滚——"Nansen was not a man who actually knew how to perform the recovery maneu-ver«" [OCR待核：句读乱码]（扫14））。第一次试滚还背了充满气的气囊防身："I had a fully inflated airbag strapped to my back when I made my first trial effort… I shot up from the surface of the water and back into a balanced position like a ball."（扫10 脚注）。
 - **1928**：以维也纳俱乐部成员身份出书（扉页标注 1928，扫7）；同年 Schulhof 在 Kanu-Sport 第42卷发表自己的复位法，Pawlata 书"紧随其后"出版（扫29）。
