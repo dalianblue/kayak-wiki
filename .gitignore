@@ -16,6 +16,7 @@ __pycache__/
 # 公开层小资产例外(资产纪律: 资产是内容, 必须进git; ≤500KB)
 !site-demo/docs/assets/*.jpg
 !site-demo/docs/assets/*.webp
+!site-demo/docs/assets/*.png
 !site-demo/docs/assets/diy/*.jpg
 !site-demo/docs/assets/alutiiq-hats/*.jpg
 !site-demo/docs/assets/arctic-origin/*.jpg
