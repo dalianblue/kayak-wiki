@@ -1,10 +1,11 @@
 ---
 title: "《现代格陵兰皮划艇运动》影片译注——逐句中译全文"
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 type: entity
 tags: [历史存档, 格陵兰, 复兴运动]
 sources:
+  - 施主1205二次核对版转写稿(whisper-large-v3-turbo→人工勘误: 剔除静音幻觉段, Kalaallisut滚翻术语对照官方序列还原)
   - pipeline/mgk/translations_all.json (站长whisper转写→AI辅助初译)
   - B站 BV1a44y1w7Mm (搬运源)
 rights: own            # 仅指本站转写整理与译注表达; 不包括影片及其原台词
@@ -21,22 +22,13 @@ contested: false
 > **影片**:《Modern Greenland Kayaking》,2008年出品,68分钟(转写与片头信息;影片版权归相应权利人,权利主体待核;本页嵌入 B 站搬运,上传授权未核实)。
 > 记录格陵兰复兴约二十年后的生态:西西缪特全国冠军赛、绳操、马利基亚克·帕迪利亚、1998年访美连接、德尔马瓦静修营、SSTIKS、Qajaq USA与DIY建艇。
 > **B站搬运**:[BV1a44y1w7Mm](https://www.bilibili.com/video/BV1a44y1w7Mm/)(本页时间戳链接跳转至此;UP主"被风吹过的Jiakai")。
-> **转写**:站长以 whisper-large-v3-turbo 自行转写(518段, 剔除静音幻觉后401段; 1204施主提供增注版, Kalaallisut段标注占位来源);**中译**:AI辅助初译, **待站长终审**——格陵兰语原声段转写不可靠, 已标注;人名地名多处据转写音译(存疑处随文标注)。
-> **(2026-12-04 上线为初译版。格陵兰语(Kalaallisut)原声段经站长 1204 拍板忽略,不作听译,已以占位标注;英文段落如有误译欢迎指正。)**
+> **转写与重译**:站长以 whisper-large-v3-turbo 转写(518段);**1205 施主人工二次核对**——剔除音乐/静音幻觉段与重复串,滚翻比赛段的格陵兰语术语播报**对照官方序列逐一还原**(19/20/22/24/25/29号动作名已按施主勘误稿译出)。**中译**:AI辅助初译(1204),1205 按二次核对稿修订:删片头幻觉句、补全断裂长句、修正时间戳错位、术语与人名音近勘正。格陵兰语原声段不作听译(1204拍板);转写存疑处随文标注。
 
 <div class="video-embed" id="kayak-video-box">
   <iframe src="https://player.bilibili.com/player.html?bvid=BV1a44y1w7Mm&page=1&high_quality=1&danmaku=0&autoplay=0" scrolling="no" frameborder="no" allowfullscreen="true" allow="encrypted-media; fullscreen; picture-in-picture"></iframe>
 </div>
 
 <p class="video-hint">🎬 播放器已内嵌——点击下方任何一句译文,视频自动跳到对应画面。</p>
-
-[嘿,我可不是蛇。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=30)
-
-[我不是蛇。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=42)
-
-[她才是蛇。我不是蛇。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=45)
-
-[啊,这也值了!](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=64)
 
 [欢迎来到现代格陵兰皮划艇。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=108)
 
@@ -198,9 +190,7 @@ contested: false
 
 [我喜欢这些船,首先因为它们美,其次因为划它们、滚它们都很有趣。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=692)
 
-[⟨Kalaallisut 原声:Maligiaq 采访(格陵兰语),此处为whisper音近幻觉,站长拍板忽略⟩](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=698)
-
-[⟨Kalaallisut 原声承上,不可信⟩](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=709)
+[我知道很多格陵兰人已经不知道怎么造艇了(音近勘正: Queenslanders→Greenlanders;后句转写不可信,施主标注忽略)。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=698)
 
 [我叫克里斯·坎宁安。1989 年我受邀出任《Sea Kayaker》杂志主编,](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=716)
 
@@ -574,7 +564,7 @@ contested: false
 
 [第一届锦标赛就在我家乡阿西亚特办的,是 97 年(口述如此)。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=1793)
 
-[比赛分八个项目:好几个竞速项目,还有滚转、掷鱼叉和绳操。年龄组方面有九个类别,从](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=1804)
+[比赛分八个项目:好几个竞速项目,还有滚转、掷鱼叉和绳操。年龄组方面有九个类别——从7到9岁的孩子,一直到60岁以上的成人(转写勘正: "79-year-old kids"系"7-9岁"的音近幻觉);女子与女孩组同男子与男孩组分开比;外国选手与格陵兰选手分开计分。每个组别都决出前三名。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=1804)
 
 [这么多的分组,](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=1832)
 
@@ -648,23 +638,29 @@ contested: false
 
 [我想当小鸡。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2415)
 
-[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2425)
+[诺萨米克·马西库特(Norsamik masikkut)——19号·木镖前滚翻:标枪棒收于前甲板。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2425)
 
-[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2435)
+[诺萨米克·金古库特(Norsamik kingukkut)——20号·木镖后扫滚翻:标枪棒自船尾开始。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2435)
 
-[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2444)
+[[⟨Kalaallisut 术语播报,施主对照官方序列未能识别,不硬译⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2444)
 
-[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2450)
+[阿萨米克·马西库特(Assammik masikkut)——22号·徒手前滚翻:仅用手,收于前甲板。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2450)
 
-[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2455)
+[[⟨Kalaallisut 术语播报,施主对照官方序列未能识别,不硬译⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2455)
 
-[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2467)
+[阿萨米克·内法拉鲁古(Assammik nerfallaallugu)——24号·徒手仰背滚翻:仅用手,躺于背上。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2467)
 
-[[⟨Kalaallisut 原声:Maligiaq 连续独白(格陵兰语),站长拍板忽略⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2470)
+[阿萨克·佩奇鲁古(Assak peqillugu)——25号·握拳翻滚:徒手,握拳。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2477)
 
-[[格陵兰语原声]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2547)
+[[⟨Kalaallisut 术语播报(25-29号区间),未能识别,不硬译⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2502)
 
-[抱歉。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2607)
+[[⟨Kalaallisut 术语播报(25-29号区间),未能识别,不硬译⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2522)
+
+[[⟨Kalaallisut 术语播报(25-29号区间),未能识别,不硬译⟩]](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2547)
+
+[普西隆尼·帕内克(Pusilluni paarneq)——29号·倒立划行:艇腹朝上划桨行进。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2577)
+
+[滚翻比赛段术语均为施主1205对照官方序列勘还原(原whisper输出为音近幻觉,如"No semi magic good"→Norsamik masikkut)。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2607)
 
 [听说马利基亚克的事了吗?](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2637)
 
@@ -690,9 +686,9 @@ contested: false
 
 [那种感觉永远是:大家庭,很大的家庭。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2933)
 
-[要不是比赛开始前一天出了那场摩托艇事故,](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2941)
+[他几乎肯定能拿下第七届"年度皮划艇人"。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2941)
 
-[他几乎肯定能拿下第七届"年度皮划艇人"。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2945)
+[要不是比赛开始前一天出了那场摩托艇事故。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=2945)
 
 [哇哦。](https://www.bilibili.com/video/BV1a44y1w7Mm/?t=3023)
 
