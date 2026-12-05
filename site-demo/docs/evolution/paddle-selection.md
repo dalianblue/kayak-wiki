@@ -33,7 +33,10 @@ contested: true        # 阿留申桨设计存在两说(tuktupaddles所述当代
 划法方面,adanac 所述格陵兰桨划法采用低角度:手位低、行程短(刃端行程约 46–61cm)、快桨频、躯干旋转带动;滑握(sliding stroke)可用于调整握持位置。OP42 的窄刃巡回用桨体验认为,窄刃的软入水(soft catch)可减轻肩部冲击。canoesportoutfitters 认为,格陵兰桨较大的浮力通常有助于获得清晰的滚转、支撑反馈。选购时还要看**肩部工艺**——刃与桨颈的过渡区。所引资料强调肩部工艺对握持舒适的重要性,并提到无肩(no shoulders)设计便于滑握换边;qajaqrolls 提到,初学者常觉得有肩更容易定位握点。
 
 ![木制格陵兰桨全貌:细长窄刃、中央平滑桨颈、两端圆尖](../assets/paddle-gp.jpg)
-*图:木制格陵兰桨全貌——细长窄刃、中央平滑桨颈,是"量体裁衣"传统的现代延续(图片来源:Wikimedia Commons"Greenland Paddle 2.JPG",摄影 Shogun,CC BY-SA 3.0)。*
+*图:木制格陵兰桨全貌——细长窄刃、中央平滑桨颈,是传统形态与 DIY 制作的常见起点(图片来源:Wikimedia Commons"Greenland Paddle 2.JPG",摄影 Shogun,CC BY-SA 3.0)。*
+
+![站长实拍:Gearlab Outdoors碳纤维格陵兰桨与桨袋,手持浪脊出品的可替换钛合金桨头](../assets/paddle-gp-gearlab.jpg)
+*图:站长实拍——Gearlab Outdoors 碳纤维格陵兰桨(蓝色桨袋为原厂配件);手持钛合金件为浪脊(Ridge Riders)出品的**可替换桨头**,用于礁石花园(rock garden)划行时保护桨尖,磨损后可更换(站长团队配件,站长摄)。*
 
 ## 三、阿留申桨:双面叶与脊线
 
