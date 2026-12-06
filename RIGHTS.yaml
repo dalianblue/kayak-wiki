@@ -577,7 +577,7 @@ photos:
     rights: book-licensed   # 中译经译者棚头傀儡(施主朋友)完全授权给本站使用(施主1204口头转达, 挚友口头授权免凭证口径); 原书英文©仍属出版社——本站用法=事实锚+综述自写+短句引文署名, 不转录大段译文
     scope: reference
     ingested: 2026-12-04
-    evidence: ['施主提供中译PDF(372页, WPS排版2026-09-17)', '第14章pp.333-356海洋舟的北极起源']
+    evidence: ['施主提供中译PDF(372页, WPS排版2026-09-17)', '第14章pp.333-356海洋舟的北极起源', '1206施主重发全书PDF已归档source_docs/hutchinson-sea-kayaking/(sha256:4473733d3b618484…, gitignore不入git)']
     notes: 用于evolution北极起源页(施主1204拍板独立新页方案1); 章内次级史料=麦克拉肯《风暴之海的猎人》1957/古布森1965/Hutton 1912/Choris 1816-17(部分公版)
 
   modern-greenland-kayaking-film:
