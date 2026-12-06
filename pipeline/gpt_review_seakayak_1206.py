@@ -6,22 +6,23 @@
 import json, sys, time, urllib.request, os
 
 tag = sys.argv[1]
+round2 = len(sys.argv) > 2 and sys.argv[2] == 'r2'
 CFG = {
   'hull': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-hull-deck.md',
                ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch1_equipment_p21-94.txt',
-               scope='艇体/甲板/材料/选艇部分(pp.21-63)', out='seakayak_hull_review_1206.md'),
+               scope='艇体/甲板/材料/选艇部分(pp.21-63)', out='seakayak_hull_review_1206' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
   'gear': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-paddle-gear-safety.md',
                ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch1_equipment_p21-94.txt',
-               scope='桨/服装/标准安全装备/额外推荐装备部分(pp.63-94)', out='seakayak_gear_review_1206.md'),
+               scope='桨/服装/标准安全装备/额外推荐装备部分(pp.63-94)', out='seakayak_gear_review_1206' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
   'capsize': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-capsize-recovery.md',
                ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch2_capsize_recovery_p95-139.txt',
-               scope='第2章"翻船自救"全文(pp.95-139)', out='seakayak_capsize_review_1206.md'),
+               scope='第2章"翻船自救"全文(pp.95-139)', out='seakayak_capsize_review_1206' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
   'support': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-support-braces.md',
                ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch4_support_braces_p178-191.txt',
-               scope='第4章"支撑与支持"全文(pp.178-191)', out='seakayak_support_review_1206.md'),
+               scope='第4章"支撑与支持"全文(pp.178-191)', out='seakayak_support_review_1206' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
   'paddling': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-paddling-control.md',
                ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch3_paddling_control_p140-177.txt',
-               scope='第3章"桨法与机动"全文(pp.140-177)', out='seakayak_paddling_review_1206.md'),
+               scope='第3章"桨法与机动"全文(pp.140-177)', out='seakayak_paddling_review_1206' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
 }[tag]
 
 cfg = {}
@@ -35,7 +36,7 @@ assert {'base', 'key', 'model'} <= cfg.keys()
 MD = open(CFG['md'], encoding='utf-8').read()
 EV = open(CFG['ev'], encoding='utf-8').read()
 
-PROMPT = f"""你是熟悉海洋舟装备与教材内容审稿的编辑。下面是一篇中文技术综述初稿(自写综述, 事实锚=Derek C. Hutchinson《The Complete Book of Sea Kayaking》40周年版第1章"装备"的{CFG['scope']}; 中译本经译者授权, 全文附后未截断)。请按本站事实审稿口径逐条裁决。
+PROMPT = f"""你是熟悉海洋舟装备与教材内容审稿的编辑。下面是一篇中文技术综述修订稿(round2核验: 请核验round1修订是否落实、有无新引入问题, 输出从简)(自写综述, 事实锚=Derek C. Hutchinson《The Complete Book of Sea Kayaking》40周年版第1章"装备"的{CFG['scope']}; 中译本经译者授权, 全文附后未截断)。请按本站事实审稿口径逐条裁决。
 
 ## 审稿查点(逐条给出: 通过/须修/存疑+依据+具体修改建议)
 1. **无锚新事实**: 正文断言是否超出【章节底稿全文】范围。底稿没有的硬事实(年代/数字/尺寸/人名/品牌/型号)一律点名。
