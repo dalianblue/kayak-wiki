@@ -55,7 +55,7 @@ Díaz 在 2003 年第二版开篇先给当时的读者一个时间坐标:在原�
 
 ## 延伸阅读
 
-- 血统与性能论证:[为什么是折叠皮划艇](survey-ch01-why.md)(同批上线)
+- 血统与性能论证:[为什么是折叠皮划艇](ch01-why.md)(同批上线)
 - 这段简史的产业化细节与两条技术路线的分野:[折叠艇技术对照](../../../evolution/folding-tech-split.md)
 - 单艇深读:[Klepper 百年船厂](../../../evolution/klepper-folding-kayaks.md) · [羽船 FeatherCraft](../../../evolution/feathercraft-kayaks.md)
 - 译本出品方的故事:[吴树升简介](../author.md) · [澎逸动画教程](../tutorial/index.md)
