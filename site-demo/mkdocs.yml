@@ -72,6 +72,8 @@ nav:
       - 四类桨选购指南: evolution/paddle-selection.md
       - 救生衣(PFD)选购指南: evolution/pfd-selection.md
       - 座舱与座椅人体工学: evolution/modern-seat.md
+  - 海洋舟:
+      - 总目录: seakayak/index.md
   - DIY 与建造:
       - 器物复建:
           - 复刻一支 Norsaq(投掷板): diy/norsaq.md
