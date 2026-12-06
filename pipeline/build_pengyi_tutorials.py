@@ -77,6 +77,8 @@ def clean_lines(raw):
 def build(entry, kind):
     slug, no, title, url = entry["slug"], entry.get("no"), entry["title"], entry["url"]
     raw = open(f"{MD}/{slug}.md").read()
+    # 行内图片先归位成独立行(防整行正则漏网: 表格内/列表内嵌图)
+    raw = re.sub(r'(!\[[^\]]*\]\(https://mmbiz\.qpic\.cn/[^)]+\))', r'\n\1\n', raw)
     body = clean_lines(raw)
     # 提取图片行, 下载→转码→替换为嵌入块
     lines = body.split("\n")

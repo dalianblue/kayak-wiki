@@ -20,7 +20,7 @@ contested: false
 |     |     |     |
 | --- | --- | --- |
 |  | 基础版 | Pro版本 |
-| 图片展示 | ![Image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/7UUUd128Kut5rWn3e8Yo26F9HAhz7bIcTkvVO7uiayyQ4vteMGQdxJUykW5J6lDqiaKzoKBp5JFPzrxNoxnCHy7w/640?wx_fmt=jpeg&from=appmsg#imgIndex=0) | ![Image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/7UUUd128Kut5rWn3e8Yo26F9HAhz7bIcM5Ch5xI4ZNW6iavibiaRxYSy47zJrsvUgtbMnaXEcKicW3kStsch234xxQ/640?wx_fmt=jpeg#imgIndex=1) |
+| 图片展示 | ![Image](/assets/pengyi-tutorial/sp-version-compare-img1.jpg) | ![Image](/assets/pengyi-tutorial/sp-version-compare-img2.jpg) |
 | 甲板装饰条 | 无 | 有 |
 | 储物舱舱口 | 无 | 有 |
 | 座舱尺寸 | 70\*40CM |
@@ -41,7 +41,7 @@ MAX版本和PRO-Max版本对比：
 |     |     |     |
 | --- | --- | --- |
 |  | Max版本 | ProMax 版本 |
-| 图片展示 | ![Image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/7UUUd128Kut5rWn3e8Yo26F9HAhz7bIcTkvVO7uiayyQ4vteMGQdxJUykW5J6lDqiaKzoKBp5JFPzrxNoxnCHy7w/640?wx_fmt=jpeg&from=appmsg#imgIndex=2) | ![Image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/7UUUd128Kut5rWn3e8Yo26F9HAhz7bIcM5Ch5xI4ZNW6iavibiaRxYSy47zJrsvUgtbMnaXEcKicW3kStsch234xxQ/640?wx_fmt=jpeg#imgIndex=3) |
+| 图片展示 | ![Image](/assets/pengyi-tutorial/sp-version-compare-img3.jpg) | ![Image](/assets/pengyi-tutorial/sp-version-compare-img4.jpg) |
 | 甲板装饰条 | 无 | 有 |
 | 储物舱舱口 | 无 | 有 |
 | 座舱尺寸 | 80\*50CM |
@@ -62,7 +62,7 @@ MAX版本和PRO-Max版本对比：
 |     |     |     |
 | --- | --- | --- |
 |  | 黑武士基础版 | 黑武士Max版 |
-| 图片展示 | ![Image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/7UUUd128Kut5rWn3e8Yo26F9HAhz7bIczUKyWkC6dX3Jk4r2KCHagYZw5pWo2AkC2oQicuxiaCqibBzOMh90PvpMw/640?wx_fmt=jpeg#imgIndex=4) | ![Image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/7UUUd128Kut5rWn3e8Yo26F9HAhz7bIcPjY4HjfbVo7awcbTO3xyd6gaO4BOsmPeHpHKg1kYe77lagAPrGoDVg/640?wx_fmt=jpeg#imgIndex=5) |
+| 图片展示 | ![Image](/assets/pengyi-tutorial/sp-version-compare-img5.jpg) | ![Image](/assets/pengyi-tutorial/sp-version-compare-img6.jpg) |
 | 甲板装饰条 | 无 | 有 |
 | 储物舱舱口 | 无 | 有 |
 | 座舱尺寸 | 70\*40CM | 80\*50CM |

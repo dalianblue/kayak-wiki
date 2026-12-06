@@ -27,17 +27,17 @@ contested: false
 02. 2.中度失温：随着体温继续下降，患者可能会经历更严重的寒战和高度的颤抖，有时甚至会感到恍惚。思维可能会变得麻木，言语不清，口齿不协调。患者可能会表现出虚弱和思维迟钝，以及肌体的不协调。
 03. 3.重度失温：在这个阶段，患者的体温通常会降至29℃至33℃之间。患者可能会出现昏迷，对疼痛和触觉的反应消失。由于低体温，患者的心率和呼吸频率会显著下降，可能会有低血压的情况，甚至可能出现心室纤颤。这时，患者无法自主调节体温，需要他人的帮助。
 04. 4.致命阶段：当体温进一步下降，患者可能会陷入深度昏迷，肌肉僵硬，几乎感觉不到心跳和呼吸。在这个阶段，即使是轻微的触碰也可能引发心脏微颤，从而导致患者停止呼吸和心跳，最终导致死亡。
-05. ![Image](https://mmbiz.qpic.cn/sz_mmbiz_png/7UUUd128Kuvjxicc5REZyXIZrwvR07kCT4hNj49yXsZV54VnDjwLiafxl66BraMyx5c1bKVHV2QpvqEIa6PNaMiag/640?wx_fmt=png&from=appmsg#imgIndex=0)
+05. ![Image](/assets/pengyi-tutorial/sp-cold-shock-img12.png)
 06. 一级失温后期，你将会想要撒尿，这一撒尿，就停不下来。很快就又要尿。为啥？因为人体在自我保护啊，温度太低，就要收回富含糖分以及很多分子伴侣以及氧气温度的血液，可是血液从体表、肌肉、四肢全收回大脑以及内脏是不可能的，液体太多憋不进去，这时候就要排尿。如果你们遇见不停想尿，一定要警醒自己已经一级失温后期了，**这是自救的最后时段。**
 07. 这时，应该立即呼唤同伴，撑起一个庇护所，比如那种天幕A塔的庇护所，这样可以避免风寒。
-08. ![Image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/JfML3hRQg5FAzBw3A90S3XWhFrrVKjZwHPcUWEJpj0ib7dZjeF7hC02yUiaJqyn88TOKa5daVia6Cy2N9kKEs7yKA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1#imgIndex=1)
+08. ![Image](/assets/pengyi-tutorial/sp-cold-shock-img13.jpg)
 09. 换掉湿透的衣服，喝热水。如果你还没有尿四五次的话，喝热水，呼唤同伴。天幕A塔可以最快速搭建。
 10. **如果你已经尿了四五次，甚至更多，千万别喝热水啊，会喝死的！**
 11. **绝对不允许给二级或者介于二三级之间的人喝热水！**
-12. ![Image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/JfML3hRQg5FAzBw3A90S3XWhFrrVKjZweCyPIFw8vrhj1unqzzmCQVib2bLljygrUKNmzqia8eHbx5HEpFibFRaOA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1#imgIndex=2)
+12. ![Image](/assets/pengyi-tutorial/sp-cold-shock-img14.jpg)
 13. 尿了四五次以上，其实已经二级失温了，二级失温的人，智商严重下降，特征超明显。他会掉队，一则失温导致体力衰竭，二则他不停尿尿啊，铁定掉队。如果队伍比较照顾队友，就会发现这人不停要求别人先走，特别是女孩，要避人呐。二级失温后期的人形如游魂，他已经不尿了，因为血液已完成收缩进身体内核这一过程。
 14. **此时，是队友拯救他的最后时刻。** 可以搭建庇护所或者帐篷，塞他进睡袋。用热水外包毛巾暖脖子两侧和腋下还有两腿中间，两腿中间热水袋或者暖宝宝可以多包几层。
-15. ![Image](https://mmbiz.qpic.cn/mmbiz_png/FIBZec7ucCgvIMaxEuUH2UlN1dB1eRJib3k1SbjzQbmsVWJ0csreiaVGPibLA7gWWWYrskzv6LFugIQWFJSibLwyNg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1#imgIndex=3)**失温急救指南**
+15. ![Image](/assets/pengyi-tutorial/sp-cold-shock-img15.png)**失温急救指南**
 17. **救护原则**
     1.伤员必须缓慢恢复体温；
     2.给伤员热饮（如汤）或高能量的食品；
