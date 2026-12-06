@@ -48,3 +48,5 @@ source_docs/hutchinson-sea-kayaking/
 source_docs/jiangyun-strokes-video/
 pipeline/pose_1206/*.jsonl
 source_docs/pengyi-tutorial-orig/
+!site-demo/docs/assets/pengyi-tutorial/*.jpg
+!site-demo/docs/assets/pengyi-tutorial/*.mp4
