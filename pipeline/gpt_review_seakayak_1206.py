@@ -45,8 +45,8 @@ _CFGNEW = {
                ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch12_rescue_p289-309.txt',
                scope='第12章"救援程序"全文(pp.289-309)', out='seakayak_rescue_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
   'journey': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-journey.md',
-               ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch13_journey_p310-356.txt',
-               scope='第13章"旅程与远航"全文(pp.310-356, 不含p357起结语)', out='seakayak_journey_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
+               ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch13_journey_p310-332.txt',
+               scope='第13章"旅程与远航"全文(pp.310-332)', out='seakayak_journey_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
 }
 _TAGS.update(_CFGNEW)
 CFG = _TAGS[tag]
