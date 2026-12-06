@@ -32,7 +32,7 @@ extra_javascript:
   - assets/wx-share.js?v=10
   - assets/transcript-player.js?v=3
 extra_css:
-  - stylesheets/custom.css?v=3
+  - stylesheets/custom.css?v=4
 
 markdown_extensions:
   - attr_list

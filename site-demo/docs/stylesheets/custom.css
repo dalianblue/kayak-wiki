@@ -35,6 +35,8 @@
 .md-typeset .grid.cards > ul > li:nth-child(2) strong { color: #6e5528; }
 .md-typeset .grid.cards > ul > li:nth-child(3) { --card-accent: #3d7a72; --card-bg: #ecf3f2; }
 .md-typeset .grid.cards > ul > li:nth-child(3) strong { color: #2e635b; }
+.md-typeset .grid.cards > ul > li:nth-child(4) { --card-accent: #7b5e93; --card-bg: #f2eef7; }
+.md-typeset .grid.cards > ul > li:nth-child(4) strong { color: #5e4577; }
 /* 暗色模式: 深底+亮化accent, 浅色底不进暗色 */
 [data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li { background: #1e242c; }
 [data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(1) { --card-accent: #5b93ac; }
@@ -43,3 +45,5 @@
 [data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(2) strong { color: #cfb88c; }
 [data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(3) { --card-accent: #5ea79d; }
 [data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(3) strong { color: #85c0b8; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(4) { --card-accent: #a088bd; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:nth-child(4) strong { color: #c3abd8; }

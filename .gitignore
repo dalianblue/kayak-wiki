@@ -43,3 +43,4 @@ raw/rights/
 
 # Qajaq Journal 源PDF(会员刊物版权, 仅本地)
 source_docs/*.pdf
+source_docs/qajaq_journal/*.txt
