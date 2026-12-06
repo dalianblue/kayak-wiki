@@ -362,3 +362,7 @@
 - bug两处当轮修: ①封面双扩展名cover.jpg.jpg(18个改名) ②description行打磨; 断言三件=chrome残留0/引用完整性/跟踪计数168==168(gitignore已改目录级!dir/**防新格式再中招)
 - nav动画教程组收敛为总目录单入口(27页经hub直达, 避免导航爆炸——书章节单入口先例); 教程hub三节分区(基础动作/安全自救/特别篇)
 - commits: 624dde7(全系列)+93eefac(台账前批); deployed=624dde7; 权利=RIGHTS pengyi-tutorial-series(双凭证), GIF/jpg原件归档source_docs/pengyi-tutorial-orig(gitignore)
+
+## [2026-12-06] build/pengyi | 外链图片清零(施主令"图片不能外链全部本地化")
+- 全站扫描抓出10处漏网: sp-version-compare 6处(表格内嵌图)+sp-cold-shock 4处(编号列表内嵌图)——行内图片不在整行正则覆盖内=批量构建器盲区; 已全部下载本地化(sp-*-imgN, jpg/png), 外链残留=0(源+线上双验)
+- builder脚本修为行内图片先归位成独立行再处理(全局捕获); 资产178=178跟踪断言✓; CI绿deployed=52a4e2d; 图片本地化铁律确认: 微信CDN防盗链+链接失效双风险, 站规早已如此, 本轮=盲区补齐非口径变更
