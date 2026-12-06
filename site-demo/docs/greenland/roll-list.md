@@ -148,4 +148,3 @@ contested: false
 - [历史与构造](index.md) / [演变路线](../evolution/index.md)
 - [格陵兰桨法:划法(译注)](../evolution/gp-strokes.md) / [四类桨选购指南](../evolution/paddle-selection.md)
 - [现代格陵兰皮划艇:影片译注](../evolution/modern-greenland-kayaking-full.md)——滚翻比赛段实况
-- [划行日志](../blog/index.md)——实测回填都在日志里

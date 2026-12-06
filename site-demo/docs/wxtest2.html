@@ -21,7 +21,7 @@ fetch('/wx-sign.php?url='+encodeURIComponent(location.href.split('#')[0]))
    wx.ready(function(){
      wx.updateAppMessageShareData({
        title:'第2章 型线图',
-       desc:'皮划艇历史与经验档案——新手入门、划行日志、船型谱系',
+       desc:'皮划艇历史与经验档案——新手入门、船型谱系',
        link:'https://kayakpedia.cn/build/handbuild/ch02/',
        imgUrl:'https://kayakpedia.cn/assets/logo-share.jpg',
        success:function(){beacon({ok:'wxtest2 appshare success'});},

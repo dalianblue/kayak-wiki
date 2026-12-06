@@ -49,7 +49,7 @@ function beacon(obj) {
           var title = document.title.replace(/ - 皮划艇知识库$/, '') || '皮划艇知识库';
           var shareData = {
             title: title,
-            desc: (descMeta && descMeta.content) || '皮划艇历史与经验档案——新手入门、划行日志、船型谱系',
+            desc: (descMeta && descMeta.content) || '皮划艇历史与经验档案——新手入门、船型谱系',
             link: link,
             imgUrl: imgUrl
           };

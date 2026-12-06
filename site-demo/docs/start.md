@@ -37,4 +37,4 @@ license: CC BY-SA 4.0
 
 ---
 
-读完了?从头到尾再到[演变路线](evolution/index.md)的任何一站深入,或者去[划行日志](blog/index.md)看看近期的水上记录。祝你划得开心。
+读完了?从头到尾再到[演变路线](evolution/index.md)的任何一站深入。祝你划得开心。

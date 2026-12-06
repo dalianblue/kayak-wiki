@@ -1,6 +1,6 @@
 ---
 title: "皮划艇知识库"
-description: 皮划艇知识库——格陵兰皮划艇史、建造教程、装备选购与划行日志的中文知识档案。
+description: 皮划艇知识库——格陵兰皮划艇史、建造教程与装备选购的中文知识档案。
 ---
 
 # 皮划艇知识库
@@ -63,8 +63,6 @@ description: 皮划艇知识库——格陵兰皮划艇史、建造教程、装�
     [滚法名录](greenland/roll-list.md) · [滚转简史](evolution/roll-history.md) · [划法译注](evolution/gp-strokes.md)
 
 </div>
-
-顺路也可以看看[划行日志](blog/index.md)——每一次下水的环境数据与教训，本站的经验层就在那里一点点长出来。
 
 ---
 
