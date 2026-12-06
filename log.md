@@ -300,3 +300,10 @@
 - 连带清引用6处: 首页正文"顺路看看日志"段/首页frontmatter description/site_description(404页og兜底, 原"新手入门、划行日志、船型谱系"系硬编码)/start.md尾句日志入口/roll-list.md延伸行/wx-share.js默认desc(**bump v10→v11**, JS改动必bump)——404.html与wxtest2.html残留即由此两硬编码源而来, wxtest2回归页硬编码desc同批修
 - 实测know: blog插件撤nav项后不自动注入(tabs干净消失), /blog/直链仍200=**隐藏非下架**, 内容充实后nav加回即恢复
 - 管线: yaml断言(顶级8项/格陵兰7/装备3)+strict+干净树预检(/www/kw_precheck_2eadb3d_nav_overhaul)三绿→push→CI绿(47590083876)→deployed_sha=2eadb3d→live核验(tabs+首页划行日志0+og新句+blog/gp-strokes/full两页/paddle-selection/404全200)
+
+## [2026-12-06] site | 海洋舟板块骨架上线（施主令"先把骨架搭出来"）
+- nav新顶级组「海洋舟」(装备与选购后, 页头9项)+总目录页 seakayak/index.md：板块定位(原书1976首版/40周年版Horodowich修订, 锚PDF metadata)+写法口径三条(自话综述锚章节/英制现算换公制/原书插图不用配图走馆图自绘)+13章卡清单表(12规划中+竞赛待定+ch14已上线挂arctic-origin链接)
+- 未上线卡不挂nav防死链(同handbuild总目录先例)；写完一章挂一章
+- 骨架页为目录形态零事实断言密度(书名/章名锚 RIGHTS与PDF), 未走GPT审稿；各章内容页上线时各自走审稿管线
+- 管线: strict+干净树预检(/www/kw_precheck_4f36c97_seakayak_skeleton)双绿→push→CI绿(47598744110)→deployed_sha=4f36c97→live核验(seakayak/200+13行+tabs含海洋舟)
+- 书籍入库见前条: 全书PDF归档source_docs/hutchinson-sea-kayaking(gitignore)
