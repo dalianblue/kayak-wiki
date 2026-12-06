@@ -1,0 +1,192 @@
+{
+ "series": "皮划艇基础教程-澎逸动画演示版",
+ "author": "澎逸 吴树升",
+ "rights": "used-with-permission",
+ "note": "施主1206转达老吴授权+原文自带欢迎转载注明出处; 施主提供的URL清单真源",
+ "lessons": [
+  {
+   "no": 1,
+   "slug": "01-dock-launch",
+   "title": "第一节 利用码头上艇",
+   "url": "https://mp.weixin.qq.com/s/ejNL4IX2uv3wX98YxcN-IA",
+   "done": true
+  },
+  {
+   "no": 2,
+   "slug": "02-shore-launch",
+   "title": "第二节 在无码头岸边上下艇",
+   "url": "https://mp.weixin.qq.com/s/Cy0zJ_e4vCUX2sxX59hMjA",
+   "done": true
+  },
+  {
+   "no": 3,
+   "slug": "03-balance",
+   "title": "第三节 在皮划艇上保持平衡",
+   "url": "https://mp.weixin.qq.com/s/9dsIa5v-H50-pcWR2HEZgw",
+   "done": true
+  },
+  {
+   "no": 4,
+   "slug": "04-paddle-basics",
+   "title": "第四课 皮划艇船桨如何使用",
+   "url": "https://mp.weixin.qq.com/s/nrFHJsLTes3WTmFGcPBfOw",
+   "done": true
+  },
+  {
+   "no": 5,
+   "slug": "05-forward-stroke",
+   "title": "第五课 前进桨讲解",
+   "url": "https://mp.weixin.qq.com/s/-Gr_sq2tetRGWOPL-1e2_g",
+   "done": true
+  },
+  {
+   "no": 6,
+   "slug": "06-stern-rudder",
+   "title": "第六课 桨当后舵",
+   "url": "https://mp.weixin.qq.com/s/ljkIIcZDB5NVvF1Z9uRCvw",
+   "done": true
+  },
+  {
+   "no": 7,
+   "slug": "07-sweep-turn",
+   "title": "第七课 扫桨转向",
+   "url": "https://mp.weixin.qq.com/s/j2bBhFJ6RDrF1Tt-vZurFw",
+   "done": true
+  },
+  {
+   "no": 8,
+   "slug": "08-edge-turn",
+   "title": "第八课 侧倾利刃转向",
+   "url": "https://mp.weixin.qq.com/s/2kNuvzax9bsqxM5y4zVY0g",
+   "done": true
+  },
+  {
+   "no": 9,
+   "slug": "09-sideways",
+   "title": "第九课 横向平移",
+   "url": "https://mp.weixin.qq.com/s/nKJu3UkOs9o73jjpZXxhbw",
+   "done": true
+  },
+  {
+   "no": 10,
+   "slug": "10-backward",
+   "title": "第十课 倒划",
+   "url": "https://mp.weixin.qq.com/s/GdZd-U-iSzsKubE7A9EOMw",
+   "done": true
+  },
+  {
+   "no": 11,
+   "slug": "11-safety-intro",
+   "title": "第十一课 安全技术序言",
+   "url": "https://mp.weixin.qq.com/s/MastQacDeeOgYfJySmKK0g",
+   "done": true
+  },
+  {
+   "no": 12,
+   "slug": "12-wet-exit",
+   "title": "第十二课 湿逃脱",
+   "url": "https://mp.weixin.qq.com/s/plgMzSRb8heIq2sOStWpuA",
+   "done": true
+  },
+  {
+   "no": 13,
+   "slug": "13-assist-drain",
+   "title": "第十三课 他人协助反转船体排水",
+   "url": "https://mp.weixin.qq.com/s/_nneCgylZdMgmI0UYWiusQ",
+   "done": true
+  },
+  {
+   "no": 14,
+   "slug": "14-paddlefloat-drain",
+   "title": "第十四课 浮桨包自助排水反转船体",
+   "url": "https://mp.weixin.qq.com/s/eTu0DYhg9TSLnKlvZM21Eg",
+   "done": true
+  },
+  {
+   "no": 15,
+   "slug": "15-h-rescue",
+   "title": "第十五节 H型救援-他人协助上艇",
+   "url": "https://mp.weixin.qq.com/s/M1NjgLbXgjsGTHcwnmCN0A",
+   "done": true
+  },
+  {
+   "no": 16,
+   "slug": "16-paddlefloat-mount",
+   "title": "第十六课 浮桨包上艇",
+   "url": "https://mp.weixin.qq.com/s/35b8rFGd2gCHEoNTxa0GeQ",
+   "done": true
+  },
+  {
+   "no": 17,
+   "slug": "17-support-roll-basics",
+   "title": "第十七课 皮划艇支撑和爱斯基摩翻滚基础",
+   "url": "https://mp.weixin.qq.com/s/0nG4UvndLkCtbw9akrS28Q",
+   "done": true
+  },
+  {
+   "no": 18,
+   "slug": "18-low-brace",
+   "title": "第十八课 低支撑",
+   "url": "https://mp.weixin.qq.com/s/Ca9ppVss9wxhdBBOc7QPuw",
+   "done": true
+  },
+  {
+   "no": 19,
+   "slug": "19-high-brace",
+   "title": "第十九课 高位支撑",
+   "url": "https://mp.weixin.qq.com/s/iylmEoJ4X0un4bjGwSLJvA",
+   "done": true
+  },
+  {
+   "no": 20,
+   "slug": "20-roll",
+   "title": "第二十课 爱斯基摩翻滚",
+   "url": "https://mp.weixin.qq.com/s/9mBSw0D-UiZOcbGgExADgQ",
+   "done": true
+  }
+ ],
+ "specials": [
+  {
+   "slug": "sp-cold-shock",
+   "title": "特别篇:认识水上第一杀手——失温",
+   "url": "https://mp.weixin.qq.com/s/gksNF31k-jqoX9SktGNsRA",
+   "done": true
+  },
+  {
+   "slug": "sp-advantages",
+   "title": "特别篇:折叠皮划艇(羽船)的优势",
+   "url": "https://mp.weixin.qq.com/s/Y-Fgphg-m88JmfJKFQlGHA",
+   "done": true
+  },
+  {
+   "slug": "sp-version-compare",
+   "title": "特别篇:羽船各版本差别对比(表格版)",
+   "url": "https://mp.weixin.qq.com/s/JTNZBYbN1_EzgjxSqpd2Mg",
+   "done": true
+  },
+  {
+   "slug": "sp-gear-list",
+   "title": "特别篇:折叠皮划艇(羽船)旅行的装备清单",
+   "url": "https://mp.weixin.qq.com/s/BlklVwkKE3_KJc1n0VOqtg",
+   "done": true
+  },
+  {
+   "slug": "sp-sea-suitability",
+   "title": "特别篇:折叠皮划艇(羽船)本质上更适合海洋",
+   "url": "https://mp.weixin.qq.com/s/7JahUbMZQowKA99UeNOu3w",
+   "done": true
+  },
+  {
+   "slug": "sp-sea-safety",
+   "title": "特别篇:折叠皮划艇(羽船)在海上更安全",
+   "url": "https://mp.weixin.qq.com/s/5bVFYO_cz5sFsc8QrvEpdg",
+   "done": true
+  },
+  {
+   "slug": "sp-loading",
+   "title": "使用羽船获得最佳重量分布和稳定性的装载",
+   "url": "https://mp.weixin.qq.com/s/upjAUjODisCe_c5WzKIpjA",
+   "done": true
+  }
+ ]
+}
