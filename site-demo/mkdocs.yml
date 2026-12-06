@@ -97,6 +97,9 @@ nav:
           - 组装说明书: build/pengyi/manual.md
           - 安装技巧: build/pengyi/install-tips.md
           - 常见问题 FAQ: build/pengyi/faq.md
+      - 动画教程:
+          - 总目录: build/pengyi/tutorial/index.md
+          - 第一节 利用码头上艇: build/pengyi/tutorial/01-dock-launch.md
       - 改装记录:
           - 座椅改装指南: build/pengyi/seat-mod.md
           - 脚蹬改装指南: build/pengyi/footrest-mod.md

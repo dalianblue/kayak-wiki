@@ -607,3 +607,12 @@ photos:
     ingested: 2026-12-06
     evidence: ['施主微信发来原视频', '画面自带英文字幕标注七式动作名', 'sha256:b8837bfd78da9472…', '归档source_docs/jiangyun-strokes-video/(gitignore不入git)']
     notes: 识别结论=Side Slip/Back Hanging Draw/Low+High Brace Turn/Back Low Brace/Draw Stroke/Sculling Brace七式; 关节角数值=不受版权保护的事实数据, 用于本站自建动作卡校准; 与桨云无任何背书关系
+
+  pengyi-tutorial-series:
+    title: 澎逸《皮划艇基础教程-动画演示版》20课系列(吴树升制绘, 公众号订正版)
+    author: 吴树升(澎逸运动用品) (©) 
+    rights: used-with-permission  # 双凭证: ①原文自带"欢迎转载 注明出处" ②老吴授权施主转达(2026-12-06)
+    scope: full-text  # 全文照录+文/图署名+原文链接; 去公众号界面元素, 正文不删改; GIF原件存source_docs(gitignore)
+    ingested: 2026-12-06
+    evidence: ['施主1206微信转达老吴授权', '原文页脚"澎逸吴树升(欢迎转载 注明出处)"', '第一节原文链接mp.weixin.qq.com/s/ejNL4IX2uv3wX98YxcN-IA', '站内build/pengyi/author.md已有吴树升简介页']
+    notes: 20课陆续入库(施主逐节转发); 动图转MP4本地化(微信CDN防盗链/失效风险), GIF原件留档; 商业页脚(联系方式)不转载
