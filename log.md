@@ -329,3 +329,7 @@
 
 ## [2026-12-06] seakayak/arctic | 公开面删中译授权句（施主1206令）
 - 施主令: "中译由译者棚头傀儡授权本站使用"不写——AI翻译时代授权宣传不值当; 总目录页与arctic-origin页两处渲染面已删, 权利凭证留RIGHTS台账(frontmatter sources与来源节译者书目署名保留: 前者不渲染, 后者系书目规范)
+
+## [2026-12-06] site | nav「第一次来」更名「新手入门」（施主1206令）
+- nav标签+start页title/H1+演变时间轴/Klepper两处🧭新手路径徽注链接文字同步统一; 首页tip问句"第一次来?"保留(问句非标签)
+- 管线: strict+干净树预检双绿→push→CI绿→deployed_sha=3a6d4fb→live核验(tabs新名+start页H1)
