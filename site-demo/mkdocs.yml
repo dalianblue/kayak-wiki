@@ -101,6 +101,8 @@ nav:
           - 常见问题 FAQ: build/pengyi/faq.md
       - 动画教程:
           - 总目录: build/pengyi/tutorial/index.md
+      - 折叠艇综述:
+          - 总目录: build/pengyi/survey/index.md
       - 改装记录:
           - 座椅改装指南: build/pengyi/seat-mod.md
           - 脚蹬改装指南: build/pengyi/footrest-mod.md
