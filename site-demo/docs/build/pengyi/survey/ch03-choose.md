@@ -77,7 +77,7 @@ sources: "Ralph Díaz《Complete Folding Kayaker》第二版第三章(吴树升�
 
 - 决策前提与性能背景:[为什么是折叠皮划艇](ch01-why.md) · [折叠皮划艇简史](ch02-history.md)
 - 新手大对比(桨板还是皮划艇):[选艇指南](../../../sup-vs-kayak.md)
-- 型号逐款评估:先进的双人艇和单人艇介绍(待上线, 原著第四章综述)
+- 型号逐款评估:[先进的双人艇和单人艇介绍](ch04-models.md)
 - 站内相关:[组装说明书(澎逸)](../manual.md) · [Klepper](../../../evolution/klepper-folding-kayaks.md) · [羽船 FeatherCraft](../../../evolution/feathercraft-kayaks.md)
 
 > 本页仅综述本章底稿。站内品牌、技术及选艇专页可能采用其他来源或更新时点,其内容不作为本页补充事实锚,不同来源的配置、市场及型号口径不宜直接拼接。
