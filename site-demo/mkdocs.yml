@@ -109,4 +109,6 @@ nav:
       - 诞生故事与作者:
           - 拾遗之羽船诞生: build/pengyi/origin-story.md
           - 吴树升简介: build/pengyi/author.md
-  - 关于: about.md
+  - 关于:
+      - 关于本站: about.md
+      - 我为什么喜欢皮划艇: why-kayaking.md

@@ -27,3 +27,7 @@ description: 皮划艇知识库的创办初衷与方法——保存长篇深度�
 ## 联系
 
 通过 [GitHub 仓库](https://github.com/dalianblue/kayak-wiki) 反馈。
+
+## 站长的故事
+
+想认识站长、了解这个网站是怎么来的?[我为什么喜欢皮划艇](why-kayaking.md)——从帐篷到桨板、背包船、折叠艇,再到格陵兰文化,一篇自述讲完。
