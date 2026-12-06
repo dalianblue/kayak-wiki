@@ -1,62 +1,137 @@
-/* kayak-stroke-demo.js — 海洋舟前划动作三维示意动画(本站自建, 零外部模型资产)
- * 模式: 单页交互JS(transcript-player先例)——无容器即静默退出, 供应商库按需懒加载
- * 术语锚: 抓水(catch)/拉桨(drive)/出水(release)/复位(recovery) = 《海洋舟大全》第3章口径
+/* kayak-stroke-demo.js — 海洋舟桨法三维示意动画(本站自建, 零外部模型资产)
+ * v6: 多动作架构——每个动作=一张"动作卡"(关键帧通道表: 桨位/立刃/艇倾/航向/横移), 选择器切换
+ * 术语锚: 《海洋舟大全》第3/4章 + 桨云教学视频七式识别(1206, 仅识别参考, 未引用画面)
+ * 示意级简化: 桨随艇移动(未模拟桨叶固水), 人偶程式化, 无水动力
  */
 (function () {
   'use strict';
   var CONTAINER_ID = 'kayak-stroke-demo';
   var VENDOR = '/assets/vendor/';
-  var loading = false;
 
   function loadScript(src, cb) {
     var s = document.createElement('script');
-    s.src = src;
-    s.onload = cb;
-    s.onerror = function () { host().textContent = '演示脚本资源加载失败: ' + src; };
+    s.src = src; s.onload = cb;
+    s.onerror = function () { var el = document.getElementById(CONTAINER_ID); if (el) el.textContent = '资源加载失败: ' + src; };
     document.head.appendChild(s);
   }
-  function host() { return document.getElementById(CONTAINER_ID); }
 
-  function boot() {
-    var el = host();
-    if (!el || el.dataset.booted) return;
-    el.dataset.booted = '1';
-    el.textContent = '正在加载三维演示…';
-    loadScript(VENDOR + 'three.min.js', function () {
-      loadScript(VENDOR + 'OrbitControls.js', function () { try { init(el); } catch (e) { el.textContent = '演示初始化失败: ' + e.message; } });
-    });
+  /* ============ 动作卡(数据层) ============ */
+  /* 通道: t 相位(0-1), cx 桨前后(+船头), cy 桨高(水面基准增量), cz 桨横向(+右舷),
+     yaw 杆水平朝向, roll 杆轴滚转(立刃), lean 艇横倾(+右倾), hyaw 艇航向(度), drift 艇横移(±右) */
+  function row(t, cx, cy, cz, yaw, roll, lean, hyaw, drift) {
+    return { t: t, cx: cx, cy: cy, cz: cz, yaw: yaw, roll: roll, lean: lean, hyaw: hyaw, drift: drift };
   }
-
-  function limb(mat, L1, L2) { /* 两节肢体: 单位圆柱, 按两点摆放时缩放 */
-    var g = new THREE.CylinderGeometry(0.045, 0.04, 1, 8);
-    var up = new THREE.Mesh(g, mat); var lo = new THREE.Mesh(g, mat);
-    return { up: up, lo: lo, L1: L1, L2: L2 };
-  }
-  function placeLimb(limb, S, E, T) {
-    function put(mesh, A, B) {
-      var dir = new THREE.Vector3().subVectors(B, A);
-      var len = Math.max(dir.length(), 0.001);
-      mesh.scale.set(1, len, 1);
-      mesh.position.copy(A).add(B).multiplyScalar(0.5);
-      mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());
+  function scullRows(base, n, amp) { /* 摇橹: 高频前后摆 */
+    var rows = [];
+    for (var i = 0; i <= n; i++) {
+      var t = i / n;
+      rows.push(row(t, base.cx + amp * Math.sin(Math.PI * i), base.cy, base.cz,
+                    base.yaw + (i % 2 === 0 ? 0.5 : -0.5), base.roll, base.lean, base.hyaw, base.drift));
     }
-    put(limb.up, S, E); put(limb.lo, E, T);
+    return rows;
   }
-  function ik2(S, T, L1, L2, bend) { /* 平面两骨IK, bend=肘弯提示方向 */
-    var ST = new THREE.Vector3().subVectors(T, S);
-    var d = THREE.MathUtils.clamp(ST.length(), Math.abs(L1 - L2) + 0.02, L1 + L2 - 0.02);
-    var dir = ST.clone().normalize();
-    var a = (L1 * L1 - L2 * L2 + d * d) / (2 * d);
-    var h = Math.sqrt(Math.max(L1 * L1 - a * a, 0.0001));
-    var perp = bend.clone().sub(dir.clone().multiplyScalar(bend.dot(dir)));
-    if (perp.lengthSq() < 1e-6) perp.set(0, 0, 1).cross(dir);
-    perp.normalize();
-    return S.clone().add(dir.multiplyScalar(a)).add(perp.multiplyScalar(h));
-  }
-  function smooth(t) { return t * t * (3 - 2 * t); }
 
+  var STROKES = {
+    forward: {
+      label: '前划(四阶段)', en: 'Forward Stroke',
+      phases: [[0, .34, '右侧: 抓水→拉桨→出水'], [.34, .62, '换侧→左侧抓水/拉桨'], [.62, .92, '左侧出水→回位'], [.92, 1, '回位→下周期']],
+      kf: [
+        row(0.00, 0.55, 0.10, 0.38, -0.15, 0.10, 0.00, 0, 0),
+        row(0.18, 0.20, 0.04, 0.42, -0.05, 0.10, -0.03, 0, 0),
+        row(0.34, -0.45, 0.10, 0.40, 0.15, 0.12, 0.00, 0, 0),
+        row(0.50, 0.10, 0.34, 0.05, 0.35, 0.55, 0.02, 0, 0),
+        row(0.62, 0.55, 0.10, -0.38, 0.15, 0.70, 0.03, 0, 0),
+        row(0.80, -0.45, 0.10, -0.40, -0.15, 0.68, 0.00, 0, 0),
+        row(0.92, 0.10, 0.30, 0.02, -0.30, 0.30, 0.00, 0, 0),
+        row(1.00, 0.55, 0.10, 0.38, -0.15, 0.10, 0.00, 0, 0)
+      ]
+    },
+    sideslip: {
+      label: '侧滑', en: 'Side Slip',
+      phases: [[0, .45, '伸桨→外侧挂水'], [.45, 1, '艇向对侧横移(桨相对水固持, 示意)→回位']],
+      kf: [
+        row(0.00, 0.05, 0.05, 0.52, 0.05, 0.15, 0.00, 0, 0.00),
+        row(0.25, 0.05, 0.02, 0.85, 0.05, 0.15, -0.04, 0, -0.33),
+        row(0.50, 0.05, 0.02, 1.18, 0.05, 0.15, -0.06, 0, -0.66),
+        row(0.75, 0.05, 0.04, 0.85, 0.05, 0.15, -0.04, 0, -0.33),
+        row(1.00, 0.05, 0.05, 0.52, 0.05, 0.15, 0.00, 0, 0.00)
+      ]
+    },
+    hangdraw: {
+      label: '后悬挂拉桨', en: 'Back Hanging Draw',
+      phases: [[0, .4, '桨伸右后方, 叶面迎水悬挂'], [.4, 1, '艇向桨侧横移靠拢→回位']],
+      kf: [
+        row(0.00, -0.25, 0.10, 0.60, 0.55, 0.85, 0.00, 0, 0.00),
+        row(0.30, -0.30, 0.06, 0.72, 0.60, 0.90, -0.03, 0, 0.28),
+        row(0.60, -0.32, 0.05, 0.85, 0.62, 0.92, -0.05, 0, 0.55),
+        row(0.80, -0.28, 0.08, 0.72, 0.58, 0.88, -0.03, 0, 0.28),
+        row(1.00, -0.25, 0.10, 0.60, 0.55, 0.85, 0.00, 0, 0.00)
+      ]
+    },
+    lowbraceturn: {
+      label: '低位支撑转向', en: 'Low Brace Turn',
+      phases: [[0, .5, '低姿平叶贴水前扫, 艇倾入弯'], [.5, 1, '扫至船尾, 航向完成转向→回位']],
+      kf: [
+        row(0.00, 0.60, 0.06, 0.45, -0.30, 0.90, 0.22, 0, 0.00),
+        row(0.25, 0.25, 0.04, 0.55, -0.10, 0.90, 0.24, 14, 0.00),
+        row(0.50, -0.20, 0.05, 0.50, 0.15, 0.90, 0.22, 28, 0.00),
+        row(0.75, -0.55, 0.08, 0.35, 0.40, 0.90, 0.18, 40, 0.00),
+        row(0.88, -0.30, 0.12, 0.20, 0.30, 0.80, 0.08, 44, 0.00),
+        row(1.00, 0.60, 0.06, 0.45, -0.30, 0.90, 0.22, 0, 0.00)
+      ]
+    },
+    highbraceturn: {
+      label: '高位支撑转向', en: 'High Brace Turn',
+      phases: [[0, .5, '高位支撑叶锁水, 身压艇倾急转'], [.5, 1, '转向完成, 收桨接前划→回位']],
+      kf: [
+        row(0.00, 0.45, 0.30, 0.50, -0.35, 0.95, 0.26, 0, 0.00),
+        row(0.30, 0.05, 0.26, 0.60, -0.05, 0.95, 0.28, 22, 0.00),
+        row(0.60, -0.35, 0.28, 0.50, 0.30, 0.95, 0.26, 42, 0.00),
+        row(0.82, -0.50, 0.32, 0.30, 0.50, 0.90, 0.16, 50, 0.00),
+        row(1.00, 0.45, 0.30, 0.50, -0.35, 0.95, 0.26, 0, 0.00)
+      ]
+    },
+    backlowbrace: {
+      label: '后低位支撑', en: 'Back Low Brace',
+      phases: [[0, .6, '桨叶置船尾侧后方贴水支撑'], [.6, 1, '小幅摇橹维持支撑→回位']],
+      kf: scullRows({ t: 0, cx: -0.55, cy: 0.05, cz: 0.42, yaw: 0.75, roll: 0.95, lean: -0.05, hyaw: 0, drift: 0 }, 8, 0.10)
+    },
+    draw: {
+      label: '侧拉桨(推拉横移)', en: 'Draw Stroke',
+      phases: [[0, .5, '桨伸右舷外→向艇身拉水, 艇右移'], [.5, 1, '再外推→再拉(推拉两拍)→回位']],
+      kf: [
+        row(0.00, 0.10, 0.08, 0.30, 0.10, 0.20, 0.00, 0, 0.00),
+        row(0.20, 0.10, 0.05, 0.62, 0.10, 0.25, -0.02, 0, 0.16),
+        row(0.40, 0.10, 0.05, 0.28, 0.10, 0.20, 0.00, 0, 0.30),
+        row(0.60, 0.10, 0.05, 0.62, 0.10, 0.25, -0.02, 0, 0.44),
+        row(0.80, 0.10, 0.05, 0.28, 0.10, 0.20, 0.00, 0, 0.56),
+        row(1.00, 0.10, 0.08, 0.30, 0.10, 0.20, 0.00, 0, 0.56)
+      ]
+    },
+    sculling: {
+      label: '摇橹支撑', en: 'Sculling Brace',
+      phases: [[0, 1, '桨叶贴水连续前后摇橹, 动态支撑(艇微右倾)']],
+      kf: scullRows({ t: 0, cx: 0.15, cy: 0.04, cz: 0.48, yaw: 0.20, roll: 0.92, lean: 0.14, hyaw: 0, drift: 0 }, 16, 0.14)
+    }
+  };
+  var STROKE_KEYS = ['forward', 'sideslip', 'hangdraw', 'lowbraceturn', 'highbraceturn', 'backlowbrace', 'draw', 'sculling'];
+
+  function smooth(x) { return x * x * (3 - 2 * x); }
+  function poseAt(kf, t) {
+    var i = 0;
+    while (i < kf.length - 2 && kf[i + 1].t < t) i++;
+    var a = kf[i], b = kf[i + 1];
+    var k = smooth(THREE.MathUtils.clamp((t - a.t) / ((b.t - a.t) || 1), 0, 1));
+    var out = {};
+    ['cx', 'cy', 'cz', 'yaw', 'roll', 'lean', 'hyaw', 'drift'].forEach(function (ch) {
+      out[ch] = a[ch] + (b[ch] - a[ch]) * k;
+    });
+    return out;
+  }
+
+  /* ============ 场景层 ============ */
   function init(el) {
-    var W = el.clientWidth || 640, H = el.clientHeight || 420;
+    var W = el.clientWidth || 640, H = el.clientHeight || 440;
     var scene = new THREE.Scene();
     scene.background = new THREE.Color(0xdfeef5);
     var camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 100);
@@ -67,109 +142,108 @@
     el.textContent = '';
     el.appendChild(renderer.domElement);
     el.style.touchAction = 'none';
-
     var controls = new THREE.OrbitControls(camera, renderer.domElement);
     controls.target.set(0, 0.35, 0);
     controls.enableDamping = true; controls.dampingFactor = 0.08;
-    controls.minDistance = 1.6; controls.maxDistance = 9;
+    controls.minDistance = 1.6; controls.maxDistance = 12;
     controls.maxPolarAngle = Math.PI * 0.52;
-
     scene.add(new THREE.HemisphereLight(0xffffff, 0x88aabb, 0.95));
     var sun = new THREE.DirectionalLight(0xffffff, 0.85); sun.position.set(3, 6, 2); scene.add(sun);
 
-    /* 水面 */
-    var water = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.MeshLambertMaterial({ color: 0x3f7fa6, transparent: true, opacity: 0.82 }));
+    var water = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshLambertMaterial({ color: 0x3f7fa6, transparent: true, opacity: 0.82 }));
     water.rotation.x = -Math.PI / 2; water.position.y = -0.16; scene.add(water);
 
-    /* 艇: 程序化低模(椭球壳+座舱圈), 本站自建几何 */
-    var boat = new THREE.Group();
+    /* rig组=艇+人(横倾/航向/横移作用于组) */
+    var rig = new THREE.Group(); scene.add(rig);
     var hull = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), new THREE.MeshStandardMaterial({ color: 0x8c2f2f, roughness: 0.55 }));
-    hull.scale.set(2.3, 0.42, 0.42); hull.position.y = 0.12; boat.add(hull);
+    hull.scale.set(2.3, 0.42, 0.42); hull.position.y = 0.12; rig.add(hull);
     var coaming = new THREE.Mesh(new THREE.TorusGeometry(0.24, 0.035, 10, 24), new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.7 }));
-    coaming.rotation.x = Math.PI / 2; coaming.position.set(-0.05, 0.5, 0); boat.add(coaming);
-    scene.add(boat);
+    coaming.rotation.x = Math.PI / 2; coaming.position.set(-0.05, 0.5, 0); rig.add(coaming);
 
-    /* 人(程式化): 臀部定位于座舱, 上身组可绕Y转(躯干旋转) */
     var skin = new THREE.MeshStandardMaterial({ color: 0xd9a066, roughness: 0.6 });
     var cloth = new THREE.MeshStandardMaterial({ color: 0x2e5f8a, roughness: 0.7 });
     var dark = new THREE.MeshStandardMaterial({ color: 0x333333, roughness: 0.8 });
-    var person = new THREE.Group(); scene.add(person);
+    var person = new THREE.Group(); rig.add(person);
     person.position.set(-0.05, 0.42, 0);
     var hips = new THREE.Mesh(new THREE.SphereGeometry(0.13, 12, 10), cloth); hips.position.y = 0.16; person.add(hips);
-    /* 静态腿: 大腿+小腿双侧 */
     [-1, 1].forEach(function (side) {
       var thigh = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.05, 0.34, 8), cloth);
       thigh.position.set(side * 0.09, 0.06, 0.16); thigh.rotation.x = -1.15; person.add(thigh);
       var shin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.045, 0.34, 8), dark);
       shin.position.set(side * 0.09, 0.05, 0.44); shin.rotation.x = -0.25; person.add(shin);
     });
-    var upper = new THREE.Group(); /* 上身组: 躯干旋转作用于此 */
-    person.add(upper);
+    var upper = new THREE.Group(); person.add(upper);
     var torso = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.1, 0.42, 10), cloth);
     torso.position.y = 0.42; upper.add(torso);
     var head = new THREE.Mesh(new THREE.SphereGeometry(0.105, 14, 12), skin);
     head.position.y = 0.72; upper.add(head);
     var helmet = new THREE.Mesh(new THREE.SphereGeometry(0.115, 14, 10, 0, Math.PI * 2, 0, Math.PI * 0.55), new THREE.MeshStandardMaterial({ color: 0xee6622, roughness: 0.5 }));
     helmet.position.y = 0.73; upper.add(helmet);
-    var SH_L = new THREE.Vector3(-0.17, 0.58, 0), SH_R = new THREE.Vector3(0.17, 0.58, 0); /* 肩局部坐标 */
+    var SH_L = new THREE.Vector3(-0.17, 0.58, 0), SH_R = new THREE.Vector3(0.17, 0.58, 0);
 
-    /* 桨: 杆+双叶(斜置) */
-    var paddle = new THREE.Group();
+    var paddle = new THREE.Group(); scene.add(paddle);
     var shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 2.1, 10), dark);
     shaft.rotation.z = Math.PI / 2; paddle.add(shaft);
     var bladeGeo = new THREE.BoxGeometry(0.46, 0.16, 0.018);
     var bladeMat = new THREE.MeshStandardMaterial({ color: 0x2277cc, roughness: 0.45, side: THREE.DoubleSide });
     var bladeR = new THREE.Mesh(bladeGeo, bladeMat); bladeR.position.x = 1.2; paddle.add(bladeR);
     var bladeL = new THREE.Mesh(bladeGeo, bladeMat); bladeL.position.x = -1.2; paddle.add(bladeL);
-    scene.add(paddle);
 
-    /* 手臂: 两骨IK */
-    var armR = limb(cloth, 0.26, 0.24), armL = limb(cloth, 0.26, 0.24);
+    function limbMesh() { return new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.04, 1, 8), cloth); }
+    var armR = { up: limbMesh(), lo: limbMesh(), L1: 0.26, L2: 0.24 };
+    var armL = { up: limbMesh(), lo: limbMesh(), L1: 0.26, L2: 0.24 };
     scene.add(armR.up); scene.add(armR.lo); scene.add(armL.up); scene.add(armL.lo); /* 手臂用世界坐标摆放, 必须挂场景根 */
 
-    /* 关键帧: t∈[0,1) 一个完整前划周期(右侧拉桨→换侧→左侧拉桨→回位)
-     * cx=前后(+船头), cy=高度, cz=横向(+右舷), yaw=杆水平朝向, roll=杆轴滚转(立刃) */
-    var KF = [
-      { t: 0.00, cx: 0.55, cy: 0.10, cz: 0.38, yaw: -0.15, roll: 0.10 },   /* 右抓水 */
-      { t: 0.18, cx: 0.20, cy: 0.04, cz: 0.42, yaw: -0.05, roll: 0.10 },   /* 右拉桨中段 */
-      { t: 0.34, cx: -0.45, cy: 0.10, cz: 0.40, yaw: 0.15, roll: 0.12 },   /* 右出水 */
-      { t: 0.50, cx: 0.10, cy: 0.34, cz: 0.05, yaw: 0.35, roll: 0.55 },    /* 换侧(杆过顶前送) */
-      { t: 0.62, cx: 0.55, cy: 0.10, cz: -0.38, yaw: 0.15, roll: 0.70 },   /* 左抓水 */
-      { t: 0.80, cx: -0.45, cy: 0.10, cz: -0.40, yaw: -0.15, roll: 0.68 }, /* 左拉桨末+左出水 */
-      { t: 0.92, cx: 0.10, cy: 0.30, cz: 0.02, yaw: -0.30, roll: 0.30 },   /* 回位 */
-      { t: 1.00, cx: 0.55, cy: 0.10, cz: 0.38, yaw: -0.15, roll: 0.10 }
-    ];
-    function poseAt(t) {
-      var i = 0;
-      while (i < KF.length - 2 && KF[i + 1].t < t) i++;
-      var a = KF[i], b = KF[i + 1];
-      var k = smooth(THREE.MathUtils.clamp((t - a.t) / (b.t - a.t), 0, 1));
-      function lerp(p, q) { return p + (q - p) * k; }
-      return { cx: lerp(a.cx, b.cx), cy: lerp(a.cy, b.cy), cz: lerp(a.cz, b.cz), yaw: lerp(a.yaw, b.yaw), roll: lerp(a.roll, b.roll) };
+    function put(mesh, A, B) {
+      var dir = new THREE.Vector3().subVectors(B, A);
+      var len = Math.max(dir.length(), 0.001);
+      mesh.scale.set(1, len, 1);
+      mesh.position.copy(A).add(B).multiplyScalar(0.5);
+      mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());
     }
-    var PHASES = [
-      [0.00, 0.34, '右侧: 抓水 → 拉桨 → 出水'],
-      [0.34, 0.62, '换侧复位 → 左侧: 抓水 → 拉桨'],
-      [0.62, 0.92, '左侧: 出水 → 回位'],
-      [0.92, 1.00, '回位 → 下一周期右侧抓水']
-    ];
+    function ik2(S, T, L1, L2, bend) {
+      var ST = new THREE.Vector3().subVectors(T, S);
+      var d = THREE.MathUtils.clamp(ST.length(), Math.abs(L1 - L2) + 0.02, L1 + L2 - 0.02);
+      var dir = ST.clone().normalize();
+      var a = (L1 * L1 - L2 * L2 + d * d) / (2 * d);
+      var h = Math.sqrt(Math.max(L1 * L1 - a * a, 0.0001));
+      var perp = bend.clone().sub(dir.clone().multiplyScalar(bend.dot(dir)));
+      if (perp.lengthSq() < 1e-6) perp.set(0, 0, 1).cross(dir);
+      perp.normalize();
+      return S.clone().add(dir.multiplyScalar(a)).add(perp.multiplyScalar(h));
+    }
 
-    /* UI 覆层 */
+    /* UI */
     var ui = document.createElement('div');
-    ui.style.cssText = 'position:relative;margin-top:8px;font-size:0.82em;line-height:1.5';
+    ui.style.cssText = 'position:relative;margin-top:8px;font-size:0.82em;line-height:1.6';
+    var btns = STROKE_KEYS.map(function (k) {
+      return '<button data-k="' + k + '" style="padding:3px 9px;margin:2px 3px 2px 0">' + STROKES[k].label + '</button>';
+    }).join('');
     ui.innerHTML =
-      '<button id="ksd-play" style="padding:4px 14px">暂停</button> ' +
-      '<label style="margin-left:10px">速度 <input id="ksd-speed" type="range" min="0.2" max="2.5" step="0.1" value="1" style="vertical-align:middle;width:120px"></label> ' +
-      '<span id="ksd-phase" style="margin-left:10px;font-weight:600"></span> ' +
-      '<span style="margin-left:10px;color:#666">拖动旋转 · 双指/滚轮缩放</span>';
+      '<div>' + btns + '</div>' +
+      '<div style="margin-top:6px"><button id="ksd-play" style="padding:4px 14px">暂停</button> ' +
+      '<label style="margin-left:10px">速度 <input id="ksd-speed" type="range" min="0.2" max="2.5" step="0.1" value="1" style="vertical-align:middle;width:110px"></label> ' +
+      '<span id="ksd-en" style="margin-left:10px;color:#666"></span></div>' +
+      '<div id="ksd-phase" style="margin-top:4px;font-weight:600"></div>' +
+      '<div style="color:#666">拖动旋转 · 双指/滚轮缩放 · 转向类动作每循环演示一次转向后回位</div>';
     el.parentNode.insertBefore(ui, el.nextSibling);
-    var playing = true, speed = 1;
-    document.getElementById('ksd-play').addEventListener('click', function () {
-      playing = !playing;
-      this.textContent = playing ? '暂停' : '播放';
-    });
+
+    var current = 'forward', playing = true, speed = 1;
+    var playBtn = document.getElementById('ksd-play');
+    playBtn.addEventListener('click', function () { playing = !playing; this.textContent = playing ? '暂停' : '播放'; });
     document.getElementById('ksd-speed').addEventListener('input', function () { speed = parseFloat(this.value); });
-    var phaseEl = document.getElementById('ksd-phase');
+    var phaseEl = document.getElementById('ksd-phase'), enEl = document.getElementById('ksd-en');
+    function setStroke(k) {
+      current = k; t01 = 0;
+      enEl.textContent = 'EN: ' + STROKES[k].en;
+      Array.prototype.forEach.call(ui.querySelectorAll('button[data-k]'), function (b) {
+        b.style.background = b.dataset.k === k ? '#2e5f8a' : '';
+        b.style.color = b.dataset.k === k ? '#fff' : '';
+      });
+    }
+    Array.prototype.forEach.call(ui.querySelectorAll('button[data-k]'), function (b) {
+      b.addEventListener('click', function () { setStroke(b.dataset.k); });
+    });
 
     var clock = new THREE.Clock();
     var t01 = 0, elapsed = 0;
@@ -177,46 +251,52 @@
     function frame() {
       var dt = Math.min(clock.getDelta(), 0.05);
       if (playing) { elapsed += dt * speed; t01 = elapsed % 1; }
-      var p = poseAt(t01);
+      var st = STROKES[current];
+      var p = poseAt(st.kf, t01);
 
-      /* 躯干旋转: 右拉桨时躯干向右转 */
-      var torsoYaw = 0.34 * Math.sin(Math.PI * 2 * (t01 + 0.625)); /* t=0.125(右拉中)最大右转 */
-      upper.rotation.y = torsoYaw;
+      /* 躯干旋转: 拉桨发力 + 转向动作带倾向 */
+      upper.rotation.y = 0.34 * Math.sin(Math.PI * 2 * (t01 + 0.625)) + (p.cz > 0.3 ? 0.12 : 0);
 
-      /* 桨位置与姿态 */
-      paddle.position.set(p.cx, 0.62 + p.cy, p.cz);
-      paddle.rotation.y = p.yaw;
-      paddle.rotation.x = 0.12;
-      shaft.rotation.x = p.roll; /* 立刃滚转 */
+      /* rig变换: 横倾/航向/横移 */
+      rig.rotation.z = p.lean;
+      rig.rotation.y = -p.hyaw * Math.PI / 180;
+      rig.position.z = p.drift;
+      rig.updateMatrixWorld(true);
 
-      /* 手臂IK: 手=杆上±0.52m处(随滚转微升沉) */
+      /* 桨: 动作卡局部坐标 → rig世界系 */
+      paddle.position.set(p.cx, 0.62 + p.cy, p.cz).applyMatrix4(rig.matrixWorld);
+      paddle.rotation.set(0.12, -p.hyaw * Math.PI / 180 + p.yaw, 0, 'YXZ');
+      shaft.rotation.x = p.roll;
+      paddle.updateMatrixWorld(true);
+
+      /* 手臂IK(世界系): 手=杆上±0.52m */
       var shaftDir = new THREE.Vector3(1, 0, 0).applyEuler(paddle.rotation);
       var HR = paddle.position.clone().add(shaftDir.clone().multiplyScalar(0.52));
       var HL = paddle.position.clone().sub(shaftDir.clone().multiplyScalar(0.52));
       [SH_L, SH_R].forEach(function (shLocal, idx) {
-        var S = shLocal.clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), torsoYaw).add(person.position).add(new THREE.Vector3(0, 0, 0));
-        var T = (idx === 0) ? HL : HR;
+        var Sw = shLocal.clone();
+        Sw.applyAxisAngle(new THREE.Vector3(0, 1, 0), upper.rotation.y);
+        Sw.add(person.position);
+        Sw.applyMatrix4(rig.matrixWorld);
+        var Tw = (idx === 0) ? HL : HR;
         var bend = new THREE.Vector3(-0.2, -1, idx === 0 ? -0.4 : 0.4);
-        var E = ik2(S, T, armR.L1, armR.L2, bend);
-        placeLimb(idx === 0 ? armL : armR, S, E, T);
+        var E = ik2(Sw, Tw, armR.L1, armR.L2, bend);
+        put(idx === 0 ? armL : armR, Sw, E, Tw);
       });
 
-      /* 艇随桨微倾微沉(示意) */
-      boat.rotation.z = -0.05 * Math.sin(Math.PI * 2 * t01);
-      boat.position.y = 0.015 * Math.sin(elapsed * 2.2);
-
-      phaseEl.textContent = (playing ? '▶ ' : '⏸ ') + (function () {
-        for (var i = 0; i < PHASES.length; i++) if (t01 >= PHASES[i][0] && t01 < PHASES[i][1]) return PHASES[i][2];
-        return PHASES[0][2];
-      })() + '（周期 ' + (t01 * 100 | 0) + '%）';
+      phaseEl.textContent = (playing ? '▶ ' : '⏸ ') + st.label + ' | ' + (function () {
+        for (var i = 0; i < st.phases.length; i++) if (t01 >= st.phases[i][0] && t01 < st.phases[i][1]) return st.phases[i][2];
+        return st.phases[0][2];
+      })() + '（' + (t01 * 100 | 0) + '%）';
 
       controls.update();
       renderer.render(scene, camera);
       requestAnimationFrame(frame);
     }
-    window.__ksd = { scene: scene, camera: camera, renderer: renderer };
-    frame();
 
+    setStroke('forward');
+    frame();
+    window.__ksd = { scene: scene, camera: camera, renderer: renderer, setStroke: setStroke };
     window.addEventListener('resize', function () {
       var w = el.clientWidth || 640;
       camera.aspect = w / (el.clientHeight || 420);
@@ -225,6 +305,17 @@
     });
   }
 
+  function boot() {
+    var el = document.getElementById(CONTAINER_ID);
+    if (!el || el.dataset.booted) return;
+    el.dataset.booted = '1';
+    el.textContent = '正在加载三维演示…';
+    loadScript(VENDOR + 'three.min.js', function () {
+      loadScript(VENDOR + 'OrbitControls.js', function () {
+        try { init(el); } catch (e) { el.textContent = '初始化失败: ' + e.message; if (window.console) console.error(e); }
+      });
+    });
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 })();
