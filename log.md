@@ -333,3 +333,7 @@
 ## [2026-12-06] site | nav「第一次来」更名「新手入门」（施主1206令）
 - nav标签+start页title/H1+演变时间轴/Klepper两处🧭新手路径徽注链接文字同步统一; 首页tip问句"第一次来?"保留(问句非标签)
 - 管线: strict+干净树预检双绿→push→CI绿→deployed_sha=3a6d4fb→live核验(tabs新名+start页H1)
+
+## [2026-12-06] seakayak | three.js前划动作互动演示冒烟上线（施主提案"自建自主知识产权示意资产"）
+- /seakayak/stroke-demo/ 程序化建模艇/人/桨(零外部模型资产, three.js r128 MIT自托管assets/vendor)+两骨IK手臂+四阶段关键帧(抓水/拉桨/出水/复位, 锚第3章)+躯干旋转+拖拽缩放; paddling-control卡挂入口; demo页不入nav(实验), 前端自检=浏览器场景句柄遍历包围球+vision_analyze三轮(修三坑: 单位圆柱半径1m巨物/upper坐标系错配手臂飞天/相机近低出画, bump v2-v5)
+- 权利口径: three.js库MIT自托管, 全部几何与动画代码自写=产物归本站; 后续动作(扫桨/摇橹/支撑/滚转)同管线扩展, 亦可截帧导出静态插图
