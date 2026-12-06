@@ -293,3 +293,10 @@
 - 上午误读两轮的产物=首页第四入口卡(610e9ed)暂保留未撤（链三张技法卡，施主未令撤，待表态）；⏳#1作废留痕见ops仓d69dc00
 - 管线: yaml nav树断言(顶级8项/格陵兰6子项/历史与文化仅剩演变路线)+本地strict+干净树预检双绿→push→CI绿(run 47589393083)→deployed_sha=0fc0c5f一致→live核验(tabs标签在位+greenland/与roll-history 200)
 - 管线know: material tabs标签断言须先剥空白（li>a内多行缩进，精确匹配必假阴）
+
+## [2026-12-06] site | 全站导航改版（施主1206晨令"评估整体navi"，拍板A）
+- 改后页头：首页(icon)/第一次来/历史与文化(演变路线: 时间轴总览+北极与原住民传统4页+现代发展6页纯历史)/格陵兰专题(7页, gp-strokes划法译注归位)/**装备与选购(新顶级组)**(四类桨/PFD/座舱座椅)/DIY与建造/澎逸折叠艇/关于；划行日志撤出nav（2篇早期薄帖, 施主点名先隐藏）
+- 两full译注页(现代格陵兰/Kayak影片)撤nav留直链(科普页互链已在, 同1204 handbuild收拢先例)；全部URL零变化
+- 连带清引用6处: 首页正文"顺路看看日志"段/首页frontmatter description/site_description(404页og兜底, 原"新手入门、划行日志、船型谱系"系硬编码)/start.md尾句日志入口/roll-list.md延伸行/wx-share.js默认desc(**bump v10→v11**, JS改动必bump)——404.html与wxtest2.html残留即由此两硬编码源而来, wxtest2回归页硬编码desc同批修
+- 实测know: blog插件撤nav项后不自动注入(tabs干净消失), /blog/直链仍200=**隐藏非下架**, 内容充实后nav加回即恢复
+- 管线: yaml断言(顶级8项/格陵兰7/装备3)+strict+干净树预检(/www/kw_precheck_2eadb3d_nav_overhaul)三绿→push→CI绿(47590083876)→deployed_sha=2eadb3d→live核验(tabs+首页划行日志0+og新句+blog/gp-strokes/full两页/paddle-selection/404全200)
