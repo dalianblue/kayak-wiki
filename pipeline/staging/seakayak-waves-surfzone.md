@@ -63,4 +63,4 @@ contested: true        # 个别词条译文存疑(汤区/海浪山岸/火箭抛�
 
 ---
 
-**延伸阅读**: [艇与甲板装备](hull-deck.md) · [翻船自救](capsize-recovery.md) · [支撑与稳定](support-braces.md) · [竞赛](speed-racing.md) · [潮汐与潮汐流](tides.md)(规划中) · [总目录](index.md)。本页综述依据 RIGHTS 台账 hutchinson-sea-kayaking-zh(译者授权); CC BY-SA 4.0 仅适用于本站综述文字, 不包括原著及译文内容。
+**延伸阅读**: [艇与甲板装备](hull-deck.md) · [翻船自救](capsize-recovery.md) · [支撑与稳定](support-braces.md) · [竞赛](speed-racing.md) · [总目录](index.md)。本页综述依据 RIGHTS 台账 hutchinson-sea-kayaking-zh(译者授权); CC BY-SA 4.0 仅适用于本站综述文字, 不包括原著及译文内容。
