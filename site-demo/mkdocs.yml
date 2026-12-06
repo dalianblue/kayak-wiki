@@ -74,6 +74,11 @@ nav:
       - 座舱与座椅人体工学: evolution/modern-seat.md
   - 海洋舟旅行:
       - 总目录: seakayak/index.md
+      - 艇与甲板装备: seakayak/hull-deck.md
+      - 人身装备: seakayak/paddle-gear-safety.md
+      - 翻船自救: seakayak/capsize-recovery.md
+      - 划桨与操控: seakayak/paddling-control.md
+      - 支撑与稳定: seakayak/support-braces.md
   - DIY 与建造:
       - 器物复建:
           - 复刻一支 Norsaq(投掷板): diy/norsaq.md
