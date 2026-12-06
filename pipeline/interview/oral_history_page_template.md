@@ -45,8 +45,9 @@ sources: "<日期>访谈<姓名>(地点), 授权确认书一份; 照片N张(摄�
 
 ## 站内整理流程备忘(非页面内容)
 
-1. 素材归档:录音/速记/照片原件 → raw/oral-history/<slug>/(gitignore,当天归档防缓存清理);
-2. 照片入位:压缩(长边1400/q85起)→ docs/assets/oral-history/(gitignore blanket 已覆盖 assets/**);每张记摄影者;
-3. RIGHTS.yaml:player-<名字> 条目(evidence=授权确认书+照片清单 sha256);
-4. hub 表点亮+nav(若板块已开);log.md 台账;
-5. 整理稿送受访者确认后再上线(或按 14 日默许规则)。
+1. 授权证据=口头授权录音(四问脚本见 oral_consent_script.md)+整理稿微信确认回复截图, 双凭证; 录音归档 raw/oral-history/<slug>/(gitignore,当天归档防缓存清理);
+2. 素材归档:录音/速记/照片原件 → raw/oral-history/<slug>/;
+3. 照片入位:压缩(长边1400/q85起)→ docs/assets/oral-history/(gitignore blanket 已覆盖 assets/**);每张记摄影者;
+4. RIGHTS.yaml:player-<名字> 条目(evidence=口头授权录音+微信确认截图);
+5. hub 表点亮+nav(若板块已开);log.md 台账;
+6. 整理稿微信发受访者确认("没问题回个'可以'就发")后上线。

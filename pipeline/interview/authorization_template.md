@@ -1,4 +1,4 @@
-# kaypedia 口述史访谈授权确认书（模板 v1, 2026-12）
+# kaypedia 口述史访谈授权确认书（模板 v1, 2026-12; **备用件**——日常访谈走口头授权+录音, 见 oral_consent_script.md; 本书面版留给较真受访者或重量级照片场景）
 
 > 用途:施主访谈老玩家时现场出示/签署。填写完成的文件存 raw/rights/<玩家拼音>/（gitignore 不入 git),RIGHTS.yaml 记 evidence 行。
 > 本模板为空白字段版,可入 git。
