@@ -28,7 +28,7 @@
   }
 
   function limb(mat, L1, L2) { /* 两节肢体: 单位圆柱, 按两点摆放时缩放 */
-    var g = new THREE.CylinderGeometry(1, 1, 1, 8);
+    var g = new THREE.CylinderGeometry(0.045, 0.04, 1, 8);
     var up = new THREE.Mesh(g, mat); var lo = new THREE.Mesh(g, mat);
     return { up: up, lo: lo, L1: L1, L2: L2 };
   }
