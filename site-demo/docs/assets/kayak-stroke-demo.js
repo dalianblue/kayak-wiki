@@ -281,7 +281,8 @@
         var Tw = (idx === 0) ? HL : HR;
         var bend = new THREE.Vector3(-0.2, -1, idx === 0 ? -0.4 : 0.4);
         var E = ik2(Sw, Tw, armR.L1, armR.L2, bend);
-        put(idx === 0 ? armL : armR, Sw, E, Tw);
+        var L = (idx === 0) ? armL : armR;
+        put(L.up, Sw, E); put(L.lo, E, Tw);
       });
 
       phaseEl.textContent = (playing ? '▶ ' : '⏸ ') + st.label + ' | ' + (function () {
