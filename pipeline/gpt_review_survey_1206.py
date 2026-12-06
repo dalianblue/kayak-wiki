@@ -30,6 +30,20 @@ CFG = {
                scope='第九章"通晓海洋:海上皮划艇常识指南"全文(PDF pp.141-149)', out='survey_ch09_review_1206' + ('_r2' if r2 else '') + '.md'),
   'ch10': dict(md=f'{ST}/survey-ch10-rescue.md', ev=f'{CH}/ch10.txt',
                scope='第十章"培养信心,学习救援技能"全文(PDF pp.150-164)', out='survey_ch10_review_1206' + ('_r2' if r2 else '') + '.md'),
+  'ch11': dict(md=f'{ST}/survey-ch11-travel.md', ev=f'{CH}/ch11.txt',
+               scope='第十一章"折叠皮划艇的旅行"全文(PDF pp.165-172)', out='survey_ch11_review_1207' + ('_r2' if r2 else '') + '.md'),
+  'ch12': dict(md=f'{ST}/survey-ch12-sail.md', ev=f'{CH}/ch12.txt',
+               scope='第十二章"皮艇帆"全文(PDF pp.173-183)', out='survey_ch12_review_1207' + ('_r2' if r2 else '') + '.md'),
+  'ch13': dict(md=f'{ST}/survey-ch13-camping.md', ev=f'{CH}/ch13.txt',
+               scope='第十三章"皮划艇露营"全文(PDF pp.184-200)', out='survey_ch13_review_1207' + ('_r2' if r2 else '') + '.md'),
+  'ch14': dict(md=f'{ST}/survey-ch14-fun.md', ev=f'{CH}/ch14.txt',
+               scope='第十四章"折叠皮划艇的更多乐趣"全文(PDF pp.201-208)', out='survey_ch14_review_1207' + ('_r2' if r2 else '') + '.md'),
+  'ch15': dict(md=f'{ST}/survey-ch15-mods.md', ev=f'{CH}/ch15.txt',
+               scope='第十五章"折叠皮划艇改装方案"全文(PDF pp.209-226)', out='survey_ch15_review_1207' + ('_r2' if r2 else '') + '.md'),
+  'ch16': dict(md=f'{ST}/survey-ch16-assembly.md', ev=f'{CH}/ch16.txt',
+               scope='第十六章"折叠皮划艇装配指南"全文(PDF pp.227-239)', out='survey_ch16_review_1207' + ('_r2' if r2 else '') + '.md'),
+  'ch17': dict(md=f'{ST}/survey-ch17-repair.md', ev=f'{CH}/ch17.txt',
+               scope='第十七章"维修和维护"全文(PDF pp.240-259, 含附录边界待裁)', out='survey_ch17_review_1207' + ('_r2' if r2 else '') + '.md'),
 }[tag]
 
 cfg = {}
