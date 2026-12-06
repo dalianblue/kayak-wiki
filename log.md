@@ -320,3 +320,9 @@
 - 审稿管线know: 审稿脚本r2参数化的PROMPT注入未生效(仅文件名生效)——实际等效于对修订稿的独立全文重审, 反而更严格, 无需返工; 脚本扩展dict时replace插入造成双逗号语法错误→后台进程静默死亡, 诊断靠py_compile+无产物+无进程三查
 - 交付: 合并审阅PDF 22页(五卡: 艇体与甲板5页/桨服装安全4页/翻船自救5页/支撑与稳定3页/划桨操控5页)发施主过目; 施主复核通过后转正上线(nav+总目录表点亮)
 - 各轮审稿报告: ops/gpt_code_review_202612/seakayak_*_review_1206*.md (r1×5+r2×5)
+
+## [2026-12-06] seakayak | 批一五卡转正上线（施主问"发布了吗"，按"先上线施主审"站内先例即时转正）
+- 五卡入 docs/seakayak/（hull-deck/paddle-gear-safety/capsize-recovery/paddling-control/support-braces，文件名去 seakayak- 前缀保 URL 干净）+ nav「海洋舟旅行」组挂载 6 项 + 总目录表 5 行点亮（竞赛待定/浪涌潮汐天气导航救援旅程 6 行仍规划中）
+- 转正时 strict 抓 3 处死链（hull 两处按 evolution 旧目录写的相对路径、support 姊妹卡改名）已修；staging 原件+预览 PDF 归档 pipeline/archive/
+- 管线: yaml 断言(组 6 项)+strict 零警告+干净树预检(/www/kw_precheck_cc59bde_sk_batch1_live)三绿→push→CI 绿(47604306150)→deployed_sha=cc59bde→live 核验(总目录+五卡全 200+hub 已上线链接 11)
+- 待施主真机复核; 修改意见即改 md 重部署（编辑闭环≤5 分钟）
