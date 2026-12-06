@@ -326,3 +326,6 @@
 - 转正时 strict 抓 3 处死链（hull 两处按 evolution 旧目录写的相对路径、support 姊妹卡改名）已修；staging 原件+预览 PDF 归档 pipeline/archive/
 - 管线: yaml 断言(组 6 项)+strict 零警告+干净树预检(/www/kw_precheck_cc59bde_sk_batch1_live)三绿→push→CI 绿(47604306150)→deployed_sha=cc59bde→live 核验(总目录+五卡全 200+hub 已上线链接 11)
 - 待施主真机复核; 修改意见即改 md 重部署（编辑闭环≤5 分钟）
+
+## [2026-12-06] seakayak/arctic | 公开面删中译授权句（施主1206令）
+- 施主令: "中译由译者棚头傀儡授权本站使用"不写——AI翻译时代授权宣传不值当; 总目录页与arctic-origin页两处渲染面已删, 权利凭证留RIGHTS台账(frontmatter sources与来源节译者书目署名保留: 前者不渲染, 后者系书目规范)
