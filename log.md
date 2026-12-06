@@ -307,3 +307,9 @@
 - 骨架页为目录形态零事实断言密度(书名/章名锚 RIGHTS与PDF), 未走GPT审稿；各章内容页上线时各自走审稿管线
 - 管线: strict+干净树预检(/www/kw_precheck_4f36c97_seakayak_skeleton)双绿→push→CI绿(47598744110)→deployed_sha=4f36c97→live核验(seakayak/200+13行+tabs含海洋舟)
 - 书籍入库见前条: 全书PDF归档source_docs/hutchinson-sea-kayaking(gitignore)
+
+## [2026-12-06] site | 板块定名「海洋舟旅行」+章卡收缩（施主拍板）
+- 施主令: 专题定为"海洋舟旅行"; ch14北极起源不放入板块(已在历史与文化); 翻滚章不放("对旅行关系不大")
+- nav标签「海洋舟」→「海洋舟旅行」; 总目录页title/H1/og描述同步更名; 导语重写旅行定位+排除说明段(明示两章为何不在板块); 表格删2行(翻滚/北极起源), 现11行规划中+竞赛待定; 相关节删滚法名录行
+- 表格行计数断言: 规划中11+待定1; 排除说明段中的书章名提及为有意保留
+- 管线: strict+干净树预检(/www/kw_precheck_fb04eaf_sk_travel_rename)双绿→push→CI绿(47599049470)→deployed_sha=fb04eaf→live核验(标题/行数/tabs)
