@@ -7,7 +7,7 @@ import json, sys, time, urllib.request, os
 
 tag = sys.argv[1]
 round2 = len(sys.argv) > 2 and sys.argv[2] == 'r2'
-CFG = {
+_TAGS = {
   'hull': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-hull-deck.md',
                ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch1_equipment_p21-94.txt',
                scope='艇体/甲板/材料/选艇部分(pp.21-63)', out='seakayak_hull_review_1206' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
@@ -23,7 +23,33 @@ CFG = {
   'paddling': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-paddling-control.md',
                ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch3_paddling_control_p140-177.txt',
                scope='第3章"桨法与机动"全文(pp.140-177)', out='seakayak_paddling_review_1206' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
-}[tag]
+}
+_CFGNEW = {
+
+  'speed': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-speed-racing.md',
+               ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch6_speed_p207-219.txt',
+               scope='第6章"竞速"全文(pp.207-219)', out='seakayak_speed_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
+  'waves': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-waves-surfzone.md',
+               ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch7_8_waves_surfzone_p220-248.txt',
+               scope='第7章"波浪"+第8章"浪区应对博弈技巧"全文(pp.220-248)', out='seakayak_waves_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
+  'tides': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-tides.md',
+               ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch9_tides_p249-256.txt',
+               scope='第9章"潮汐与潮汐流"全文(pp.249-256)', out='seakayak_tides_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
+  'weather': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-weather.md',
+               ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch10_weather_p257-268.txt',
+               scope='第10章"风与天气"全文(pp.257-268)', out='seakayak_weather_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
+  'nav': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-navigation.md',
+               ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch11_nav_p269-288.txt',
+               scope='第11章"导航"全文(pp.269-288)', out='seakayak_nav_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
+  'rescue': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-rescue-procedure.md',
+               ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch12_rescue_p289-309.txt',
+               scope='第12章"救援程序"全文(pp.289-309)', out='seakayak_rescue_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
+  'journey': dict(md='/root/workspace/kayak-wiki/pipeline/staging/seakayak-journey.md',
+               ev='/root/workspace/kayak-wiki/source_docs/hutchinson-sea-kayaking/chapters/ch13_journey_p310-356.txt',
+               scope='第13章"旅程与远航"全文(pp.310-356, 不含p357起结语)', out='seakayak_journey_review_1207' + ('_r2' if len(sys.argv) > 2 and sys.argv[2] == 'r2' else '') + '.md'),
+}
+_TAGS.update(_CFGNEW)
+CFG = _TAGS[tag]
 
 cfg = {}
 for line in open('/root/workspace/gpt.md'):
