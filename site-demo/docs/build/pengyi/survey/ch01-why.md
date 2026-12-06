@@ -77,7 +77,7 @@ sources: "Ralph Díaz《Complete Folding Kayaker》第二版第一章(吴树升�
 
 ## 延伸阅读
 
-- 还没买艇?先看[选艇指南:桨板还是皮划艇](../../../sup-vs-kayak.md)与本文姊妹篇·如何选择折叠皮划艇(待上线, 原著第三章综述)
+- 还没买艇?先看[选艇指南:桨板还是皮划艇](../../../sup-vs-kayak.md)与本文姊妹篇[如何选择折叠皮划艇](ch03-choose.md)
 - 折叠艇两条技术路线的历史分野:[折叠艇技术对照](../../../evolution/folding-tech-split.md)
 - 折叠艇的工业化百年史:[Klepper](../../../evolution/klepper-folding-kayaks.md) · [羽船 FeatherCraft](../../../evolution/feathercraft-kayaks.md)
 - 文中提到的侧倾利刃、扫桨支撑等技术,见[划桨与操控](../../../seakayak/paddling-control.md);后续技巧篇(待上线)
