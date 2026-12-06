@@ -287,3 +287,9 @@
 - 顺带: source_docs/qajaq_journal/*.txt(OCR原始文本)入gitignore——untracked文件令auto_deploy脏区跳过(1205同类实锚)
 - 管线: 本地strict+干净树预检(/www/kw_precheck_610e9ed_home_card4)双绿→push→CI绿(run 47588957123)→手动auto_deploy(deployed_sha=610e9ed一致)→live核验(首页200+卡4标题+css?v=4+roll-history/gp-strokes/roll-list三链页200+四卡顺序递增)
 - 插曲: 1206晨一休曾把施主意图误读为"新开技法内容页"并已落⏳项，施主"不不不"纠正后作废(ops仓d69dc00留痕)，本条为澄清后实际执行
+
+## [2026-12-06] site | 格陵兰专题提升为顶级菜单项（施主1206晨令，三澄清后定案）
+- 施主连续纠正"卡片"语义后定案=导航提升: 格陵兰专题从"历史与文化"子级升为顶级项（navigation.tabs页头第4标签: 首页/第一次来/历史与文化/格陵兰专题/DIY与建造/澎逸折叠艇/划行日志/关于），URL零变化
+- 上午误读两轮的产物=首页第四入口卡(610e9ed)暂保留未撤（链三张技法卡，施主未令撤，待表态）；⏳#1作废留痕见ops仓d69dc00
+- 管线: yaml nav树断言(顶级8项/格陵兰6子项/历史与文化仅剩演变路线)+本地strict+干净树预检双绿→push→CI绿(run 47589393083)→deployed_sha=0fc0c5f一致→live核验(tabs标签在位+greenland/与roll-history 200)
+- 管线know: material tabs标签断言须先剥空白（li>a内多行缩进，精确匹配必假阴）
