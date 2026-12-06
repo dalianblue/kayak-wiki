@@ -20,6 +20,16 @@ CFG = {
                scope='第四章"先进的双人艇和单人艇介绍"全文(PDF pp.59-86)', out='survey_ch04_review_1206' + ('_r2' if r2 else '') + '.md'),
   'ch05': dict(md=f'{ST}/survey-ch05-gear.md', ev=f'{CH}/ch5.txt',
                scope='第五章"折叠艇的装备和配件"全文(PDF pp.87-104)', out='survey_ch05_review_1206' + ('_r2' if r2 else '') + '.md'),
+  'ch06': dict(md=f'{ST}/survey-ch06-paddling.md', ev=f'{CH}/ch6.txt',
+               scope='第六章"划桨技术:向前划艇和其他要点"全文(PDF pp.105-121)', out='survey_ch06_review_1206' + ('_r2' if r2 else '') + '.md'),
+  'ch07': dict(md=f'{ST}/survey-ch07-Handling.md', ev=f'{CH}/ch7.txt',
+               scope='第七章"操作技能:从码头到开放水域"全文(PDF pp.122-131)', out='survey_ch07_review_1206' + ('_r2' if r2 else '') + '.md'),
+  'ch08': dict(md=f'{ST}/survey-ch08-double.md', ev=f'{CH}/ch8.txt',
+               scope='第八章"划桨和操控双人折叠艇"全文(PDF pp.132-140)', out='survey_ch08_review_1206' + ('_r2' if r2 else '') + '.md'),
+  'ch09': dict(md=f'{ST}/survey-ch09-ocean.md', ev=f'{CH}/ch9.txt',
+               scope='第九章"通晓海洋:海上皮划艇常识指南"全文(PDF pp.141-149)', out='survey_ch09_review_1206' + ('_r2' if r2 else '') + '.md'),
+  'ch10': dict(md=f'{ST}/survey-ch10-rescue.md', ev=f'{CH}/ch10.txt',
+               scope='第十章"培养信心,学习救援技能"全文(PDF pp.150-164)', out='survey_ch10_review_1206' + ('_r2' if r2 else '') + '.md'),
 }[tag]
 
 cfg = {}
