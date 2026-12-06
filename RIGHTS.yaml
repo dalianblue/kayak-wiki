@@ -616,3 +616,12 @@ photos:
     ingested: 2026-12-06
     evidence: ['施主1206微信转达老吴授权', '原文页脚"澎逸吴树升(欢迎转载 注明出处)"', '第一节原文链接mp.weixin.qq.com/s/ejNL4IX2uv3wX98YxcN-IA', '站内build/pengyi/author.md已有吴树升简介页']
     notes: 20课陆续入库(施主逐节转发); 动图转MP4本地化(微信CDN防盗链/失效风险), GIF原件留档; 商业页脚(联系方式)不转载
+
+  sup-vs-kayak-infographic:
+    title: 《一文说清:新手如何选择桨板和皮划艇》九页图卡
+    author: 站长(施主本人自制)
+    rights: own
+    scope: full  # 图卡逐页渲染+PDF原件可下载+文字速览层
+    ingested: 2026-12-06
+    evidence: ['施主1206微信发来自制PDF(9页, 2.6MB, sha256前16:519a7bff29679540)', '归档source_docs/sup-vs-kayak-zh/(gitignore)']
+    notes: 施主令置于新手入门栏目; 公开署名=毛阿茂(1202隐私令); 决策矩阵映射以图卡原样呈现, 文字层未擅自重构映射关系
