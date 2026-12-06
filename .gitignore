@@ -45,3 +45,5 @@ raw/rights/
 source_docs/*.pdf
 source_docs/qajaq_journal/*.txt
 source_docs/hutchinson-sea-kayaking/
+source_docs/jiangyun-strokes-video/
+pipeline/pose_1206/*.jsonl

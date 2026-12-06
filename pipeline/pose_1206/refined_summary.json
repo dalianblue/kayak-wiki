@@ -1,0 +1,58 @@
+{
+ "sideslip": {
+  "n": 104,
+  "L_elbow": "48/97/158",
+  "R_elbow": "51/100/150",
+  "sho_line": 178,
+  "shaft_cmed": -174,
+  "shaft_iqr": "P10 -21 P90 +48"
+ },
+ "hangdraw": {
+  "n": 31,
+  "L_elbow": "62/121/150",
+  "R_elbow": "41/130/136",
+  "sho_line": 164,
+  "shaft_cmed": -138,
+  "shaft_iqr": "P10 -59 P90 +12"
+ },
+ "lowbraceturn": {
+  "n": 0,
+  "L_elbow": "-",
+  "R_elbow": "-",
+  "sho_line": null,
+  "shaft_cmed": null,
+  "shaft_iqr": ""
+ },
+ "highbraceturn": {
+  "n": 118,
+  "L_elbow": "57/104/159",
+  "R_elbow": "34/64/159",
+  "sho_line": -169,
+  "shaft_cmed": 164,
+  "shaft_iqr": "P10 -82 P90 +33"
+ },
+ "backlowbrace": {
+  "n": 130,
+  "L_elbow": "80/87/112",
+  "R_elbow": "65/128/156",
+  "sho_line": -175,
+  "shaft_cmed": -133,
+  "shaft_iqr": "P10 -64 P90 +17"
+ },
+ "draw": {
+  "n": 198,
+  "L_elbow": "60/91/156",
+  "R_elbow": "51/134/156",
+  "sho_line": 174,
+  "shaft_cmed": -126,
+  "shaft_iqr": "P10 -39 P90 +33"
+ },
+ "sculling": {
+  "n": 93,
+  "L_elbow": "32/123/156",
+  "R_elbow": "35/76/150",
+  "sho_line": 177,
+  "shaft_cmed": -165,
+  "shaft_iqr": "P10 -23 P90 +66"
+ }
+}

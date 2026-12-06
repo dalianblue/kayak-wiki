@@ -599,3 +599,11 @@ photos:
     evidence: ['施主提供protect-ocean-master.zip(44章md+img, 中译)', '官网our-story/assembly/hull', 'fullmoon 2007访谈', 'PaddlingMag 2020']
     notes: 用于evolution/feathercraft-kayaks页; blog仓库存/tmp/fc_blog(临时)+关键引文已随稿件入库; 建议施主确认Simpson译权后升级RIGHTS
     # 1204补: 施主确认"这里的图片都可以用,simpson老爷子授权过"——blog图片授权成立(挚友转达免凭证口径); blog配图3张已入assets/feathercraft; 中译文本译权仍待确认, 引文保持短引口径
+
+  jiangyun-strokes-video:
+    title: 桨云桨法教学视频(小红书账号"大嘴150zbbqq4z3", 47s/720p/30fps)
+    rights: uncleared   # 未授权——仅作动作名称识别参考与运动学数值提取(事实数据), 视频与截帧永不入站
+    scope: reference
+    ingested: 2026-12-06
+    evidence: ['施主微信发来原视频', '画面自带英文字幕标注七式动作名', 'sha256:b8837bfd78da9472…', '归档source_docs/jiangyun-strokes-video/(gitignore不入git)']
+    notes: 识别结论=Side Slip/Back Hanging Draw/Low+High Brace Turn/Back Low Brace/Draw Stroke/Sculling Brace七式; 关节角数值=不受版权保护的事实数据, 用于本站自建动作卡校准; 与桨云无任何背书关系
