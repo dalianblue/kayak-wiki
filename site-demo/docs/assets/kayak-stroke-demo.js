@@ -214,6 +214,7 @@
       renderer.render(scene, camera);
       requestAnimationFrame(frame);
     }
+    window.__ksd = { scene: scene, camera: camera, renderer: renderer };
     frame();
 
     window.addEventListener('resize', function () {
