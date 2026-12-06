@@ -59,8 +59,8 @@
     var W = el.clientWidth || 640, H = el.clientHeight || 420;
     var scene = new THREE.Scene();
     scene.background = new THREE.Color(0xdfeef5);
-    var camera = new THREE.PerspectiveCamera(42, W / H, 0.1, 100);
-    camera.position.set(3.2, 1.9, 3.4);
+    var camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 100);
+    camera.position.set(5.0, 2.9, 4.7);
     var renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(W, H);
