@@ -337,3 +337,9 @@
 ## [2026-12-06] seakayak | three.js前划动作互动演示冒烟上线（施主提案"自建自主知识产权示意资产"）
 - /seakayak/stroke-demo/ 程序化建模艇/人/桨(零外部模型资产, three.js r128 MIT自托管assets/vendor)+两骨IK手臂+四阶段关键帧(抓水/拉桨/出水/复位, 锚第3章)+躯干旋转+拖拽缩放; paddling-control卡挂入口; demo页不入nav(实验), 前端自检=浏览器场景句柄遍历包围球+vision_analyze三轮(修三坑: 单位圆柱半径1m巨物/upper坐标系错配手臂飞天/相机近低出画, bump v2-v5)
 - 权利口径: three.js库MIT自托管, 全部几何与动画代码自写=产物归本站; 后续动作(扫桨/摇橹/支撑/滚转)同管线扩展, 亦可截帧导出静态插图
+
+## [2026-12-06] seakayak | 桨法演示器扩至8动作(施主选"2"=七进阶式排入, 源=桨云教学视频识别)
+- 桨云教学视频(小红书大嘴150zbbqq4z3, 47s/720p)识别七式: Side Slip/Back Hanging Draw/Low+High Brace Turn/Back Low Brace/Draw Stroke/Sculling Brace(画面自带字幕, 全分辨率帧核对; 版权未授权→仅取动作名称事实, 不引用画面/截帧不入站)
+- 架构升级v6-v8: 动作卡数据层(row()九通道: 桨位cx/cy/cz+杆yaw/立刃roll+艇lean/航向hyaw/横移drift)+选择器UI+rig组(艇人同倾)+转向类艇倾12→17度(vision验收意见); 演示页改版"动作一览"对照表
+- 两坑: ①v6 put()收limb对象{up,lo}非Mesh→rAF第10帧死(无报错文本)→eval重放+window.onerror抓栈修复; ②无头浏览器rAF节流(帧计数停/零错误)=假死, 非代码bug→暴露__ksdTick手动驱动8采样数值断言(航向-1.5→-23.1°/艇倾13.8°峰/桨高0.79→0.64全通道推进=动画逻辑实锚)
+- commits: 33b976a(v6架构)/786f79b(v7手臂修复)/b30b7e9(v8艇倾); CI全绿, deployed=b30b7e9, live标记核验; v8=当前版本; demo页仍未入nav
