@@ -125,7 +125,7 @@
 
     /* 手臂: 两骨IK */
     var armR = limb(cloth, 0.26, 0.24), armL = limb(cloth, 0.26, 0.24);
-    upper.add(armR.up); upper.add(armR.lo); upper.add(armL.up); upper.add(armL.lo);
+    scene.add(armR.up); scene.add(armR.lo); scene.add(armL.up); scene.add(armL.lo); /* 手臂用世界坐标摆放, 必须挂场景根 */
 
     /* 关键帧: t∈[0,1) 一个完整前划周期(右侧拉桨→换侧→左侧拉桨→回位)
      * cx=前后(+船头), cy=高度, cz=横向(+右舷), yaw=杆水平朝向, roll=杆轴滚转(立刃) */
