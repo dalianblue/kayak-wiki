@@ -43,7 +43,7 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
-  - 第一次来: start.md
+  - 新手入门: start.md
   - 历史与文化:
       - 演变路线:
           - 时间轴总览: evolution/index.md
