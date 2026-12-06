@@ -355,3 +355,10 @@
 - 实现: 全文照录+署名行+原文链接(去公众号界面元素与商业页脚); 4演示动图转MP4本地化(1.4MB→142-238KB, -86%, ffmpeg 9.0.1 H.264 crf25)+封面jpg, 共828KB; GIF/jpg原件归档source_docs/pengyi-tutorial-orig(gitignore); nav澎逸折叠艇下新"动画教程"组(总目录20课骨架, 第一节点亮)
 - 坑: gitignore资产静默漏跟踪第三起——*.mp4新格式无豁免+子目录无豁免行, 页面200但资产404部署后才现形; 已补豁免行+跟踪计数断言(=5), 技能③升格执行断言(清单式自查已证明拦不住)
 - commits: ce1fc0b(入库)/905b51b(资产豁免修复); CI绿, deployed=905b51b, live全200(mp4 ct=video/mp4); 真机浏览器验收=动画帧在播无破版(方块字=无头环境缺CJK字体非站点问题)
+
+## [2026-12-06] build/pengyi | 澎逸教程全系列入库完成(20课+7特别篇, 当日两批)
+- 施主发URL清单(27篇)→pipeline/pengyi_tutorial_manifest.json真源; hermes web_extract程序化抓26篇(全成零失败, 1.5-9.7K字符/篇); build_pengyi_tutorials.py批量构建器(下载→GIF转MP4 ffmpeg crf25→照录生成页+资产嵌入原位)
+- 产出: 26页全上线(正文逐字照录, 去公众号界面与商业页脚; 封面jpg 18+文内配图jpg/png+90段MP4), 资产168件对账闭合(引用=磁盘=git跟踪, 0缺失0孤儿); 抽样20资产线上200(content-type三类全对); 28页面全200; 真机浏览器验收特别篇配图正常
+- bug两处当轮修: ①封面双扩展名cover.jpg.jpg(18个改名) ②description行打磨; 断言三件=chrome残留0/引用完整性/跟踪计数168==168(gitignore已改目录级!dir/**防新格式再中招)
+- nav动画教程组收敛为总目录单入口(27页经hub直达, 避免导航爆炸——书章节单入口先例); 教程hub三节分区(基础动作/安全自救/特别篇)
+- commits: 624dde7(全系列)+93eefac(台账前批); deployed=624dde7; 权利=RIGHTS pengyi-tutorial-series(双凭证), GIF/jpg原件归档source_docs/pengyi-tutorial-orig(gitignore)
