@@ -366,3 +366,9 @@
 ## [2026-12-06] build/pengyi | 外链图片清零(施主令"图片不能外链全部本地化")
 - 全站扫描抓出10处漏网: sp-version-compare 6处(表格内嵌图)+sp-cold-shock 4处(编号列表内嵌图)——行内图片不在整行正则覆盖内=批量构建器盲区; 已全部下载本地化(sp-*-imgN, jpg/png), 外链残留=0(源+线上双验)
 - builder脚本修为行内图片先归位成独立行再处理(全局捕获); 资产178=178跟踪断言✓; CI绿deployed=52a4e2d; 图片本地化铁律确认: 微信CDN防盗链+链接失效双风险, 站规早已如此, 本轮=盲区补齐非口径变更
+
+## [2026-12-06] sup-vs-kayak | 选艇指南入库(施主自制九页图卡, 新手入门栏目)
+- 施主1206发自制PDF(9页2.6MB, 作者=施主本人): 对比要点/桨板参数(英尺英寸换算)/皮划艇Canoe-Kayak之辨/材质三篇(充气背包船/滚塑Point65/蒙皮羽船)/Surfski/决策矩阵总结
+- 实现: 逐页渲染1800px q75(合计3.1MB, vision验读清晰度/版面完整)+PDF原件下载assets(2.6MB)+文字速览层(可检索转录, 决策矩阵映射不擅自重构只指图卡)+署名毛阿茂(1202隐私令); RIGHTS own条; 原PDF归档source_docs/sup-vs-kayak-zh(gitignore)
+- nav: 新手入门单页→扩组{新手路径start, 选艇指南sup-vs-kayak}; start.md欢迎段后挂"还没买艇?"引导块; gitignore升blanket(!site-demo/docs/assets/**, 资产坑第3次后一劳永逸, 保留pengyi行冗余无害)
+- commit e478ee5; CI绿; live page/pdf/p图全200(ct=application/pdf字节数精确吻合); 当轮完成无遗留
