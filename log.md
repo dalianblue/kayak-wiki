@@ -372,3 +372,9 @@
 - 实现: 逐页渲染1800px q75(合计3.1MB, vision验读清晰度/版面完整)+PDF原件下载assets(2.6MB)+文字速览层(可检索转录, 决策矩阵映射不擅自重构只指图卡)+署名毛阿茂(1202隐私令); RIGHTS own条; 原PDF归档source_docs/sup-vs-kayak-zh(gitignore)
 - nav: 新手入门单页→扩组{新手路径start, 选艇指南sup-vs-kayak}; start.md欢迎段后挂"还没买艇?"引导块; gitignore升blanket(!site-demo/docs/assets/**, 资产坑第3次后一劳永逸, 保留pengyi行冗余无害)
 - commit e478ee5; CI绿; live page/pdf/p图全200(ct=application/pdf字节数精确吻合); 当轮完成无遗留
+
+## [2026-12-06] build/pengyi/survey | 折叠艇综述专区开线(施主拍A: Díaz书综述卡口径)
+- 权利定性(施主拍板A): 原著Díaz/McGraw-Hill层未清+老吴译者授权仅覆盖译本层+扉页"内部资料"→公开层=综述自写+短引署名(海洋舟先例), 全文PDF/txt归档source_docs gitignore, RIGHTS book-uncleared分层登记
+- 骨架上线: build/pengyi/survey/总目录(三部17章规划表)+nav澎逸板块"折叠艇综述"组(549f30c, hub 200; 首推曾带死链b0573684致CI红——预检管道吃退出码缺口已修, 技能补④strict退出码显式判)
+- 批一进度: ch1-2底稿完成→GPT round1(16.9K/14.6K字意见, 裁决采纳44条/驳回6条均有实锚)→修订→round2(两卡"须小修")→小修落实。真伤自领: 底稿"九层胶合"我写成"三层"; 34英寸换算(译本83vs实际86.4)/50磅括注(译本25vs实际22.7)/气室年代底稿自相矛盾均挂疑标注; 2003口径时点全篇限定
+- 管线: gpt_review_survey_1206.py(5章CFG+r2参数, shutil.move修跨设备); 待办: ch3-5起草、批一转正等施主过目PDF(6页7.4MB已生成staging/survey_batch1_review.pdf)
