@@ -14,8 +14,8 @@ reviewed: 主编人工审阅 2026-12-07
 # 我为什么喜欢皮划艇
 
 <figure>
-<img src="../assets/people/why-kayaking-selfie.jpg" alt="站长自拍:雨中站在皮划艇旁比V,穿蓝色冲锋衣与Point 65°N救生衣,身后是蓝色皮划艇与双叶桨" style="max-width:400px;height:auto;display:block;margin:0 auto;border-radius:6px;">
-<figcaption style="text-align:center;font-size:0.85em;color:#666;margin-top:6px;">站长在桨点,雨中比个V——Point 65°N救生衣,身后是皮划艇与桨。(站长自拍)</figcaption>
+<img src="../assets/people/why-kayaking-selfie.jpg" alt="站长26年元旦在桐洲岛桥下的自拍,雨中比V,穿蓝色冲锋衣与Point 65°N救生衣,身后是蓝色皮划艇与双叶桨" style="max-width:400px;height:auto;display:block;margin:0 auto;border-radius:6px;">
+<figcaption style="text-align:center;font-size:0.85em;color:#666;margin-top:6px;">图1. 站长26年元旦在桐洲岛桥下</figcaption>
 </figure>
 
 ## 一、从帐篷到水面
