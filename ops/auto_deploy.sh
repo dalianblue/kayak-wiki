@@ -87,3 +87,5 @@ PYEOF
   fi
 fi
 LOG "部署完成 $TARGET (旧版轮换至 /www/kayakpedia_bak_archive/)"
+# ⑦ 实体副本自同步(1207第四起漏同步事故根治: cron跑的~/.hermes/scripts副本曾滞留旧版, 轮换仍落/tmp积450MB内存盘——部署完成即自更新副本, 从此正本副本永不漂移)
+cp -f "$0" /root/.hermes/scripts/auto_deploy.sh 2>/dev/null || LOG "注意: 实体副本自同步失败(不阻塞)"
