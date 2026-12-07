@@ -9,6 +9,7 @@ license: CC BY-SA 4.0
 confidence: high
 contested: false
 ---
+reviewed: 主编人工审阅 2026-12-07
 
 # 选艇指南:一文说清·新手如何选择桨板和皮划艇
 
