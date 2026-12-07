@@ -398,4 +398,5 @@
 | db41d7a | 2026-12-06 22:18 | 批三收官: ch17维修维护卡上线, 17章17卡全部点亮(第三部分6卡齐) | CI绿; hub 17行全亮; 部署瞬态404已自愈复核200 |
 | 684ff27 | 2026-12-06 | 海洋舟批二进行中: ch6竞赛+ch7-8浪涌浪区+ch9潮汐 3/7卡上线(各经GPT双轮审); ch7-8首版死链致CI红一响已修绿 | 
 | ebf5d2e | 2026-12-06 | 海洋舟批二收官: ch6-13七卡全上线(竞赛/浪涌浪区/潮汐/风与天气/导航/救援程序/旅程远航), 各卡GPT双轮审; ch13底本边界修正(p310-332, 剔除ch14混入); hub 12行全亮 | CI绿; live全200 |
-| f9524f5 | 2026-12-06 | GitHub泄露审计: 主仓+11公开仓全净; tongzhou-flood zj121凭据→转私有(施主拍板)+代码密钥入ini(6a7ff4c); wxtest调试页下架; 14仓secret scanning+push protection开启 | 
+| f9524f5 | 2026-12-06 | GitHub泄露审计: 主仓+11公开仓全净; tongzhou-flood zj121凭据→转私有(施主拍板)+代码密钥入ini(6a7ff4c); wxtest调试页下架; 14仓secret scanning+push protection开启 |
+| d1366c4 | 2026-12-07 | 人物志栏目开线+听全文功能(规格055, 施主拍"只做人物志"): why-kayaking挪入people/(nav新顶级组+about互链改路径+7相对链接../化); TTS=edge-tts构建期预生成(tts_generate.py: article限界提取+节黑名单+hr署名块排除+pre排除+.part原子缓存+SCRIPT_VER v2) + overrides悬浮按钮仅people/注入 + tts-player.js v2(AbortError豁免) + auto_deploy插TTS步骤($WT脚本/fail-open永不阻塞部署); GLM审查055 FAIL→四须修全落实(三处return 0/AbortError/缓存原子写/脚本路径) | CI绿; live三件200(页面/tts.mp3/JS); nav首页双入口在位; 旧URL 404; IndexNow推2URL HTTP 200; 单页音频8-29s合成/二次全cached; 音色=晓晓(女)待施主真机试听; 附带发现: /www/wwwroot/kayak旧root目录已不存在(1130切独立域名后回滚冗余, 部署脚本容错分支正常LOG, 无业务影响, 记录在案) | 
