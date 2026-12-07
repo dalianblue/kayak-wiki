@@ -37,8 +37,8 @@ python3 "$WT/pipeline/tts_generate.py" --site-dir "$WT/site-demo/site" --cache-d
 
 # ① 正式站kayakpedia.cn: 原子mv换目录(1202修复: 原地rsync --delete失败留混版)
 STAMP=$(date +%m%d%H%M)
-mv /www/wwwroot/kayakpedia "/www/wwwroot/kayakpedia_bak_$STAMP"
-mv "$WT/site-demo/site" "/www/wwwroot/kayakpedia"
+mv /www/wwwroot/kayakpedia "/www/wwwroot/kayakpedia_bak_$STAMP" || { LOG "FAIL: mv失败"; exit 1; }
+mv "$WT/site-demo/site" "/www/wwwroot/kayakpedia" || { LOG "FAIL: 新站mv失败, 回滚线上站"; mv "/www/wwwroot/kayakpedia_bak_$STAMP" /www/wwwroot/kayakpedia; exit 1; }
 # ② 旧root(kayak, 已301跳新域)同款轮换, 内容仅为回滚冗余
 mv /www/wwwroot/kayak "/www/wwwroot/kayak_bak_$STAMP"
 mv "$WT/site-demo/site" "/www/wwwroot/kayak" 2>/dev/null || LOG "注意: 第二份site已被上一mv消费, 旧root本次未更新"
@@ -56,19 +56,25 @@ ls -1dt /www/kayakpedia_bak_archive/kayakpedia_bak_* 2>/dev/null | tail -n +4 | 
 ls -1dt /www/kayakpedia_bak_archive/kayak_bak_* 2>/dev/null | tail -n +4 | xargs -r rm -rf
 ls -1dt /www/kw_precheck_* 2>/dev/null | tail -n +2 | xargs -r rm -rf
 # ⑥ IndexNow 推送(必应快速收录): 本次部署变更页面自动推送, 失败不阻塞
-IN_KEY="76c25938dc0aaf08f328d906e6d0a193"
+# 密钥仅从仓外文件读取，文件由运维配置。
+IN_KEY_FILE=/root/.config/kayak-editor/indexnow.key
 if [ "$LAST" != "none" ] && [ -f /www/wwwroot/kayakpedia/sitemap.xml ]; then
   CHANGED=$(git diff --name-only "$LAST" "$TARGET" -- 'site-demo/docs/*.md' 2>/dev/null | head -20)
   if [ -n "$CHANGED" ]; then
-    python3 - "$IN_KEY" $CHANGED <<'PYEOF' 2>/dev/null || LOG "注意: IndexNow推送失败(不阻塞部署)"
+    python3 - "$IN_KEY_FILE" $CHANGED <<'PYEOF' 2>/dev/null || LOG "注意: IndexNow推送失败(不阻塞部署)"
 import sys, json, re, urllib.request
-key = sys.argv[1]
+with open(sys.argv[1], encoding='utf-8') as stream:
+    key = stream.read().strip()
+if not re.fullmatch(r'[A-Za-z0-9-]{8,128}', key):
+    raise ValueError('Invalid external IndexNow key')
 changed = sys.argv[2:]
 urls = re.findall(r'<loc>([^<]+)</loc>', open('/www/wwwroot/kayakpedia/sitemap.xml', encoding='utf-8').read())
 bystem = {u.replace('https://kayakpedia.cn/', '').rstrip('/'): u for u in urls}
 push = set()
 for f in changed:
-    stem = f.replace('site-demo/docs/', '').removesuffix('.md')
+    stem = f.replace('site-demo/docs/', '')
+    if stem.endswith('.md'):
+        stem = stem[:-3]
     if stem in bystem:
         push.add(bystem[stem])
     else:
@@ -89,3 +95,4 @@ PYEOF
   fi
 fi
 LOG "部署完成 $TARGET (旧版轮换至 /www/kayakpedia_bak_archive/)"
+
