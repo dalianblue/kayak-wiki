@@ -15,6 +15,8 @@ exec 9>"$REPO/.deploy.lock"
 flock -n 9 || { LOG "跳过: 上一次部署仍在进行(flock)"; exit 0; }
 
 cd "$REPO" || exit 1
+# ⑦ 实体副本自同步(1207 GPT审查#B7: 必须在SHA相等提前退出之前——否则无部署期间正本更新永不同步)
+cp -f "$0" /root/.hermes/scripts/auto_deploy.sh 2>/dev/null || true
 git fetch origin main --quiet 2>/dev/null || { LOG "fetch失败(网络?)"; exit 1; }
 TARGET=$(git rev-parse origin/main)
 LAST=$(cat "$STATE" 2>/dev/null || echo none)
@@ -87,5 +89,3 @@ PYEOF
   fi
 fi
 LOG "部署完成 $TARGET (旧版轮换至 /www/kayakpedia_bak_archive/)"
-# ⑦ 实体副本自同步(1207第四起漏同步事故根治: cron跑的~/.hermes/scripts副本曾滞留旧版, 轮换仍落/tmp积450MB内存盘——部署完成即自更新副本, 从此正本副本永不漂移)
-cp -f "$0" /root/.hermes/scripts/auto_deploy.sh 2>/dev/null || LOG "注意: 实体副本自同步失败(不阻塞)"
