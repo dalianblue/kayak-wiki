@@ -36,59 +36,59 @@
       label: '前划(四阶段)', en: 'Forward Stroke',
       phases: [[0, .34, '右侧: 抓水→拉桨→出水'], [.34, .62, '换侧→左侧抓水/拉桨'], [.62, .92, '左侧出水→回位'], [.92, 1, '回位→下周期']],
       kf: [
-        row(0.00, 0.55, 0.10, 0.38, -0.15, 0.10, 0.00, 0, 0),
-        row(0.18, 0.20, 0.04, 0.42, -0.05, 0.10, -0.03, 0, 0),
-        row(0.34, -0.45, 0.10, 0.40, 0.15, 0.12, 0.00, 0, 0),
-        row(0.50, 0.10, 0.34, 0.05, 0.35, 0.55, 0.02, 0, 0),
-        row(0.62, 0.55, 0.10, -0.38, 0.15, 0.70, 0.03, 0, 0),
-        row(0.80, -0.45, 0.10, -0.40, -0.15, 0.68, 0.00, 0, 0),
-        row(0.92, 0.10, 0.30, 0.02, -0.30, 0.30, 0.00, 0, 0),
-        row(1.00, 0.55, 0.10, 0.38, -0.15, 0.10, 0.00, 0, 0)
+        row(0.00, 0.00, 0.10, 0.38, -0.15, 0.10, 0.00, 0, 0),
+        row(0.18, -0.35, 0.04, 0.42, -0.05, 0.10, -0.03, 0, 0),
+        row(0.34, -1.00, 0.10, 0.40, 0.15, 0.12, 0.00, 0, 0),
+        row(0.50, -0.45, 0.34, 0.05, 0.35, 0.55, 0.02, 0, 0),
+        row(0.62, 0.00, 0.10, -0.38, 0.15, 0.70, 0.03, 0, 0),
+        row(0.80, -1.00, 0.10, -0.40, -0.15, 0.68, 0.00, 0, 0),
+        row(0.92, -0.45, 0.30, 0.02, -0.30, 0.30, 0.00, 0, 0),
+        row(1.00, 0.00, 0.10, 0.38, -0.15, 0.10, 0.00, 0, 0)
       ]
     },
     sideslip: {
       label: '侧滑', en: 'Side Slip',
       phases: [[0, .45, '伸桨→外侧挂水'], [.45, 1, '艇向对侧横移(桨相对水固持, 示意)→回位']],
       kf: [
-        row(0.00, 0.05, 0.05, 0.52, 0.05, 0.15, 0.00, 0, 0.00),
-        row(0.25, 0.05, 0.02, 0.85, 0.05, 0.15, -0.04, 0, -0.33),
-        row(0.50, 0.05, 0.02, 1.18, 0.05, 0.15, -0.06, 0, -0.66),
-        row(0.75, 0.05, 0.04, 0.85, 0.05, 0.15, -0.04, 0, -0.33),
-        row(1.00, 0.05, 0.05, 0.52, 0.05, 0.15, 0.00, 0, 0.00)
+        row(0.00, -0.50, 0.05, 0.52, 0.05, 0.15, 0.00, 0, 0.00),
+        row(0.25, -0.50, 0.02, 0.85, 0.05, 0.15, -0.04, 0, -0.33),
+        row(0.50, -0.50, 0.02, 1.18, 0.05, 0.15, -0.06, 0, -0.66),
+        row(0.75, -0.50, 0.04, 0.85, 0.05, 0.15, -0.04, 0, -0.33),
+        row(1.00, -0.50, 0.05, 0.52, 0.05, 0.15, 0.00, 0, 0.00)
       ]
     },
     hangdraw: {
       label: '后悬挂拉桨', en: 'Back Hanging Draw',
       phases: [[0, .4, '桨伸右后方, 叶面迎水悬挂'], [.4, 1, '艇向桨侧横移靠拢→回位']],
       kf: [
-        row(0.00, -0.25, 0.10, 0.60, 0.55, 0.85, 0.00, 0, 0.00),
-        row(0.30, -0.30, 0.06, 0.72, 0.60, 0.90, -0.03, 0, 0.28),
-        row(0.60, -0.32, 0.05, 0.85, 0.62, 0.92, -0.05, 0, 0.55),
-        row(0.80, -0.28, 0.08, 0.72, 0.58, 0.88, -0.03, 0, 0.28),
-        row(1.00, -0.25, 0.10, 0.60, 0.55, 0.85, 0.00, 0, 0.00)
+        row(0.00, -0.80, 0.10, 0.60, 0.55, 0.85, 0.00, 0, 0.00),
+        row(0.30, -0.85, 0.06, 0.72, 0.60, 0.90, -0.03, 0, 0.28),
+        row(0.60, -0.87, 0.05, 0.85, 0.62, 0.92, -0.05, 0, 0.55),
+        row(0.80, -0.83, 0.08, 0.72, 0.58, 0.88, -0.03, 0, 0.28),
+        row(1.00, -0.80, 0.10, 0.60, 0.55, 0.85, 0.00, 0, 0.00)
       ]
     },
     lowbraceturn: {
       label: '低位支撑转向', en: 'Low Brace Turn',
       phases: [[0, .5, '低姿平叶贴水前扫, 艇倾入弯'], [.5, 1, '扫至船尾, 航向完成转向→回位']],
       kf: [
-        row(0.00, 0.60, 0.06, 0.45, -0.30, 0.90, 0.30, 0, 0.00),
-        row(0.25, 0.25, 0.04, 0.55, -0.10, 0.90, 0.32, 14, 0.00),
-        row(0.50, -0.20, 0.05, 0.50, 0.15, 0.90, 0.30, 28, 0.00),
-        row(0.75, -0.55, 0.08, 0.35, 0.40, 0.90, 0.24, 40, 0.00),
-        row(0.88, -0.30, 0.12, 0.20, 0.30, 0.80, 0.10, 44, 0.00),
-        row(1.00, 0.60, 0.06, 0.45, -0.30, 0.90, 0.30, 0, 0.00)
+        row(0.00, 0.05, 0.06, 0.45, -0.30, 0.90, 0.30, 0, 0.00),
+        row(0.25, -0.30, 0.04, 0.55, -0.10, 0.90, 0.32, 14, 0.00),
+        row(0.50, -0.75, 0.05, 0.50, 0.15, 0.90, 0.30, 28, 0.00),
+        row(0.75, -1.10, 0.08, 0.35, 0.40, 0.90, 0.24, 40, 0.00),
+        row(0.88, -0.85, 0.12, 0.20, 0.30, 0.80, 0.10, 44, 0.00),
+        row(1.00, 0.05, 0.06, 0.45, -0.30, 0.90, 0.30, 0, 0.00)
       ]
     },
     highbraceturn: {
       label: '高位支撑转向', en: 'High Brace Turn',
       phases: [[0, .5, '高位支撑叶锁水, 身压艇倾急转'], [.5, 1, '转向完成, 收桨接前划→回位']],
       kf: [
-        row(0.00, 0.45, 0.30, 0.50, -0.35, 0.95, 0.34, 0, 0.00),
-        row(0.30, 0.05, 0.26, 0.60, -0.05, 0.95, 0.36, 22, 0.00),
-        row(0.60, -0.35, 0.28, 0.50, 0.30, 0.95, 0.34, 42, 0.00),
-        row(0.82, -0.50, 0.32, 0.30, 0.50, 0.90, 0.20, 50, 0.00),
-        row(1.00, 0.45, 0.30, 0.50, -0.35, 0.95, 0.34, 0, 0.00)
+        row(0.00, -0.10, 0.30, 0.50, -0.35, 0.95, 0.34, 0, 0.00),
+        row(0.30, -0.50, 0.26, 0.60, -0.05, 0.95, 0.36, 22, 0.00),
+        row(0.60, -0.90, 0.28, 0.50, 0.30, 0.95, 0.34, 42, 0.00),
+        row(0.82, -1.05, 0.32, 0.30, 0.50, 0.90, 0.20, 50, 0.00),
+        row(1.00, -0.10, 0.30, 0.50, -0.35, 0.95, 0.34, 0, 0.00)
       ]
     },
     backlowbrace: {
@@ -100,12 +100,12 @@
       label: '侧拉桨(推拉横移)', en: 'Draw Stroke',
       phases: [[0, .5, '桨伸右舷外→向艇身拉水, 艇右移'], [.5, 1, '再外推→再拉(推拉两拍)→回位']],
       kf: [
-        row(0.00, 0.10, 0.08, 0.30, 0.10, 0.20, 0.00, 0, 0.00),
-        row(0.20, 0.10, 0.05, 0.62, 0.10, 0.25, -0.02, 0, 0.16),
-        row(0.40, 0.10, 0.05, 0.28, 0.10, 0.20, 0.00, 0, 0.30),
-        row(0.60, 0.10, 0.05, 0.62, 0.10, 0.25, -0.02, 0, 0.44),
-        row(0.80, 0.10, 0.05, 0.28, 0.10, 0.20, 0.00, 0, 0.56),
-        row(1.00, 0.10, 0.08, 0.30, 0.10, 0.20, 0.00, 0, 0.56)
+        row(0.00, -0.45, 0.08, 0.30, 0.10, 0.20, 0.00, 0, 0.00),
+        row(0.20, -0.45, 0.05, 0.62, 0.10, 0.25, -0.02, 0, 0.16),
+        row(0.40, -0.45, 0.05, 0.28, 0.10, 0.20, 0.00, 0, 0.30),
+        row(0.60, -0.45, 0.05, 0.62, 0.10, 0.25, -0.02, 0, 0.44),
+        row(0.80, -0.45, 0.05, 0.28, 0.10, 0.20, 0.00, 0, 0.56),
+        row(1.00, -0.45, 0.08, 0.30, 0.10, 0.20, 0.00, 0, 0.56)
       ]
     },
     sculling: {
@@ -135,7 +135,7 @@
     var scene = new THREE.Scene();
     scene.background = new THREE.Color(0xdfeef5);
     var camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 100);
-    camera.position.set(5.0, 2.9, 4.7);
+    camera.position.set(6.2, 2.0, 5.6);
     var renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(W, H);
@@ -143,51 +143,51 @@
     el.appendChild(renderer.domElement);
     el.style.touchAction = 'none';
     var controls = new THREE.OrbitControls(camera, renderer.domElement);
-    controls.target.set(0, 0.35, 0);
+    controls.target.set(0, 0.30, 0);
     controls.enableDamping = true; controls.dampingFactor = 0.08;
-    controls.minDistance = 1.6; controls.maxDistance = 12;
+    controls.minDistance = 2.2; controls.maxDistance = 14;
     controls.maxPolarAngle = Math.PI * 0.52;
     scene.add(new THREE.HemisphereLight(0xffffff, 0x88aabb, 0.95));
     var sun = new THREE.DirectionalLight(0xffffff, 0.85); sun.position.set(3, 6, 2); scene.add(sun);
 
     var water = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshLambertMaterial({ color: 0x3f7fa6, transparent: true, opacity: 0.82 }));
-    water.rotation.x = -Math.PI / 2; water.position.y = -0.16; scene.add(water);
+    water.rotation.x = -Math.PI / 2; water.position.y = 0; scene.add(water);
 
     /* rig组=艇+人(横倾/航向/横移作用于组) */
     var rig = new THREE.Group(); scene.add(rig);
     var hull = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), new THREE.MeshStandardMaterial({ color: 0x8c2f2f, roughness: 0.55 }));
-    hull.scale.set(2.3, 0.42, 0.42); hull.position.y = 0.12; rig.add(hull);
-    var coaming = new THREE.Mesh(new THREE.TorusGeometry(0.24, 0.035, 10, 24), new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.7 }));
-    coaming.rotation.x = Math.PI / 2; coaming.position.set(-0.05, 0.5, 0); rig.add(coaming);
+    hull.scale.set(2.5, 0.15, 0.26); hull.position.y = -0.07; rig.add(hull);
+    var coaming = new THREE.Mesh(new THREE.TorusGeometry(0.21, 0.028, 10, 24), new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.7 }));
+    coaming.rotation.x = Math.PI / 2; coaming.scale.z = 0.82; coaming.position.set(-0.6, 0.09, 0); rig.add(coaming);
 
     var skin = new THREE.MeshStandardMaterial({ color: 0xd9a066, roughness: 0.6 });
     var cloth = new THREE.MeshStandardMaterial({ color: 0x2e5f8a, roughness: 0.7 });
     var dark = new THREE.MeshStandardMaterial({ color: 0x333333, roughness: 0.8 });
     var person = new THREE.Group(); rig.add(person);
-    person.position.set(-0.05, 0.42, 0);
-    var hips = new THREE.Mesh(new THREE.SphereGeometry(0.13, 12, 10), cloth); hips.position.y = 0.16; person.add(hips);
+    person.position.set(-0.6, -0.03, 0);
+    var hips = new THREE.Mesh(new THREE.SphereGeometry(0.13, 12, 10), cloth); hips.position.y = 0.09; person.add(hips);
     [-1, 1].forEach(function (side) {
-      var thigh = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.05, 0.34, 8), cloth);
-      thigh.position.set(side * 0.09, 0.06, 0.16); thigh.rotation.x = -1.15; person.add(thigh);
-      var shin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.045, 0.34, 8), dark);
-      shin.position.set(side * 0.09, 0.05, 0.44); shin.rotation.x = -0.25; person.add(shin);
+      var thigh = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.05, 0.40, 8), cloth);
+      thigh.position.set(0.28, 0.03, side * 0.07); thigh.rotation.z = -Math.PI / 2; person.add(thigh);
+      var shin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.045, 0.40, 8), dark);
+      shin.position.set(0.68, 0.02, side * 0.07); shin.rotation.z = -Math.PI / 2; person.add(shin);
     });
     var upper = new THREE.Group(); person.add(upper);
     var torso = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.1, 0.42, 10), cloth);
-    torso.position.y = 0.42; upper.add(torso);
+    torso.position.y = 0.30; upper.add(torso);
     var head = new THREE.Mesh(new THREE.SphereGeometry(0.105, 14, 12), skin);
-    head.position.y = 0.72; upper.add(head);
+    head.position.y = 0.87; upper.add(head);
     var helmet = new THREE.Mesh(new THREE.SphereGeometry(0.115, 14, 10, 0, Math.PI * 2, 0, Math.PI * 0.55), new THREE.MeshStandardMaterial({ color: 0xee6622, roughness: 0.5 }));
-    helmet.position.y = 0.73; upper.add(helmet);
-    var SH_L = new THREE.Vector3(-0.17, 0.58, 0), SH_R = new THREE.Vector3(0.17, 0.58, 0);
+    helmet.position.y = 0.88; upper.add(helmet);
+    var SH_L = new THREE.Vector3(-0.17, 0.68, 0), SH_R = new THREE.Vector3(0.17, 0.68, 0);
 
     var paddle = new THREE.Group(); scene.add(paddle);
-    var shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 2.1, 10), dark);
+    var shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 2.4, 10), dark);
     shaft.rotation.z = Math.PI / 2; paddle.add(shaft);
-    var bladeGeo = new THREE.BoxGeometry(0.46, 0.16, 0.018);
-    var bladeMat = new THREE.MeshStandardMaterial({ color: 0x2277cc, roughness: 0.45, side: THREE.DoubleSide });
-    var bladeR = new THREE.Mesh(bladeGeo, bladeMat); bladeR.position.x = 1.2; paddle.add(bladeR);
-    var bladeL = new THREE.Mesh(bladeGeo, bladeMat); bladeL.position.x = -1.2; paddle.add(bladeL);
+    var bladeGeo = new THREE.BoxGeometry(0.42, 0.09, 0.016);
+    var bladeMat = new THREE.MeshStandardMaterial({ color: 0x9a6a3f, roughness: 0.5, side: THREE.DoubleSide });
+    var bladeR = new THREE.Mesh(bladeGeo, bladeMat); bladeR.position.x = 1.35; paddle.add(bladeR);
+    var bladeL = new THREE.Mesh(bladeGeo, bladeMat); bladeL.position.x = -1.35; paddle.add(bladeL);
 
     function limbMesh() { return new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.04, 1, 8), cloth); }
     var armR = { up: limbMesh(), lo: limbMesh(), L1: 0.26, L2: 0.24 };
