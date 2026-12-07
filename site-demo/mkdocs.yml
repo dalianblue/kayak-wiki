@@ -32,6 +32,7 @@ extra_javascript:
   - assets/wx-share.js?v=11
   - assets/transcript-player.js?v=3
   - assets/kayak-stroke-demo.js?v=8
+  - assets/tts-player.js?v=2
 extra_css:
   - stylesheets/custom.css?v=4
 
@@ -109,6 +110,7 @@ nav:
       - 诞生故事与作者:
           - 拾遗之羽船诞生: build/pengyi/origin-story.md
           - 吴树升简介: build/pengyi/author.md
+  - 人物志:
+      - 我为什么喜欢皮划艇: people/why-kayaking.md
   - 关于:
       - 关于本站: about.md
-      - 我为什么喜欢皮划艇: why-kayaking.md

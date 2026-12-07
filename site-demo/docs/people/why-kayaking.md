@@ -68,4 +68,4 @@ contested: false
 
 **文：站长（毛阿茂）** · 2026 年 12 月 · 本文为站长亲笔随笔,人名、地名与经历均属站长第一手经历口径
 
-**延伸阅读**:[新手入门:从这里开始](start.md) · [选艇指南:桨板还是皮划艇](sup-vs-kayak.md) · [格陵兰专栏](greenland/index.md) · [滚法名录](greenland/roll-list.md) · [Norsaq 投掷板](diy/norsaq.md) · [澎逸折叠艇](build/pengyi/index.md) · [关于本站](about.md)
+**延伸阅读**:[新手入门:从这里开始](../start.md) · [选艇指南:桨板还是皮划艇](../sup-vs-kayak.md) · [格陵兰专栏](../greenland/index.md) · [滚法名录](../greenland/roll-list.md) · [Norsaq 投掷板](../diy/norsaq.md) · [澎逸折叠艇](../build/pengyi/index.md) · [关于本站](../about.md)

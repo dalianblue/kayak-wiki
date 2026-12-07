@@ -29,6 +29,10 @@ git worktree add --force "$WT" origin/main --detach 2>/dev/null || { LOG "worktr
 cd "$WT/site-demo" || { LOG "worktree site-demo缺失"; cd "$REPO" && git worktree remove --force "$WT"; exit 1; }
 mkdocs build --strict || { LOG "构建失败(--strict), 保持旧版上线"; cd "$REPO" && git worktree remove --force "$WT"; exit 1; }
 
+# ①⑤ 人物志"听全文"音频: edge-tts构建期预生成(people/页面, 内容hash缓存), fail-open不阻塞部署
+export PATH="$HOME/.local/bin:$PATH"
+python3 "$WT/pipeline/tts_generate.py" --site-dir "$WT/site-demo/site" --cache-dir /www/kayakpedia_tts_cache 2>&1 | sed 's/^/TTS: /'
+
 # ① 正式站kayakpedia.cn: 原子mv换目录(1202修复: 原地rsync --delete失败留混版)
 STAMP=$(date +%m%d%H%M)
 mv /www/wwwroot/kayakpedia "/www/wwwroot/kayakpedia_bak_$STAMP"

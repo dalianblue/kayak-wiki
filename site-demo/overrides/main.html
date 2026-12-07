@@ -1,17 +1,65 @@
 {% extends "base.html" %}
-
 {% block extrahead %}
-  <meta name="baidu-site-verification" content="codeva-ySeMtEXyaK" />
-  <meta name="msvalidate.01" content="72E9265071AF2DC339DAA4F9D32A661C" />
-  {% set pg_desc = (page.meta.description if page and page.meta else none) or (page.description if page else none) %}
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="{{ config.site_name }}">
-  <meta property="og:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
-  <meta property="og:description" content="{{ pg_desc | default(config.site_description, true) }}">
-  <meta property="og:url" content="{{ page.canonical_url }}">
-  <meta property="og:image" content="https://kayakpedia.cn/assets/logo-share.jpg">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
-  <meta name="twitter:description" content="{{ pg_desc | default(config.site_description, true) }}">
-  <meta name="twitter:image" content="https://kayakpedia.cn/assets/logo-share.jpg">
+{{ super() }}
+<!-- 微信分享卡 meta 注入(v2): og/twitter 全家桶; 三个模板坑已修(见 ops 台账 1202) -->
+{% set pg_desc = (page.meta.description if page and page.meta else none) or (page.description if page else none) %}
+{% if pg_desc %}<meta property="og:description" content="{{ pg_desc }}">{% else %}<meta property="og:description" content="{{ config.site_description }}">{% endif %}
+<meta property="og:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
+<meta property="og:type" content="article">
+<meta property="og:url" content="{{ page.canonical_url }}">
+<meta property="og:image" content="assets/logo-share.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
+<meta name="twitter:description" content="{{ pg_desc if pg_desc else config.site_description }}">
+<meta name="twitter:image" content="assets/logo-share.jpg">
+{% endblock %}
+
+{% block content %}
+{{ super() }}
+{% if page and page.file %}
+{% set tts_src_uri = page.file.src_uri | default(page.file.src, true) %}
+{% if tts_src_uri and tts_src_uri.startswith('people/') %}
+<style>
+  #tts-bar {
+    position: fixed;
+    right: 16px;
+    bottom: 24px;
+    z-index: 1000;
+  }
+
+  #tts-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 9px 16px;
+    border: 1px solid #404040;
+    border-radius: 999px;
+    background: #fff;
+    color: #303030;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.4;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  #tts-btn:focus-visible {
+    outline: 2px solid #404040;
+    outline-offset: 3px;
+  }
+
+  #tts-btn:disabled {
+    color: #666;
+    border-color: #888;
+    cursor: default;
+  }
+</style>
+<div id="tts-bar">
+  <button id="tts-btn" type="button" aria-label="听全文">▶ 听全文</button>
+  <audio id="tts-audio" src="tts.mp3" preload="none"></audio>
+</div>
+{% endif %}
+{% endif %}
 {% endblock %}
