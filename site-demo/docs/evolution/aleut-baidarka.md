@@ -180,15 +180,15 @@ contested: true
 
 ![分叉艏组件特写：两条弧形臂之间的开缝与绑扎固定](../assets/aleut/bob-dsc03694.jpg)
 
-*Photo: Bob Shaver, backpackingtechnology.com — [Building an Aleut Kayak](https://www.backpackingtechnology.com/blog/2018/10/29/building-an-aleut-kayak)*
+*图1. Photo: Bob Shaver, backpackingtechnology.com — [Building an Aleut Kayak](https://www.backpackingtechnology.com/blog/2018/10/29/building-an-aleut-kayak)*
 
 ![整艇木框骨架全景：蒙皮前的组装与线型校正](../assets/aleut/bob-img-2802.jpg)
 
-*Photo: Bob Shaver, backpackingtechnology.com — [Building an Aleut Kayak](https://www.backpackingtechnology.com/blog/2018/10/29/building-an-aleut-kayak)*
+*图2. Photo: Bob Shaver, backpackingtechnology.com — [Building an Aleut Kayak](https://www.backpackingtechnology.com/blog/2018/10/29/building-an-aleut-kayak)*
 
 ![骨架绑扎细节：纵梁、肋骨与端板的扎系节点](../assets/aleut/bob-img-2633.jpg)
 
-*Photo: Bob Shaver, backpackingtechnology.com — [Building an Aleut Kayak](https://www.backpackingtechnology.com/blog/2018/10/29/building-an-aleut-kayak)*
+*图3. Photo: Bob Shaver, backpackingtechnology.com — [Building an Aleut Kayak](https://www.backpackingtechnology.com/blog/2018/10/29/building-an-aleut-kayak)*
 
 **素材**：Bob Shaver（backpackingtechnology.com）2018 年发布的《Building an Aleut Kayak》建造全记录，图片使用已获作者授权。
 

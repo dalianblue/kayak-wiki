@@ -43,11 +43,11 @@ Nansen 在《Eskimo Life》Ch.III 的一手记载^[raw/books/eskimo-life-nansen-
 
 ![THROWING-STICK WITH BIRD-DART——投掷板与鸟镖（Sinding 绘，1893，公版）：装填完成的预备姿态](../assets/diy/i040.jpg)
 
-*THROWING-STICK WITH BIRD-DART——投掷板与鸟镖（Sinding 绘，1893，公版）：装填完成的预备姿态*
+*图1. THROWING-STICK WITH BIRD-DART——投掷板与鸟镖（Sinding 绘，1893，公版）：装填完成的预备姿态*
 
 ![博物馆藏双孔型投掷板实物（近端方孔可见，19 世纪，Lindbergh 旧藏，DPLA/美国博物馆数字化档案，公有领域）——接口家族的实物旁证；库内档案 `raw/sources/museum-norsaq-photos/`](../assets/diy/fig-dpla-p9.jpg)
 
-*博物馆藏双孔型投掷板实物（近端方孔可见，19 世纪，Lindbergh 旧藏，DPLA/美国博物馆数字化档案，公有领域）——接口家族的实物旁证；库内档案 `raw/sources/museum-norsaq-photos/`*
+*图2. 博物馆藏双孔型投掷板实物（近端方孔可见，19 世纪，Lindbergh 旧藏，DPLA/美国博物馆数字化档案，公有领域）——接口家族的实物旁证；库内档案 `raw/sources/museum-norsaq-photos/`*
 
 ## 二、先量你的基准件：测绘与匹配是两件事
 
@@ -89,7 +89,7 @@ Nansen 在《Eskimo Life》Ch.III 的一手记载^[raw/books/eskimo-life-nansen-
 
 ![博物馆藏投掷板与镖同框（带比例尺，19 世纪，Lindbergh 旧藏，DPLA，公有领域）——板/镖相对长度的实物旁证；沟槽位于板面上侧，宽端在右](../assets/diy/fig-dpla-p2.jpg)
 
-*博物馆藏投掷板与镖同框（带比例尺，19 世纪，Lindbergh 旧藏，DPLA，公有领域）——板/镖相对长度的实物旁证；沟槽位于板面上侧，宽端在右*
+*图3. 博物馆藏投掷板与镖同框（带比例尺，19 世纪，Lindbergh 旧藏，DPLA，公有领域）——板/镖相对长度的实物旁证；沟槽位于板面上侧，宽端在右*
 
 **总使用原则（确定性：高）**：先做无尖试配杆，再定接口——孔距由实际凸榫间距决定，不能按板长比例开孔后硬配镖杆。凸钮型复刻者：端部尺寸由凸钮根部余料控制，不照搬双孔型列。
 
@@ -114,7 +114,7 @@ Nansen 在《Eskimo Life》Ch.III 的一手记载^[raw/books/eskimo-life-nansen-
 
 ![THE BIRD-DART THROWN——镖离板的瞬间（Sinding 绘，1893，公版）：注意板窄端仍与镖尾保持挂接](../assets/diy/i042.jpg)
 
-*THE BIRD-DART THROWN——镖离板的瞬间（Sinding 绘，1893，公版）：注意板窄端仍与镖尾保持挂接*
+*图4. THE BIRD-DART THROWN——镖离板的瞬间（Sinding 绘，1893，公版）：注意板窄端仍与镖尾保持挂接*
 
 **脱离时序自检（复建方法，非原文内容）**（确定性：高）：用无尖无附件的试配杆，人工缓慢改变板与杆的相对角度，观察**近握把接口先解除**、窄端仍短暂承力后退出；接口旁做对比色标记，侧视录像复核。静态检查只能发现干涉，**快速运动的脱离时序只能靠受控场地低能量验证**。
 

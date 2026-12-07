@@ -83,7 +83,7 @@ See also the safety checklist below:
 **码头上艇**
 **更多教程请关注本公众号。**
 ![第十一课 安全技术序言配图8](/assets/pengyi-tutorial/lesson11-step8.png)
-* * *
+*图1. * *
 
 ---
 

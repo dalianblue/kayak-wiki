@@ -21,7 +21,7 @@ contested: false
 
 ![Choris 绘:戴木质猎帽的阿留申岛民](../assets/alutiiq-hats/wearing_1816_8211.jpg)
 
-*Louis Choris 绘,1816–1817 年 Kotzebue 考察期间。左侧男子头顶木质猎帽、帽顶竖有装饰,身穿海豹肠制成的防水服——这是这类帽具最早的形象记录之一。公有领域(Atwood Resource Center 藏,AL+CA 8211)。*
+*图1. Louis Choris 绘,1816–1817 年 Kotzebue 考察期间。左侧男子头顶木质猎帽、帽顶竖有装饰,身穿海豹肠制成的防水服——这是这类帽具最早的形象记录之一。公有领域(Atwood Resource Center 藏,AL+CA 8211)。*
 
 这类帽具在 Chugachmiut 的教学材料里被归为 Alutiiq 海上狩猎传统的核心装备。教学材料引述历史学家 Lydia T. Black 的判断——Black 在《Glory Remembered: Wooden Headgear of Alaska Sea Hunters》(1992)中写道:"所有猎装在效果上都是一副面具,它把佩戴者变成一个强大的猎手,足以直面海洋与它的危险;它同时也藏起他的人类身份,并赋予他特殊的视觉。"[^black]
 
@@ -37,11 +37,11 @@ contested: false
 
 ![彩绘弯木猎帽](../assets/alutiiq-hats/etholen_04918.jpg)
 
-*芬兰国家博物馆 Etholén 收藏的弯木猎帽(19 世纪):浅色底上绘蓝红黄螺旋与波纹纹样。摄影 Daderot,CC0。*
+*图2. 芬兰国家博物馆 Etholén 收藏的弯木猎帽(19 世纪):浅色底上绘蓝红黄螺旋与波纹纹样。摄影 Daderot,CC0。*
 
 ![云杉根编织帽俯视图](../assets/alutiiq-hats/spruce_root_04923.jpg)
 
-*云杉根编织帽的俯视图:细劈的云杉根编出圆穹形帽体,同心圆彩绘与羽束清晰可见。芬兰国家博物馆 Etholén 收藏,摄影 Daderot,CC0。*
+*图3. 云杉根编织帽的俯视图:细劈的云杉根编出圆穹形帽体,同心圆彩绘与羽束清晰可见。芬兰国家博物馆 Etholén 收藏,摄影 Daderot,CC0。*
 
 ## 帽面上累积的一生
 
@@ -49,15 +49,15 @@ contested: false
 
 ![Choris 绘制的猎帽版画](../assets/alutiiq-hats/painted_1816_8209.jpg)
 
-*Choris 绘制的猎帽版画:帽面上绘着鲸、海獭、海豹与持矛猎人。法文题注意为"阿留申群岛居民的帽子,上面绘着各种海洋动物"。公有领域(Atwood Resource Center 藏,AL+CA 8209)。*
+*图4. Choris 绘制的猎帽版画:帽面上绘着鲸、海獭、海豹与持矛猎人。法文题注意为"阿留申群岛居民的帽子,上面绘着各种海洋动物"。公有领域(Atwood Resource Center 藏,AL+CA 8209)。*
 
 ![弯木帽的羽饰与骨雕](../assets/alutiiq-hats/etholen_04917.jpg)
 
-*Etholén 收藏中的另一顶弯木帽:帽背的长羽簇与侧面的骨雕饰件。摄影 Daderot,CC0。*
+*图5. Etholén 收藏中的另一顶弯木帽:帽背的长羽簇与侧面的骨雕饰件。摄影 Daderot,CC0。*
 
 ![Princeton 藏猎帽](../assets/alutiiq-hats/princeton_hat.jpg)
 
-*Princeton 大学艺术博物馆藏猎帽:红黑横纹之间的圆圈"眼"形彩绘。摄影 Daderot,CC0。*
+*图6. Princeton 大学艺术博物馆藏猎帽:红黑横纹之间的圆圈"眼"形彩绘。摄影 Daderot,CC0。*
 
 ## 复刻的工序
 

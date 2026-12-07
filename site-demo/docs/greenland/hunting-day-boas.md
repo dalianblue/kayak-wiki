@@ -30,7 +30,7 @@ contradictions: []
 
 ![SEAWARD IN SEARCH OF SEALS——出海寻猎（Sinding 绘）](../assets/hunting/fp060.jpg)
 
-*SEAWARD IN SEARCH OF SEALS——出海寻猎（Sinding 绘）*
+*图1. SEAWARD IN SEARCH OF SEALS——出海寻猎（Sinding 绘）*
 
 ## 出峡湾：拿海鸠练手
 
@@ -58,7 +58,7 @@ Boas 咬住投掷板，腾出手，比想法还快地把浮囊抛出艇外。浮
 
 !['THE HEAD TURNED HALF BACKWARDS TO WATCH THE SEAS'——头半转过去，盯着接踵而来的浪（Sinding 绘）](../assets/hunting/fp058.jpg)
 
-*'THE HEAD TURNED HALF BACKWARDS TO WATCH THE SEAS'——头半转过去，盯着接踵而来的浪（Sinding 绘）*
+*图2. 'THE HEAD TURNED HALF BACKWARDS TO WATCH THE SEAS'——头半转过去，盯着接踵而来的浪（Sinding 绘）*
 
 海豹浮上来了。它逃不成，恼了：先撕碎了浮囊，然后直冲皮艇而来。它弓起背、张着大口扑过来的那一下，水都在冒泡——这一镖失手，可能就是命。Boas 端平长矛，稳稳掷出，矛从它的嘴里穿入、后颈透出。它浑身一颤，头垂了下去；下一刻又垂直地立起来，血从嘴里泛着沫涌出，它张着嘴闷吼，鼻子上的冠囊胀得吓人，摇头甩得矛杆乱颤——却没能挣脱。Boas 的第二矛紧跟着穿透了它的一只前鳍，扎进肺里。海豹瘫了。
 
@@ -92,7 +92,7 @@ Nansen 写道："所有的风里，格陵兰人最怕南风（nigek）"——因
 
 ![A KAIAK-MAN RESCUING A COMRADE——皮艇手救援同伴（Sinding 绘）](../assets/hunting/fp068.jpg)
 
-*A KAIAK-MAN RESCUING A COMRADE——皮艇手救援同伴（Sinding 绘）*
+*图3. A KAIAK-MAN RESCUING A COMRADE——皮艇手救援同伴（Sinding 绘）*
 
 拖着海豹的人在浪里越掉越远，大猎物在艇侧起伏撞击。他们想过割舍猎物——但一个接一个的险浪过去了，他们还想再撑一撑。猎人一生最骄傲的时刻，就是拖着猎物回村、看见妻子女儿的脸在岸上亮起来的那一刻。人还在海上，他已经在心里看见她们了，高兴得像个孩子。不到了万不得已，他不会松开缆。
 

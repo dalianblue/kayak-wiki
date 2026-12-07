@@ -35,7 +35,7 @@ Nansen 给出了一张俯视全装图（原书 p.44），清单如下：
 
 ![KAIAK, SEEN FROM ABOVE——满装俯视图（Sinding 绘，1893，公版）](../assets/hunting/i044a.jpg)
 
-*KAIAK, SEEN FROM ABOVE——满装俯视图（Sinding 绘，1893，公版）*
+*图1. KAIAK, SEEN FROM ABOVE——满装俯视图（Sinding 绘，1893，公版）*
 
 ## 二、投掷武器的族谱：按 Nansen 转述的起源推测，从羽毛镖到分离式鱼镖
 
@@ -49,7 +49,7 @@ Nansen 花了不少篇幅梳理这套武器的**演化链**（他明确标注这
 
 ![THE HEAD OF THE HARPOON——鱼镖头与倒刺（Sinding 绘）](../assets/hunting/i037.jpg)
 
-*THE HEAD OF THE HARPOON——鱼镖头与倒刺（Sinding 绘）*
+*图2. THE HEAD OF THE HARPOON——鱼镖头与倒刺（Sinding 绘）*
 
 ## 三、鱼镖（harpoon）：整套系统的心脏
 
@@ -67,7 +67,7 @@ Nansen 记述的时期格陵兰流行两种形制：**unâk**（杆尾只一个�
 
 ![THROWING-STICK WITH HARPOON——投掷板与鱼镖（Sinding 绘）](../assets/hunting/i043.jpg)
 
-*THROWING-STICK WITH HARPOON——投掷板与鱼镖（Sinding 绘）*
+*图3. THROWING-STICK WITH HARPOON——投掷板与鱼镖（Sinding 绘）*
 
 ## 四、长矛、鸟镖与配套刀
 
@@ -86,7 +86,7 @@ Nansen 记述的时期格陵兰流行两种形制：**unâk**（杆尾只一个�
 
 ![THROWING-STICK WITH BIRD-DART（Sinding 绘）](../assets/hunting/i040.jpg)
 
-*THROWING-STICK WITH BIRD-DART（Sinding 绘）*
+*图4. THROWING-STICK WITH BIRD-DART（Sinding 绘）*
 
 ## 六、Kaiak 本体：一件合身的衣服
 

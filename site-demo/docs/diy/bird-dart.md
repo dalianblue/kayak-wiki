@@ -28,7 +28,7 @@ contradictions: []
 
 ![鸟镖（原书插图，Sinding 绘，1893，公版）](../assets/diy/i039.jpg)
 
-*鸟镖（原书插图，Sinding 绘，1893，公版）*
+*图1. 鸟镖（原书插图，Sinding 绘，1893，公版）*
 
 ## 二、选料：一根直纹木条的体检
 

@@ -16,39 +16,39 @@ contested: false
 
 ![第1页:封面——一文说清 新手如何选择桨板和皮划艇](/assets/sup-vs-kayak/p1.jpg)
 
-*第 1 页:封面*
+*图1. 第 1 页:封面*
 
 ![第2页:桨板与皮划艇对比](/assets/sup-vs-kayak/p2.jpg)
 
-*第 2 页:桨板 vs 皮划艇——各有各的舒服*
+*图2. 第 2 页:桨板 vs 皮划艇——各有各的舒服*
 
 ![第3页:桨板参数怎么看](/assets/sup-vs-kayak/p3.jpg)
 
-*第 3 页:桨板图案丰富,但参数主要看宽度*
+*图3. 第 3 页:桨板图案丰富,但参数主要看宽度*
 
 ![第4页:皮划艇其实是两类艇的总称](/assets/sup-vs-kayak/p4.jpg)
 
-*第 4 页:划艇(Canoe)与皮艇(Kayak)*
+*图4. 第 4 页:划艇(Canoe)与皮艇(Kayak)*
 
 ![第5页:充气皮划艇](/assets/sup-vs-kayak/p5.jpg)
 
-*第 5 页:材质分类之一——充气皮划艇(背包船)*
+*图5. 第 5 页:材质分类之一——充气皮划艇(背包船)*
 
 ![第6页:滚塑皮划艇](/assets/sup-vs-kayak/p6.jpg)
 
-*第 6 页:材质分类之二——滚塑皮划艇(Point65)*
+*图6. 第 6 页:材质分类之二——滚塑皮划艇(Point65)*
 
 ![第7页:蒙皮船](/assets/sup-vs-kayak/p7.jpg)
 
-*第 7 页:材质分类之三——蒙皮船(FeatherCraft 羽船)*
+*图7. 第 7 页:材质分类之三——蒙皮船(FeatherCraft 羽船)*
 
 ![第8页:Surfski冲浪橇](/assets/sup-vs-kayak/p8.jpg)
 
-*第 8 页:Surfski(冲浪橇)与现代化材料*
+*图8. 第 8 页:Surfski(冲浪橇)与现代化材料*
 
 ![第9页:总结决策矩阵](/assets/sup-vs-kayak/p9.jpg)
 
-*第 9 页:总结——按条件的选艇决策矩阵*
+*图9. 第 9 页:总结——按条件的选艇决策矩阵*
 
 ## 文字速览(便于检索,内容以图卡为准)
 
