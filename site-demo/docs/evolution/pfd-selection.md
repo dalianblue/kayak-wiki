@@ -18,6 +18,7 @@ license: CC BY-SA 4.0
 confidence: medium
 contested: true        # 汇山追风者的认证浮力值未检索到(购买前向店家索取标签或证明); Astral YTV 2.0的认证与浮力须按当前标签核对(16.5lbs/Type V为2023 YTV资料); GreenJacket/BlueJacket浮力两源数值并存; 认证等级数值跨体系不直接互换
 ---
+reviewed: 主编人工审阅 2026-12-07
 
 # 救生衣(PFD)选购指南:按浮力分级,以 NRS 与 Astral 为主线
 
