@@ -8,7 +8,6 @@ description: "新手四站阅读路径:认识本站→时间轴总览→现代�
 rights: own
 license: CC BY-SA 4.0
 ---
-reviewed: 主编人工审阅 2026-12-07
 
 # 新手入门:从这里开始
 
