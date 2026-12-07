@@ -135,7 +135,7 @@
     var scene = new THREE.Scene();
     scene.background = new THREE.Color(0xdfeef5);
     var camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 100);
-    camera.position.set(4.8, 1.55, 4.3);
+    camera.position.set(4.4, 1.45, 3.9);
     var renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(W, H);
@@ -155,12 +155,12 @@
 
     /* rig组=艇+人(横倾/航向/横移作用于组) */
     var rig = new THREE.Group(); scene.add(rig);
-    var waterline = new THREE.Mesh(new THREE.CircleGeometry(0.42, 24), new THREE.MeshBasicMaterial({ color: 0x1d4a63, transparent: true, opacity: 0.55 }));
+    var waterline = new THREE.Mesh(new THREE.CircleGeometry(0.44, 24), new THREE.MeshBasicMaterial({ color: 0x123a4f, transparent: true, opacity: 0.78 }));
     waterline.rotation.x = -Math.PI / 2; waterline.scale.set(6.0, 1.0, 1); waterline.position.y = 0.005; rig.add(waterline);;
     var hull = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), new THREE.MeshStandardMaterial({ color: 0x8c2f2f, roughness: 0.55 }));
-    hull.scale.set(2.5, 0.15, 0.26); hull.position.y = -0.07; rig.add(hull);
-    var coaming = new THREE.Mesh(new THREE.TorusGeometry(0.21, 0.028, 10, 24), new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.7 }));
-    coaming.rotation.x = Math.PI / 2; coaming.scale.z = 0.82; coaming.position.set(-0.6, 0.09, 0); rig.add(coaming);
+    hull.scale.set(2.6, 0.15, 0.25); hull.position.y = -0.07; rig.add(hull);
+    var coaming = new THREE.Mesh(new THREE.TorusGeometry(0.21, 0.034, 10, 24), new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.7 }));
+    coaming.rotation.x = Math.PI / 2; coaming.scale.z = 0.82; coaming.position.set(-0.6, 0.10, 0); rig.add(coaming);
 
     var skin = new THREE.MeshStandardMaterial({ color: 0xd9a066, roughness: 0.6 });
     var cloth = new THREE.MeshStandardMaterial({ color: 0x2e5f8a, roughness: 0.7 });
@@ -174,7 +174,7 @@
       var shin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.045, 0.40, 8), dark);
       shin.position.set(0.68, 0.02, side * 0.07); shin.rotation.z = -Math.PI / 2; person.add(shin);
     });
-    var upper = new THREE.Group(); upper.rotation.x = 0.07; person.add(upper);
+    var upper = new THREE.Group(); upper.rotation.x = 0.13; person.add(upper);
     var torso = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.1, 0.42, 10), cloth);
     torso.position.y = 0.30; upper.add(torso);
     var head = new THREE.Mesh(new THREE.SphereGeometry(0.105, 14, 12), skin);
