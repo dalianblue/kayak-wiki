@@ -13,9 +13,10 @@ reviewed: 主编人工审阅 2026-12-07
 
 # 我为什么喜欢皮划艇
 
+<figure>
 <img src="../assets/people/why-kayaking-selfie.jpg" alt="站长自拍:雨中站在皮划艇旁比V,穿蓝色冲锋衣与Point 65°N救生衣,身后是蓝色皮划艇与双叶桨" style="max-width:400px;height:auto;display:block;margin:0 auto;border-radius:6px;">
-
-*站长在桨点,雨中比个V——Point 65°N救生衣,身后是皮划艇与桨。(站长自拍)*
+<figcaption style="text-align:center;font-size:0.85em;color:#666;margin-top:6px;">站长在桨点,雨中比个V——Point 65°N救生衣,身后是皮划艇与桨。(站长自拍)</figcaption>
+</figure>
 
 ## 一、从帐篷到水面
 
@@ -52,6 +53,11 @@ reviewed: 主编人工审阅 2026-12-07
 在2026年11月底，我参加了浪脊举办的台州大陈岛嘉年华活动，这是我第一次用澎逸羽船下海，感觉出乎意料的稳定，也深度体验了feathercraft K1。这次活动让我对羽船的独特优点有了更深刻的认识：如果去一些物资运送不方便的地方，比如北极或者某个偏远小岛，那么携带折叠艇几乎是唯一可行的方案。
 
 在台州嘉年华的活动，我复刻了格陵兰投掷板norsaq和鱼叉harpoon，指导朋友们体验投掷发射的过程，大家反响很好。这是我第一次尝试把格陵兰文献理论变成了现实。
+
+<figure>
+<img src="../assets/people/why-kayaking-chendao-toumao.jpg" alt="台州大陈岛嘉年华:站长指导艇友体验格陵兰投矛,红色Point 65°N皮划艇,浪脊横幅,众人围观欢笑" style="max-width:520px;height:auto;display:block;margin:0 auto;border-radius:6px;">
+<figcaption style="text-align:center;font-size:0.85em;color:#666;margin-top:6px;">站长在指导艇友体验格陵兰投矛。摄影沈海松。</figcaption>
+</figure>
 
 ## 七、一个网站的诞生
 

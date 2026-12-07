@@ -560,6 +560,16 @@ generated_assets:
     notes: 施主1116令"找博物馆网站的图"直收; p9板形方孔与施主实物双孔型互证; DPLA组馆藏归属/年代待考(编目未标); Hood Museum 160.12.14520(JS图, 待外联)
 
 photos:
+  why-kayaking-chendao-toumao:
+    title: 台州大陈岛嘉年华站长指导艇友体验格陵兰投矛(人物志首篇第六节插图)
+    author: 沈海松(浪脊队内, 在世)
+    rights: used-with-permission   # 施主1207微信指示入站并给定逐字图注; 摄影者浪脊队内同伴, 授权链=施主转达口头口径, 独立凭证未归档(如实标注)
+    scope: people/why-kayaking     # 仅人物志首篇第六节
+    license_terms: '图注署名"摄影沈海松"'
+    grant: 施主微信1207图注逐字指令(凭证=会话记录, 无独立eml)
+    evidence: [raw/photos/why-kayaking-chendao-toumao-original.jpg]
+    photos_src: raw/photos/   # 不进git
+    notes: 'sha256前16=976c2142cdff2553; 同页自拍why-kayaking-selfie为施主自拍=own不单独登记'
   bob-shaver-aleut-build:
     title: Building an Aleut Kayak (建造过程照片3-4张, 分叉艏构造)
     author: Bob Shaver (backpackingtechnology.com, 在世)
