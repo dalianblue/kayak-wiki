@@ -16,6 +16,7 @@ sources:
 rights: own            # 正文为原创资料整理; 引用观点按来源注明; 第四节含站长推荐口径(不作外部核验); 本文未包含作者实穿对比
 license: CC BY-SA 4.0
 confidence: medium
+reviewed: 主编人工审阅 2026-12-07
 contested: true        # 汇山追风者的认证浮力值未检索到(购买前向店家索取标签或证明); Astral YTV 2.0的认证与浮力须按当前标签核对(16.5lbs/Type V为2023 YTV资料); GreenJacket/BlueJacket浮力两源数值并存; 认证等级数值跨体系不直接互换
 ---
 
