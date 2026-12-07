@@ -152,11 +152,11 @@
 
     var water = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshLambertMaterial({ color: 0x3f7fa6, transparent: true, opacity: 0.96 }));
     water.rotation.x = -Math.PI / 2; water.position.y = 0; scene.add(water);
-    var waterline = new THREE.Mesh(new THREE.CircleGeometry(0.42, 24), new THREE.MeshBasicMaterial({ color: 0x1d4a63, transparent: true, opacity: 0.55 }));
-    waterline.rotation.x = -Math.PI / 2; waterline.scale.set(6.0, 1.0, 1); waterline.position.y = 0.005; rig.add(waterline);
 
     /* rig组=艇+人(横倾/航向/横移作用于组) */
     var rig = new THREE.Group(); scene.add(rig);
+    var waterline = new THREE.Mesh(new THREE.CircleGeometry(0.42, 24), new THREE.MeshBasicMaterial({ color: 0x1d4a63, transparent: true, opacity: 0.55 }));
+    waterline.rotation.x = -Math.PI / 2; waterline.scale.set(6.0, 1.0, 1); waterline.position.y = 0.005; rig.add(waterline);;
     var hull = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), new THREE.MeshStandardMaterial({ color: 0x8c2f2f, roughness: 0.55 }));
     hull.scale.set(2.5, 0.15, 0.26); hull.position.y = -0.07; rig.add(hull);
     var coaming = new THREE.Mesh(new THREE.TorusGeometry(0.21, 0.028, 10, 24), new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.7 }));

@@ -32,7 +32,7 @@ plugins:
 extra_javascript:
   - assets/wx-share.js?v=11
   - assets/transcript-player.js?v=3
-  - assets/kayak-stroke-demo.js?v=11
+  - assets/kayak-stroke-demo.js?v=12
   - assets/tts-player.js?v=2
 extra_css:
   - stylesheets/custom.css?v=4
