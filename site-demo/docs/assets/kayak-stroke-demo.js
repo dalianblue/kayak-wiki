@@ -135,7 +135,7 @@
     var scene = new THREE.Scene();
     scene.background = new THREE.Color(0xdfeef5);
     var camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 100);
-    camera.position.set(6.2, 2.0, 5.6);
+    camera.position.set(5.4, 1.9, 4.8);
     var renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(W, H);
@@ -150,7 +150,7 @@
     scene.add(new THREE.HemisphereLight(0xffffff, 0x88aabb, 0.95));
     var sun = new THREE.DirectionalLight(0xffffff, 0.85); sun.position.set(3, 6, 2); scene.add(sun);
 
-    var water = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshLambertMaterial({ color: 0x3f7fa6, transparent: true, opacity: 0.82 }));
+    var water = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshLambertMaterial({ color: 0x3f7fa6, transparent: true, opacity: 0.96 }));
     water.rotation.x = -Math.PI / 2; water.position.y = 0; scene.add(water);
 
     /* rig组=艇+人(横倾/航向/横移作用于组) */
