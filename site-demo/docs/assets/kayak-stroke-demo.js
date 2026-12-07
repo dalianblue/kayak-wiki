@@ -135,7 +135,7 @@
     var scene = new THREE.Scene();
     scene.background = new THREE.Color(0xdfeef5);
     var camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 100);
-    camera.position.set(5.4, 1.9, 4.8);
+    camera.position.set(4.8, 1.55, 4.3);
     var renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(W, H);
@@ -143,7 +143,7 @@
     el.appendChild(renderer.domElement);
     el.style.touchAction = 'none';
     var controls = new THREE.OrbitControls(camera, renderer.domElement);
-    controls.target.set(0, 0.30, 0);
+    controls.target.set(0, 0.22, 0);
     controls.enableDamping = true; controls.dampingFactor = 0.08;
     controls.minDistance = 2.2; controls.maxDistance = 14;
     controls.maxPolarAngle = Math.PI * 0.52;
@@ -152,6 +152,8 @@
 
     var water = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshLambertMaterial({ color: 0x3f7fa6, transparent: true, opacity: 0.96 }));
     water.rotation.x = -Math.PI / 2; water.position.y = 0; scene.add(water);
+    var waterline = new THREE.Mesh(new THREE.CircleGeometry(0.42, 24), new THREE.MeshBasicMaterial({ color: 0x1d4a63, transparent: true, opacity: 0.55 }));
+    waterline.rotation.x = -Math.PI / 2; waterline.scale.set(6.0, 1.0, 1); waterline.position.y = 0.005; rig.add(waterline);
 
     /* rig组=艇+人(横倾/航向/横移作用于组) */
     var rig = new THREE.Group(); scene.add(rig);
@@ -172,7 +174,7 @@
       var shin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.045, 0.40, 8), dark);
       shin.position.set(0.68, 0.02, side * 0.07); shin.rotation.z = -Math.PI / 2; person.add(shin);
     });
-    var upper = new THREE.Group(); person.add(upper);
+    var upper = new THREE.Group(); upper.rotation.x = 0.07; person.add(upper);
     var torso = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.1, 0.42, 10), cloth);
     torso.position.y = 0.30; upper.add(torso);
     var head = new THREE.Mesh(new THREE.SphereGeometry(0.105, 14, 12), skin);
@@ -258,7 +260,7 @@
       upper.rotation.y = 0.34 * Math.sin(Math.PI * 2 * (t01 + 0.625)) + (p.cz > 0.3 ? 0.12 : 0);
 
       /* rig变换: 横倾/航向/横移 */
-      rig.rotation.z = p.lean;
+      rig.rotation.z = p.lean; waterline.rotation.z = -p.lean; /* 吃水暗环保持水平 */
       rig.rotation.y = -p.hyaw * Math.PI / 180;
       rig.position.z = p.drift;
       rig.updateMatrixWorld(true);
