@@ -9,9 +9,6 @@ description: 皮划艇知识库——格陵兰皮划艇史、建造教程与装�
   <img src="assets/hero.jpg" alt="2026浪脊嘉年华合影，浙江台州大陈岛">
 </div>
 
-<p class="hero-slogan">认识一条艇，也认识它从哪里来。</p>
-<p class="hero-sub">历史与经验档案 · 为失去而建</p>
-
 *封面故事：2026浪脊嘉年华合影，浙江台州大陈岛。（摄影：沈海松）*
 
 !!! tip "第一次来?"
