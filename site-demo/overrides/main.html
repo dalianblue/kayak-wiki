@@ -10,6 +10,8 @@
 <meta property="og:image" content="assets/logo-share.jpg">
 <meta name="baidu-site-verification" content="codeva-ySeMtEXyaK" />
 <meta name="msvalidate.01" content="72E9265071AF2DC339DAA4F9D32A661C" />
+<meta name="dateUpdate" content="{{ build_date_utc.strftime('%Y-%m-%d') }}">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"皮划艇知识库","url":"https://kayakpedia.cn/","description":"{{ config.site_description }}"}</script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
 <meta name="twitter:description" content="{{ pg_desc if pg_desc else config.site_description }}">
