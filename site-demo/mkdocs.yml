@@ -1,7 +1,7 @@
 site_name: 皮划艇知识库
 site_description: 皮划艇历史与经验档案——新手入门、船型谱系
 site_url: https://kayakpedia.cn/
-copyright: '© 2026 · <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener">浙ICP备20006550号-2</a>'
+copyright: '© 2026 · <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener">浙ICP备20006550号-2</a> · <a href="https://beian.mps.gov.cn/#/query/webSearch?code=33011002021305" target="_blank" rel="noopener">浙公网安备33011002021305号</a>'
 
 extra:
   generator: false
