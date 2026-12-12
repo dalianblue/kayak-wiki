@@ -2,8 +2,6 @@
 description: Kayakpedia（皮划艇知识库）——格陵兰皮划艇史、建造教程与装备选购的中文知识档案。
 ---
 
-# Kayakpedia 皮划艇知识库
-
 ## 从你感兴趣的地方开始
 
 <div id="home-wall-root"><!--HOME_WALL--></div>
