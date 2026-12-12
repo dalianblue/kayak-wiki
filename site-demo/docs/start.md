@@ -41,3 +41,4 @@ reviewed: 主编人工审阅 2026-12-07
 ---
 
 读完了?从头到尾再到[演变路线](evolution/index.md)的任何一站深入。祝你划得开心。
+<!-- smoke publish e2e 1212 -->
