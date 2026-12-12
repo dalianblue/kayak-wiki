@@ -176,6 +176,7 @@ def main():
 .md-content__inner{margin-top:0;padding-top:6px}
 .md-typeset{padding-top:0}
 .md-content h2{margin-top:0}
+.md-main__inner{margin-top:6px}
 </style>
 <div class="hw-pills" id="hw-pills"><button class="hw-pill on" data-m="ed">编辑推荐</button><button class="hw-pill" data-m="new">最新</button><button class="hw-pill" data-m="hot">热门</button></div>
 <div class="hw-hint" id="hw-hint">站长策展序</div>
