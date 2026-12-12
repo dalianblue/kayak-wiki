@@ -24,41 +24,7 @@ description: Kayakpedia（皮划艇知识库）——格陵兰皮划艇史、建
 
 ## 从你感兴趣的地方开始
 
-<div class="grid cards" markdown>
-
-- **刚接触皮划艇，先认识它**
-
-    ---
-
-    从一部 1987 年的影片和一条时间轴读起，看艇怎样成为人身体的延伸。
-
-    [皮划艇五千年](evolution/kayak-1987-transcript.md) · [时间轴总览](evolution/index.md)
-
-- **想亲手造一条艇**
-
-    ---
-
-    从设计要素、型线图与放样起步，一直走进艺术级建造全书。
-
-    [建造三基础](build/design-factors.md) · [艺术级皮划艇建造全书](build/handbuild/index.md)
-
-- **想了解格陵兰的艇与技艺**
-
-    ---
-
-    从猎人之衣的历史与构造读起，再走向滚法与器物复建。
-
-    [格陵兰历史与构造](greenland/index.md) · [滚法入门](greenland/roll-list.md)
-
-- **格陵兰桨法与翻滚**
-
-    ---
-
-    一支窄长桨怎么划，人扣在水里怎么翻上来——名录、简史与划法译注三张卡。
-
-    [滚法名录](greenland/roll-list.md) · [滚转简史](evolution/roll-history.md) · [划法译注](evolution/gp-strokes.md)
-
-</div>
+<div id="home-wall-root"><!--HOME_WALL--></div>
 
 ---
 

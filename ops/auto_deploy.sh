@@ -28,6 +28,9 @@ fi
 
 git worktree remove --force "$WT" 2>/dev/null
 git worktree add --force "$WT" origin/main --detach 2>/dev/null || { LOG "worktree创建失败"; exit 1; }
+# ⑧ 首页图墙: 日志热度聚合+卡片生成(构建前改写worktree内index.md占位, 双双fail-open)
+python3 "$WT/pipeline/aggregate_popularity.py" 2>&1 | sed 's/^/HIT: /' || true
+python3 "$WT/pipeline/gen_home_cards.py" --docs "$WT/site-demo/docs" --sitemap /www/wwwroot/kayakpedia/sitemap.xml 2>&1 | sed 's/^/WALL: /'
 cd "$WT/site-demo" || { LOG "worktree site-demo缺失"; cd "$REPO" && git worktree remove --force "$WT"; exit 1; }
 mkdocs build --strict || { LOG "构建失败(--strict), 保持旧版上线"; cd "$REPO" && git worktree remove --force "$WT"; exit 1; }
 

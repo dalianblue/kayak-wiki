@@ -51,3 +51,4 @@ source_docs/pengyi-tutorial-orig/
 !site-demo/docs/assets/pengyi-tutorial/**
 !site-demo/docs/assets/**
 source_docs/folding-kayaks-survey-zh/
+pipeline/home_popularity.json

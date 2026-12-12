@@ -1,0 +1,57 @@
+# 首页图墙·编辑推荐序(主编配置)
+# 规则: 此列表内的页按此顺序进墙; 不在列表内的内容页按 updated 倒序追加在尾部;
+#       要把某页移出墙, 加进 exclude; 新页默认自动入墙(尾部), 想置顶就写进本列表。
+# 口径: 不含各栏目 index/hub 页与 handbuild 章节、pengyi 教程子页(防刷屏)。
+
+order:
+  - start.md                      # 新手路径
+  - sup-vs-kayak.md               # 选艇指南
+  - evolution/winter-drysuit-wetsuit.md
+  - evolution/three-portable-kayaks.md
+  - evolution/pfd-selection.md
+  - evolution/paddle-selection.md
+  - people/why-kayaking.md
+  - evolution/kayak-1987-transcript.md
+  - evolution/greenland-qajaq.md
+  - evolution/aleut-baidarka.md
+  - evolution/arctic-origin.md
+  - greenland/roll-list.md
+  - evolution/roll-history.md
+  - evolution/gp-strokes.md
+  - greenland/thule-origin.md
+  - greenland/hunting-day-boas.md
+  - greenland/hunting-gear-nansen.md
+  - evolution/alutiiq-hunting-hats.md
+  - evolution/british-sea-kayak.md
+  - evolution/klepper-folding-kayaks.md
+  - evolution/feathercraft-kayaks.md
+  - evolution/folding-tech-split.md
+  - evolution/modern-kayaks.md
+  - evolution/modern-seat.md
+  - evolution/modern-greenland-kayaking.md
+  - diy/norsaq.md
+  - diy/bird-dart.md
+  - diy/chagudax.md
+  - build/design-factors.md
+  - build/lines-plan.md
+  - build/lofting.md
+  - build/pengyi/origin-story.md
+  - build/pengyi/improvements.md
+  - build/pengyi/manual.md
+  - build/pengyi/faq.md
+  - build/pengyi/install-tips.md
+  - build/pengyi/seat-mod.md
+  - build/pengyi/footrest-mod.md
+  - build/pengyi/author.md
+  - seakayak/hull-deck.md
+  - seakayak/paddle-gear-safety.md
+  - seakayak/capsize-recovery.md
+  - seakayak/paddling-control.md
+  - seakayak/support-braces.md
+  - blog/posts/tongzhou-autumn.md
+  - blog/posts/first-night-paddle.md
+
+exclude:
+  - index.md
+  - about.md
+  - start.md~
