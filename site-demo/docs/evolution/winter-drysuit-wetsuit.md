@@ -21,6 +21,11 @@ contested: false
 
 # 冬季水上活动穿什么——干衣与湿衣选择指南
 
+<figure>
+<img src="/assets/people/why-kayaking-selfie.jpg" alt="元旦桐洲岛,站长穿干衣在桥边准备下水" style="width:100%;max-width:520px;height:auto;display:block;margin:0 auto;border-radius:6px;">
+<figcaption style="text-align:center;font-size:0.85em;color:#666;margin-top:6px;">图1. 元旦在桐洲岛下水——干衣上身就是这样的（站长摄）</figcaption>
+</figure>
+
 ## 先说结论
 
 第一次冬天下水，先把“落水后穿什么”想清楚，再考虑划起来是否舒服。站长**建议首选干衣**：水上运动干衣通常比潜水干衣便宜很多，国产基本千元级别，具体价格以市场为准。
