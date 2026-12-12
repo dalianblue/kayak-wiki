@@ -172,6 +172,10 @@ def main():
 [data-md-color-scheme="slate"] .hcard img{background:#242a33}
 /* 施主1212令: 首页不显示material注入的站名h1(首页), 首行=图墙 */
 .md-content h1{display:none}
+/* 顶距收紧: 首行贴住顶部菜单(默认24px双padding+36px标题上边距全收) */
+.md-content__inner{margin-top:0;padding-top:6px}
+.md-typeset{padding-top:0}
+.md-content h2{margin-top:0}
 </style>
 <div class="hw-pills" id="hw-pills"><button class="hw-pill on" data-m="ed">编辑推荐</button><button class="hw-pill" data-m="new">最新</button><button class="hw-pill" data-m="hot">热门</button></div>
 <div class="hw-hint" id="hw-hint">站长策展序</div>
