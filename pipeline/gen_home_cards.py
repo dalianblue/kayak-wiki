@@ -170,6 +170,8 @@ def main():
 [data-md-color-scheme="slate"] .hcat{color:#c9b98c;background:#2a3038}
 [data-md-color-scheme="slate"] .hdesc{color:#93a1b8}
 [data-md-color-scheme="slate"] .hcard img{background:#242a33}
+/* 施主1212令: 首页不显示material注入的站名h1(首页), 首行=图墙 */
+.md-content h1{display:none}
 </style>
 <div class="hw-pills" id="hw-pills"><button class="hw-pill on" data-m="ed">编辑推荐</button><button class="hw-pill" data-m="new">最新</button><button class="hw-pill" data-m="hot">热门</button></div>
 <div class="hw-hint" id="hw-hint">站长策展序</div>
@@ -177,6 +179,7 @@ def main():
 </div>
 <script>
 (function(){
+  var _h=document.querySelector('.md-content h1'); if(_h) _h.remove();
   var root=document.getElementById('hwall'); if(!root) return;
   var cards=[].slice.call(root.querySelectorAll('.hcard'));
   var hints={ed:'站长策展序',new:'按发表/更新时间倒序',hot:'按近30天真实阅读量(构建时聚合,剔蜘蛛)'};
