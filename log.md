@@ -429,3 +429,9 @@
 - 已上线(commit 0b5e037, CI绿, live 10项核验全过): ①site_name→"Kayakpedia 皮划艇知识库"(全站title后缀+header品牌) ②首页title重复根治(index.md删frontmatter title, material 9.7.7 htmltitle块meta.title分支实锚) ③og:image/twitter:image绝对路径化 ④og:site_name新增 ⑤JSON-LD升级WebSite+alternateName[Kayakpedia,皮划艇知识库]+inLanguage ⑥首页H1/描述加品牌 ⑦wx-share.js兜底文案同步bump v12
 - 勘误: 1212晨服务器curl测的"Bing基线"=bot墙垃圾结果集(kayak-wiki-ops技能明载服务器侧SERP不可信), 真基线以施主真机为准; 排名追踪=施主真机每周一查记台账, 不建服务器rank cron
 - 网络坑: github.com hosts pin(140.82.121.4)间歇不可达+gh api正常=分家指纹, ghfast token通道push落地, fetch自愈后部署; 管道吃退出码再犯(push||fallback误报PUSH_OK, 1206同型第三次)——退出码判断禁与管道tail同行
+
+## 1212 冬季干衣湿衣选择指南上线(evolution/winter-drysuit-wetsuit, commit 3179ec62)
+- 施主口述经验为主干(2026-12-12)+七来源交叉(REI/PaddlingMag/NCCWS/PaddleBoston/CDC/NRS/RaftingMag, 检索同日); 选购指南结构+温区对照表逐行标口径
+- GPT事实审稿20条全采纳全量重写v2(安全条件化/归属拆分70F与25倍/湿衣原理修正为贴身水交换+加热/删"施主"称谓违规/半干衣删结构定性保留站长评价/营销腔清除); 报告=ops/gpt_code_review_202612/winter_drysuit_review_1212.md(⚠首跑脚本漏改输出名覆盖pfd历史归档, 已git恢复并另存正名——教训: 复制审稿脚本须同步改输出文件名)
+- 上线: nav装备与选购组挂载+干净树预检5断言+CI绿+deployed一致+live七项核验+h1×1; 全文已发施主邮箱(长消息路由)
+- 遗留观察: 千元级价格口径未检索国内市价锚(施主口径标定); 温区表按水温口径, 施主若按气温口述需回改
