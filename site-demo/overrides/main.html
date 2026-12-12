@@ -17,6 +17,11 @@
 <meta name="twitter:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ (page.meta.title if page and page.meta else none) or (page.title if page else none) or config.site_name }}{% endif %}">
 <meta name="twitter:description" content="{{ pg_desc if pg_desc else config.site_description }}">
 <meta name="twitter:image" content="https://kayakpedia.cn/assets/logo-share.jpg">
+<!-- 添加到主屏图标(1212): iOS用apple-touch-icon, 安卓用manifest图标; 源=logo-share.jpg方形彩色logo -->
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/assets/site.webmanifest">
+<meta name="theme-color" content="#2d6ca2">
 {% endblock %}
 
 {% block content %}
