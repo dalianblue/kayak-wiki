@@ -203,6 +203,10 @@ def main():
         print('WALL: 占位已被替换(重复运行), 跳过'); return
     else:
         print('WALL: index.md无占位符!'); sys.exit(1)
+    # 施主1212令: 首页不显示H1站名标题——material会在md无H1时自动注入nav标题h1(首页), 构建期剥除
+    text, n_h1 = re.subn(r'<h1[^>]*>[^<]*</h1>\s*', '', text)
+    if n_h1:
+        print(f'WALL: 剥除material注入的h1×{n_h1}')
     open(idx, 'w', encoding='utf-8').write(text)
     print(f'WALL: {len(final)}卡入墙(策展{len(cards)}+追加{len(appended)}), 热度来源{sum(1 for c in final if c["views"]>0)}卡')
 
