@@ -5,17 +5,18 @@
 {% set pg_desc = (page.meta.description if page and page.meta else none) or (page.description if page else none) %}
 {% if pg_desc %}<meta property="og:description" content="{{ pg_desc }}">{% else %}<meta property="og:description" content="{{ config.site_description }}">{% endif %}
 <meta property="og:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
+<meta property="og:site_name" content="{{ config.site_name }}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{{ page.canonical_url }}">
-<meta property="og:image" content="assets/logo-share.jpg">
+<meta property="og:image" content="https://kayakpedia.cn/assets/logo-share.jpg">
 <meta name="baidu-site-verification" content="codeva-ySeMtEXyaK" />
 <meta name="msvalidate.01" content="72E9265071AF2DC339DAA4F9D32A661C" />
 <meta name="dateUpdate" content="{{ build_date_utc.strftime('%Y-%m-%d') }}">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"皮划艇知识库","url":"https://kayakpedia.cn/","description":"{{ config.site_description }}"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"{{ config.site_name }}","alternateName":["Kayakpedia","皮划艇知识库"],"url":"https://kayakpedia.cn/","inLanguage":"zh-CN","description":"{{ config.site_description }}"}</script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{% if page.is_homepage %}{{ config.site_name }}{% else %}{{ page.title | default(config.site_name, true) }}{% endif %}">
 <meta name="twitter:description" content="{{ pg_desc if pg_desc else config.site_description }}">
-<meta name="twitter:image" content="assets/logo-share.jpg">
+<meta name="twitter:image" content="https://kayakpedia.cn/assets/logo-share.jpg">
 {% endblock %}
 
 {% block content %}

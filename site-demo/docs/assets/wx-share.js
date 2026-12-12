@@ -46,10 +46,10 @@ function beacon(obj) {
           }
           var descMeta = document.querySelector('meta[property="og:description"], meta[name="description"]');
           var link = location.href.split('#')[0];
-          var title = document.title.replace(/ - 皮划艇知识库$/, '') || '皮划艇知识库';
+          var title = document.title.replace(/ - Kayakpedia 皮划艇知识库$/, '') || 'Kayakpedia 皮划艇知识库';
           var shareData = {
             title: title,
-            desc: (descMeta && descMeta.content) || '皮划艇历史与经验档案——新手入门、船型谱系',
+            desc: (descMeta && descMeta.content) || 'Kayakpedia 皮划艇知识库——皮划艇历史与经验档案：新手入门、船型谱系、建造教程。',
             link: link,
             imgUrl: imgUrl
           };

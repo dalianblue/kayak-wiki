@@ -1,9 +1,8 @@
 ---
-title: "皮划艇知识库"
-description: 皮划艇知识库——格陵兰皮划艇史、建造教程与装备选购的中文知识档案。
+description: Kayakpedia（皮划艇知识库）——格陵兰皮划艇史、建造教程与装备选购的中文知识档案。
 ---
 
-# 皮划艇知识库
+# Kayakpedia 皮划艇知识库
 
 <div class="hero-stack">
   <img src="assets/hero.jpg" alt="2026浪脊嘉年华合影，浙江台州大陈岛">
