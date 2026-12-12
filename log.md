@@ -436,3 +436,4 @@
 - 上线: nav装备与选购组挂载+干净树预检5断言+CI绿+deployed一致+live七项核验+h1×1; 全文已发施主邮箱(长消息路由)
 - 遗留观察: 千元级价格口径未检索国内市价锚(施主口径标定); 温区表按水温口径, 施主若按气温口述需回改
 - 1212晚 冬季干湿衣指南v3扩写+两坑修复(commit ceda9ec6/793fcda9/b33d991c): ①施主四令=删口径标签/范围说明折叠文末/GPT演绎扩写(初学者文风)/严谨自留不摊读者——GPT扩写5068字红线机检过(数字零新增, 八结论全在, 检查清单扩7条) ②全站级坑现形+修复: sources值含": "(冒号空格)炸YAML→mkdocs把frontmatter整块渲染进正文且strict不报错(v2/v3中招, 母页无恙, 全站扫描0其他)→sources加引号+预检断言升级(frontmatter零泄漏+og:description精确比对) ③og:title取nav短标签的mkdocs行为→模板取值链改frontmatter title优先(全站分享卡标题升级, PFD页实测); ④教训入档: 复制审稿脚本须同步改输出文件名(本次覆盖pfd历史归档, git已恢复); live终验七项全过, 终版全文已发施主邮箱
+- 1212 冬季干湿衣页加元旦干衣首图(施主确认selfie=干衣照, people页alt冲锋衣→干衣同步纠)+why-kayaking两图width:100%自适应修手机溢出(固定max-width400px>390视口实锚); playwright 390px真浏览器实测: 两页图渲染358px无横向溢出; 写作逻辑固化进kayak-wiki-ops技能(初学者文风配方四令+红线机检+frontmatter/og:title/图片溢出三坑)
