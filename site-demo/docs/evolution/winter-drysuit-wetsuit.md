@@ -5,14 +5,14 @@ created: 2026-12-12
 type: entity
 tags: [装备, 选购, 干衣, 湿衣, 冬季, 服装, 安全]
 sources:
-  - 站长一线穿戴经验(站长2026-12-12口述, 检索时点同日): 干湿衣选型结论/0~10℃内层搭配/袖口领口细节/鞋建议/半干衣评价——均为第一手站长口径, 未作外部核验
-  - REI《What to Wear Kayaking: Layering Tips》expert advice(检索2026-12-12): 分层穿衣/忌棉/羊毛湿态保温/干衣靠内层调节保暖
-  - Paddling Magazine《What To Wear Kayaking》(检索2026-12-12): 建议水温70℉(约21℃)或以下按浸水情境穿衣/水带走体热比空气快25倍/干衣内层可调跨温域
-  - National Center for Cold Water Safety, coldwatersafety.org(检索2026-12-12): 大多数人在50~60℉(约10~15℃, 60℉=15.6℃)水温经历最强烈冷震/干衣本体保温≈浴帘/保温=内层厚度
-  - Paddle Boston《How to Dress for Cold-Water Paddling》(检索2026-12-12): 温区分级表(55~59℉中等风险湿衣或干衣/45~54℉高风险建议干衣/<45℉极高风险强烈建议干衣)/湿衣贴身限制水交换/干衣防水密封圈结构
-  - CDC《Cold Water Safety & Survival》Vol.2(检索2026-12-12): 棉吸水持水湿态几乎不保温且增加热损失/聚酯与抓绒湿态保留大部分保温/羊毛湿后损失部分保温且持水变重
-  - NRS《Cold-Water Boating Safety》(检索2026-12-12): 贴身层禁棉/美利奴羊毛贴身舒适
-  - Rafting Magazine《Layering Outdoor Clothing》(检索2026-12-12): 抓绒疏水(<0.01%吸水)/羊毛适合干衣内层但不宜用于其所述semi-dry装备(易吸水变重)/氯丁胶不宜作干衣内层
+  - "站长一线穿戴经验(站长2026-12-12口述, 检索时点同日): 干湿衣选型结论/0~10℃内层搭配/袖口领口细节/鞋建议/半干衣评价——均为第一手站长口径, 未作外部核验"
+  - "REI《What to Wear Kayaking: Layering Tips》expert advice(检索2026-12-12): 分层穿衣/忌棉/羊毛湿态保温/干衣靠内层调节保暖"
+  - "Paddling Magazine《What To Wear Kayaking》(检索2026-12-12): 建议水温70℉(约21℃)或以下按浸水情境穿衣/水带走体热比空气快25倍/干衣内层可调跨温域"
+  - "National Center for Cold Water Safety, coldwatersafety.org(检索2026-12-12): 大多数人在50~60℉(约10~15℃, 60℉=15.6℃)水温经历最强烈冷震/干衣本体保温≈浴帘/保温=内层厚度"
+  - "Paddle Boston《How to Dress for Cold-Water Paddling》(检索2026-12-12): 温区分级表(55~59℉中等风险湿衣或干衣/45~54℉高风险建议干衣/<45℉极高风险强烈建议干衣)/湿衣贴身限制水交换/干衣防水密封圈结构"
+  - "CDC《Cold Water Safety & Survival》Vol.2(检索2026-12-12): 棉吸水持水湿态几乎不保温且增加热损失/聚酯与抓绒湿态保留大部分保温/羊毛湿后损失部分保温且持水变重"
+  - "NRS《Cold-Water Boating Safety》(检索2026-12-12): 贴身层禁棉/美利奴羊毛贴身舒适"
+  - "Rafting Magazine《Layering Outdoor Clothing》(检索2026-12-12): 抓绒疏水(<0.01%吸水)/羊毛适合干衣内层但不宜用于其所述semi-dry装备(易吸水变重)/氯丁胶不宜作干衣内层"
 rights: own            # 综述自写; 选型结论为站长口径(未外部核验), 原理与安全事实锚上述来源
 license: CC BY-SA 4.0
 confidence: medium
