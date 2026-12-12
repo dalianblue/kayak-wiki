@@ -10,3 +10,4 @@
 ## 已消化
 - [x] Alutiiq Museum「Qayat」页 → RIGHTS digital_sources/alutiiq-museum-web + 阿留申页"近亲视角"节 (2026-11-14)
 - [x] 影片《Kayak》1987 → RIGHTS digital_sources/alaska-kayak-film + 译注页 (2026-11-14)
+- 1212 sportsfoundation.org皮划艇史综述: 已消化, 竞技建制线入evolution/index.md(④站段落+②站折叠艇奥运句), 快照raw/sources/sportsfoundation-kayaking-history/
