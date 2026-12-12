@@ -37,14 +37,21 @@ def parse_fm(text):
 
 
 def first_cover(rel, body):
-    for m in re.finditer(r'!\[[^\]]*\]\(([^)\s]+)', body):
-        href = m.group(1)
+    """正文首图: 同时认 markdown ![]() 与 HTML <img src>(1207规范: HTML内联img用根绝对路径)"""
+    candidates = [m.group(1) for m in re.finditer(r'!\[[^\]]*\]\(([^)\s]+)', body)]
+    candidates += [m.group(1) for m in re.finditer(r'<img[^>]+src="([^"]+)"', body)]
+    for href in candidates:
         if href.startswith('http'):
             continue
         if not IMG_EXT.search(href):
             continue
-        p = posixpath.normpath(posixpath.join(posixpath.dirname(rel), href))
-        if not p.startswith('assets/'):
+        if href.startswith('/'):
+            p = href.lstrip('/')
+        else:
+            p = posixpath.normpath(posixpath.join(posixpath.dirname(rel), href))
+        if 'assets/' not in p:
+            continue
+        if 'logo' in p or 'timeline' in p:
             continue
         return '/' + p
     return None
@@ -77,6 +84,7 @@ def main():
     cfg = yaml.safe_load(open(order_path, encoding='utf-8')) or {}
     order_list = cfg.get('order') or []
     exclude = set(cfg.get('exclude') or [])
+    cat_over = cfg.get('cats') or {}
     # 结构性排除: 章节页/教程子页/综述子页防刷屏(总目录型 hub 已由 index 规则覆盖)
     builtin_exclude = re.compile(r'^(build/handbuild/ch\d+|build/pengyi/(tutorial|survey)/)')
     try:
@@ -108,7 +116,7 @@ def main():
             desc = str(fm.get('description') or '').strip()
             date = str(fm.get('updated') or fm.get('created') or fm.get('date') or '')
             top = rel.split('/')[0]
-            cat = CAT.get(top) or ('澎逸' if 'pengyi' in rel else '新手入门')
+            cat = cat_over.get(rel) or CAT.get(top) or ('澎逸' if 'pengyi' in rel else '新手入门')
             cover = first_cover(rel, body)
             if not cover:
                 cover = FALLBACK_COVER.get(cat, '/assets/logo-share.jpg')

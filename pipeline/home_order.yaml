@@ -51,6 +51,14 @@ order:
   - blog/posts/tongzhou-autumn.md
   - blog/posts/first-night-paddle.md
 
+# 分类覆盖表(按页指定标签): 目录前缀不准的页在此改(如evolution/下的装备指南实为装备选购)
+cats:
+  evolution/pfd-selection.md: 装备选购
+  evolution/paddle-selection.md: 装备选购
+  evolution/three-portable-kayaks.md: 装备选购
+  evolution/winter-drysuit-wetsuit.md: 装备选购
+  evolution/modern-seat.md: 装备选购
+
 exclude:
   - index.md
   - about.md
