@@ -55,3 +55,6 @@ pipeline/home_popularity.json
 
 # GPT 管线产物本地私有(1213施主令两次升级: gpt_开头的脚本与审稿报告等一律不入GH)
 gpt_*
+
+# pipeline/ 整目录本地私有(1213施主令: 工具链/归档/模板不入GH; 部署链三脚本已改道$REPO/pipeline主区)
+pipeline/
