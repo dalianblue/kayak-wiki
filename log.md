@@ -455,3 +455,11 @@
 - 版权例新增: 海洋舟教材与澎逸官方教程(权利方授权)
 - 愿景段/建成方式/工程档案三节事实仍准, 未动
 
+
+## 1213 security | GitHub安全扫描: wx AppID入仓脱敏(施主令)
+
+- 扫描命中: pipeline/gpt_consult_wxshare_1205.py L22 prompt示例里嵌了真实AppID wx**(已脱敏)**——1205分享卡会诊时把签名端点响应示例原样入prompt
+- 定性: 仅AppID, **AppSecret零泄漏**(全仓32-hex秘密形态扫描零命中); AppID非凭据(无secret签不了任何东西), 且wx-sign.php本就向任意调用方返回appId(JS-SDK机制使然), 实际暴露面≈零
+- 缓解: HEAD脱敏为"appId":"wx(已脱敏)"(py_compile过, 全仓grep清零), commit入库
+- 历史残留: 4ec1e32起git史仍含该值; 处置选项=①施主在GitHub告警页按false positive关闭(推荐, appid非凭据) ②git-filter-repo全史替换+施主本人force push(1114先例, 仅当要干净的扫描史才做)
+- 防复发: GPT会诊/咨询脚本的诊断payload入仓前必须脱敏凭据类标识(appid/token/邮箱), 与私人邮件零入库红线同级意识

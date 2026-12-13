@@ -19,7 +19,7 @@ PROMPT = """你是精通微信JS-SDK、微信外链卡片机制与移动端WebVi
 
 ## 我方已排除的服务端故障面(全部有实测证据)
 1. 页面 og meta 完整且专属：og:title/og:description(专属句非站语)/og:url/og:image(logo-share.jpg 600x600 83KB)/twitter:card=summary 全在；页面200。
-2. 签名端点 GET /wx-sign.php?url=<页面URL> 返回 {"ok":true,"appId":"wxe822388b9fcd5285",timestamp,nonceStr,signature}；jsapi_ticket缓存为06:48从微信侧新鲜拉取(errcode=0才写缓存，7000s窗口)，签名URL与页面URL一致(含query时JS以location.href去#传参，端点按同URL签名)。
+2. 签名端点 GET /wx-sign.php?url=<页面URL> 返回 {"ok":true,"appId":"wx(已脱敏)",timestamp,nonceStr,signature}；jsapi_ticket缓存为06:48从微信侧新鲜拉取(errcode=0才写缓存，7000s窗口)，签名URL与页面URL一致(含query时JS以location.href去#传参，端点按同URL签名)。
 3. 页面JS(wx-share.js v8)：仅微信UA激活；boot探针→加载jweixin-1.6.0.js→fetch签名→beacon回传sign_raw原始响应。今晨设备实测：boot+sign_raw ok:true，**零错误回传**(wx.error/config:fail/updateAppMessageShareData的fail回调/onMenuShare系列失败都会beacon，一条都没有)。
 4. JS对新旧接口双挂兜底：wx.updateAppMessageShareData + wx.updateTimelineShareData(带fail回调) + wx.onMenuShareAppMessage/Timeline(旧接口)。
 5. 页面正文首图 fc_brand_ad.jpg (97KB jpg, 非webp) 200可达；v5时代修过"webp首图致面板裸URL"的坑，本次首图为合法jpg。
