@@ -463,3 +463,19 @@
 - 缓解: HEAD脱敏为"appId":"wx(已脱敏)"(py_compile过, 全仓grep清零), commit入库
 - 历史残留: 4ec1e32起git史仍含该值; 处置选项=①施主在GitHub告警页按false positive关闭(推荐, appid非凭据) ②git-filter-repo全史替换+施主本人force push(1114先例, 仅当要干净的扫描史才做)
 - 防复发: GPT会诊/咨询脚本的诊断payload入仓前必须脱敏凭据类标识(appid/token/邮箱), 与私人邮件零入库红线同级意识
+
+## 1213 security | gpt_*.py脚本全部出库+gitignore(施主令"所有gpt_开头的脚本都不要传到gh")
+
+- 动因: wx AppID扫描命中后施主升级处置=会诊脚本整类不入GH(非单文件脱敏), 防诊断payload类内容再入公共仓
+- 执行: .gitignore新增`gpt_*.py`(任意层级basename匹配); 34个pipeline/gpt_*.py git rm --cached出库(commit 4a100e2, CI绿)——会诊/审稿/扩写脚本本地全保留, 工作流不受影响(审稿管线跑主工作区非GH树; CI/部署链零引用pipeline脚本)
+- 边界澄清: ops/gpt_code_review_*/审稿报告.md属报告非脚本, 当轮未动; 【1213晚勘误: 同日第二批令后71份(202611=3+202612=68)亦出库, 首记"74份"系误计】
+- 历史残留: 出库commit之前的历史仍含34脚本(含appid那个), filter-repo全史清除仍可选(施主本人force push)
+- 推送插曲: ghfast镜像ref锁缓存瞬态拒推(expected旧值899569b), fetch刷新后重推即过——镜像缓存拒推=先fetch再重试, 勿急着换直连
+
+## 1213 security | 审稿报告71份出库+gitignore升级gpt_*(施主令"审稿报告当然也不要传到gh")
+
+- .gitignore升级: `gpt_*.py`→`gpt_*`(整类basename匹配, 脚本+报告+未来gpt_产物全覆盖)
+- ops/gpt_code_review_202611(3)+202612(68)=71份.md出库(commit b06441d, CI绿; 本地全保留, check-ignore双验证)
+- 数字勘误: 前一轮播报"74份"系误计, 实数71——本地磁盘/历史树/出库数三处对账一致
+- GH树终态: gpt_开头文件残留0(ls-tree grep唯一命中=bibigpt_子串误匹配, 该文件属raw素材归档层非gpt_开头, 不在指令范围)
+- GPT管线产物自此本地私有: 脚本34+报告71全部只在主工作区, 审稿溯源依赖本地+ops仓, GH/CI树不可见
