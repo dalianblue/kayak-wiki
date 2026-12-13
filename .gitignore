@@ -53,5 +53,5 @@ source_docs/pengyi-tutorial-orig/
 source_docs/folding-kayaks-survey-zh/
 pipeline/home_popularity.json
 
-# GPT 会诊/审稿/扩写脚本本地私有(1213施主令: 不入GH; 脚本含诊断payload与配置细节)
-gpt_*.py
+# GPT 管线产物本地私有(1213施主令两次升级: gpt_开头的脚本与审稿报告等一律不入GH)
+gpt_*
