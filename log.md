@@ -489,3 +489,12 @@
 - CI零影响(干净树构建本就不跑pipeline脚本, 无墙退化构建绿=既有文档化行为)
 - 架构代价(如实记): 仓不再自持工具链, 异机重建需维护者本地件或按台账/技能重建——RESURRECT.md维护者交接节已补该边界(同commit)
 - 推送插曲×2: ghfast ref锁缓存瞬态两次拒推(4a100e2/b06441d批+61024bc批), fetch刷新后重推全过——该镜像缓存拒推=确定瞬态信号, 处置定式=fetch→is-ancestor检查→重推
+
+## 1213 architecture | 部署链四件回归公开仓, 一键克隆复活恢复(施主拍板"这三个脚本可以公开的")
+
+- 施主问"为什么不能一键克隆复活"后拍板: pipeline部署链三脚本零密钥可公开
+- 豁免集: aggregate_popularity.py+gen_home_cards.py+tts_generate.py+**home_order.yaml**(gen_home_cards读同目录yaml硬崩无兜底, 是其必需输入故随行; 纯策展数据零隐私); .gitignore改法=pipeline/→pipeline/*+四条! negation(父目录排除无法re-include, 必须降为contents匹配)
+- 热度seed(home_popularity.json)维持忽略: load_ledger对缺失软降级, 非复活必需
+- **克隆链路干净树实弹全绿**(kw_precheck_clone_82b82a8): HIT聚合→WALL 54卡→strict build rc=0→TTS cached→产物home-wall/54 data-views/mp3四项全中
+- RESURRECT.md交接节同步改写: 生产线大部分不在仓+部署链四件例外, 克隆步骤四行写实
+- 其余pipeline(gpt脚本/审稿报告/archive/interview/outreach模板)维持本地私有不变
