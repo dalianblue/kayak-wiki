@@ -445,3 +445,13 @@
 - 1212晚 添加到主屏图标组上线(commit 6ebeff88): logo-share.jpg(600x600方形彩色logo)生成icon-512/192+apple-touch-icon180+favicon48+site.webmanifest(theme #2d6ca2/米底)+overrides extrahead接线(icon/apple-touch-icon/manifest/theme-color四件); iOS添加桌面吃apple-touch-icon, 安卓Chrome吃manifest图标; 验证标签/og全家桶/JSON-LD守恒断言过; vision验图=彩色圆形徽章清晰无变形; 施主侧注意: 微信/系统会缓存旧图标, 须删旧快捷方式重新添加才会出新logo
 - 1212晚 首页撤H1二段修复(commit a91a71e): 删md H1后material仍渲染期注入'<h1>首页</h1>'(来自page.title/nav标题)——frontmatter hide:title与本版无效+gen剥md亦无效(注入在渲染期不在md); 终解=图墙fragment自带首页限定CSS(.md-content h1{display:none})+JS DOM移除双保险; playwright真浏览器断言h1=0+首行=图墙节+54卡。过程纪律坑: set -e下预检断言失败即中止整链(push/部署未跑), 断言失败后须显式补跑后续链而非只修断言
 - 1212晚 图墙封面/标签修正(commit 3222cad5, 施主看墙后两纠错): ①取图双语法——干湿衣页首图为HTML img写法, 原正则只认markdown图致漏抓落兜底图; 修=同时认markdown ![]()与HTML <img src>(含根绝对/相对归一) ②分类错挂——evolution/目录下的装备指南页按目录前缀错标'演变路线'; 修=home_order.yaml加cats按页覆盖表(PFD/桨/三艇/干湿衣/座舱五页→装备选购), 主编可继续增改; 顶距二段(md-main__inner 30px→6px, commit 4524446a)同批上线; 调试教训: 卡片为单行长HTML, 跨行正则测试会假匹配——按行提取验证- 1212晚 热度统计v2增量台账(commit c600cb4, 施主问'日志删了岂不能统计'点中v1缺陷): v1每部署从当前日志全量重算, 轮转/删除即断史; v2=持久台账/www/kayakpedia_stats/views_ledger.json(totals永续+daily桶90天修剪+inode/offset游标续读, 换inode/截断自动重读), 日志降级为输入流(最坏丢≤5分钟增量); 旧表种子迁移+游标EOF初始化防双计(实测: 种子123项/首跑新行0/二跑幂等0新增/部署后人物志79未翻倍)
+
+## 1213 repo | README更新:站点换正式域名+进展刷新(施主令)
+
+- 在线浏览: 现役站点fxmlab.top/kayak→**kayakpedia.cn正式站点(120余页)**, 删除"备案中"过期口径; fxmlab.top系内部协作站不外露(1208令), README不再引用
+- 全文内链统一kayakpedia.cn(9个链接逐一curl 200核验)
+- "我们在造什么"刷新: ①演变路线更新为"北极起源→当代品牌谱系"(实为10+页, 原文"格陵兰、英式两站详页已建成"严重低估); 新增③海洋舟旅行教程(Hutchinson 40周年版授权中译底本, 批一五章已上线), 划行日志顺延为④
+- 给谁看新增"刚入坑的新手"条(新手路径四站主线+选艇指南), 建造者条补器物复建(norsaq/鸟镖/弯木猎帽)
+- 版权例新增: 海洋舟教材与澎逸官方教程(权利方授权)
+- 愿景段/建成方式/工程档案三节事实仍准, 未动
+
