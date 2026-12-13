@@ -479,3 +479,13 @@
 - 数字勘误: 前一轮播报"74份"系误计, 实数71——本地磁盘/历史树/出库数三处对账一致
 - GH树终态: gpt_开头文件残留0(ls-tree grep唯一命中=bibigpt_子串误匹配, 该文件属raw素材归档层非gpt_开头, 不在指令范围)
 - GPT管线产物自此本地私有: 脚本34+报告71全部只在主工作区, 审稿溯源依赖本地+ops仓, GH/CI树不可见
+
+## 1213 architecture | pipeline/整目录出库+部署链改道主区(施主令"生产线自己留着不上传gh")
+
+- 定调(施主原话): 其他读者只需要内容, 克隆出来就行; 生产线(工具链/归档/模板)自己留着, 不上传gh——仓库身份收敛为"纯内容+档案"
+- 执行: .gitignore升级`pipeline/`整目录; 94文件出库(commit c6b723b)——archive/staging归档50+/mgk翻译批次/reviews旧报告/interview模板/outreach模板(含bob-shaver, 1114泄漏先例同源文件, 转本地私有属额外收益)/全部工具脚本; 本地全保留
+- **部署链重接线(出库前必做, 已先行)**: auto_deploy.sh三处$WT/pipeline→$REPO/pipeline(commit 61024bc)——aggregate_popularity/gen_home_cards/tts_generate是部署链活依赖(热度聚合/首页图墙54卡/人物志TTS), worktree出库后改从主工作区取脚本; 语义核证: 三脚本路径全走arg/绝对路径, gen_home_cards的home_order.yaml与aggregate的seed本就在主区=改道即编辑源
+- **全链实弹验证(同通路)**: 手动bash auto_deploy.sh完整部署61024bc——HIT(新行2·累计123路径, top=evolution 193)/WALL(54卡入墙: 策展44+追加10)/TTS(OK cached)三步全绿, deployed_sha==HEAD, live 200+图墙data-views在位
+- CI零影响(干净树构建本就不跑pipeline脚本, 无墙退化构建绿=既有文档化行为)
+- 架构代价(如实记): 仓不再自持工具链, 异机重建需维护者本地件或按台账/技能重建——RESURRECT.md维护者交接节已补该边界(同commit)
+- 推送插曲×2: ghfast ref锁缓存瞬态两次拒推(4a100e2/b06441d批+61024bc批), fetch刷新后重推全过——该镜像缓存拒推=确定瞬态信号, 处置定式=fetch→is-ancestor检查→重推

@@ -63,6 +63,7 @@ mkdocs build --strict             # 产物在 site/，也是本仓 CI 的验收�
 
 - 内容源=本仓 `docs/`（mkdocs）；构建配置=`mkdocs.yml`；CI=`.github/workflows/deploy.yml`
 - 私有研究库（书籍切片、RIGHTS 台账全量）不在本仓——联系维护者获取，或按公开层内容继续独立运营
+- 生产线（pipeline/ 工具链：自动部署/首页图墙/TTS 朗读/热度聚合等）不在本仓（1213 定：仓=纯内容+档案，读者克隆即得全部公开内容；工具链在维护者本机自持）——异机重建站点需联系维护者，或按 log.md 台账+技能档案重建
 - 改完内容 push 即自动构建部署；`mkdocs build --strict` 本地先跑一遍防断链
 - 新增资产纪律：SVG/WebP，单文件 ≤500KB，必须进 git
 
