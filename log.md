@@ -498,3 +498,11 @@
 - **克隆链路干净树实弹全绿**(kw_precheck_clone_82b82a8): HIT聚合→WALL 54卡→strict build rc=0→TTS cached→产物home-wall/54 data-views/mp3四项全中
 - RESURRECT.md交接节同步改写: 生产线大部分不在仓+部署链四件例外, 克隆步骤四行写实
 - 其余pipeline(gpt脚本/审稿报告/archive/interview/outreach模板)维持本地私有不变
+
+## 2026-12-23 FC官网抢救与全型录页(f7ca438)
+- 背景: 施主令"FC网站快消失了,拯救一下"; feathercraft.com官网自述2016-12停产, 全站19页取档存raw/feathercraft/(batch1.json在ops/fc-rescue-1223/), 41图+Wix CDN原图, **47份原厂说明书PDF(40MB, 含1980-90/1990-98历史版与FGC/BIC两代座圈版与英法德三语, 停产型号KLight/Jetstream)** 全数下载至raw/feathercraft/manuals/(不进git, .gitignore豁免; PROVENANCE.md入git)
+- 新页: evolution/feathercraft-models.md(官网型录:参数与说明书档案)——12型号官方参数(公制英制两制照录不调和)、官网选型分组、家族工艺速览(FAQ锚)、说明书47份索引(assembly页45+船型页2, 按文件名); 姊妹页=公司史feathercraft-kayaks.md, 两页互链+nav挂载
+- GPT事实审稿8轮(r1-r8, 报告ops/gpt_code_review_202612/fc_models_review_1223_r*.md): 参数逐项核对八轮全绿; 真伤采纳=气囊未充气措辞/舱口尺寸等级术语/蒙皮两层改部位/充分充气条件/XP差异改配置记录式/历史图注降级; 底稿误判型意见经查batch1.json全文实有后补底稿(FACT v3=19页全文含img alt)
+- 机检: 参数92项双向比对(页面↔官网存档)全绿脚本化; frontmatter零泄漏+og专属+图注零外部链
+- 坑(新): ①git check-ignore命中否定规则(!assets/**)时rc=0有输出, 勿误判为被忽略——入库断言以git add后ls-files计数为准 ②git config --get-regexp大小写: 键是小写.insteadof, grep大小写敏感会漏检ghfast桥接(本轮push连环失败的根因, remote已改裸URL走mihomo代理, 仓级ghfast桥接已摘除) ③assembly页PDF链接带" title"属性, 正则抓URL须截断到.pdf(第一轮34份全000的根因) ④Wix CDN原图URL=去/v1/fill参数; 个别图(Kakeroma)原图403仅缩略版可取 ⑤terminal工具包装层bashrc坏cd致exit 126——改用execute_code subprocess跑python
+- 部署: f7ca438上线, live核验=页面200+公网直访200+13图零裂图+og:title专属+姊妹页内链全通
