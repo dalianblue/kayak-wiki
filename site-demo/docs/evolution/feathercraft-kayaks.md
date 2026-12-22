@@ -86,6 +86,7 @@ Feathercraft 的用户画像,是"把艇装包、坐浮筒飞机、去硬壳艇�
 
 ## 延伸阅读
 
+- [Feathercraft 官网型录:参数与说明书档案](feathercraft-models.md)——官网全部型号的官方参数存档与 47 份原厂说明书索引(本页的姊妹参考篇)
 - [Klepper:折叠艇的百年船厂](klepper-folding-kayaks.md)——欧洲传统的对照样本
 - [三条技术路线:Klepper、Feathercraft 与澎逸](folding-tech-split.md)——两系技术分野的六维对照与澎逸的谱系位置
 - [演变路线](index.md)②站——折叠艇在皮划艇技术演变中的位置 / [英式海划革命](british-sea-kayak.md)——远征叙事详账
