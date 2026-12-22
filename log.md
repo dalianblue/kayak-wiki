@@ -506,3 +506,10 @@
 - 机检: 参数92项双向比对(页面↔官网存档)全绿脚本化; frontmatter零泄漏+og专属+图注零外部链
 - 坑(新): ①git check-ignore命中否定规则(!assets/**)时rc=0有输出, 勿误判为被忽略——入库断言以git add后ls-files计数为准 ②git config --get-regexp大小写: 键是小写.insteadof, grep大小写敏感会漏检ghfast桥接(本轮push连环失败的根因, remote已改裸URL走mihomo代理, 仓级ghfast桥接已摘除) ③assembly页PDF链接带" title"属性, 正则抓URL须截断到.pdf(第一轮34份全000的根因) ④Wix CDN原图URL=去/v1/fill参数; 个别图(Kakeroma)原图403仅缩略版可取 ⑤terminal工具包装层bashrc坏cd致exit 126——改用execute_code subprocess跑python
 - 部署: f7ca438上线, live核验=页面200+公网直访200+13图零裂图+og:title专属+姊妹页内链全通
+
+## 2026-12-23 权利声明移出文章开头(施主纠错令, 升格硬规则)
+- 施主令: "权利相关的描述不要放在开头, 可以放文末折叠/隐藏, 读者不关心"——自述已纠错多次, 本次全站排查同类违例一并改
+- 违例实锚两处: ①evolution/feathercraft-kayaks 导语第二段整段史源+©Doug Simpson+CC BY-SA+权利归属声明 ②greenland/roll-list 导语"权利口径"行(版权方+许可+移除条款); 全站grep其余页无同类违例(about.md许可节=页面主题本身/sup-vs-kayak署名行在文末=合规)
+- 修法: 两页导语只留内容向引导句, 权利文字全部收敛文末<details>说明与来源折叠块(与feathercraft-models既有模式一致); roll-list术语音频功能句保留导语(功能说明非权利); commit 9a46f4b已push+auto_deploy上线
+- live核验: 两页导语前900字权利词(CC BY/权利/史源/©Doug/许可)零命中, <details>说明与来源各1块位于文末
+- 规则固化: kayak-wiki-ops技能"口径标签不上正文可见层"节新增"权利/许可声明禁入文章开头"条(导语含CC/©/权利/许可/授权任一词即违例)
