@@ -2,7 +2,7 @@
 title: "Feathercraft:把船背在背上的四十年"
 description: "从七岁邻居的木框帆布艇,到温哥华格兰维尔岛的阁楼船坞:加拿大折叠艇传奇Feathercraft的四十年——K1/K2远征、K-Light轻量革命、蒙皮活体设计哲学与2016年散场。"
 created: 2026-12-04
-updated: 2026-12-05
+updated: 2026-12-23
 type: entity
 tags: [历史存档, 船型, 装备演变]
 sources:
@@ -18,7 +18,7 @@ contested: true        # 首售年份1981(官网)vs1982(2007访谈)两源并存;
 
 # Feathercraft:把船背在背上的四十年
 
-> 本文是[演变路线](index.md)②站与[Klepper 百年船厂](klepper-folding-kayaks.md)的姊妹篇:Klepper 代表欧洲折叠艇的百年工业传统,Feathercraft 代表北美西海岸的四十年新传统。史源:官方页(our-story/assembly/hull/kayak-models,公司口径)、创始人 Doug Simpson 的自述(2007 年访谈与《The Seas & Us》中译稿——站长亲译(中译表达归本站;原书英文内容©Doug Simpson);配图3张经 Simpson 授权使用(站长 1204 转达))、《Paddling Magazine》2020 年回顾。本站原创正文采用 CC BY-SA 4.0;第三方引文及译文不包含在本站授权范围内,权利归相应权利人。
+> 本文是[演变路线](index.md)②站与[Klepper 百年船厂](klepper-folding-kayaks.md)的姊妹篇:Klepper 代表欧洲折叠艇的百年工业传统,Feathercraft 代表北美西海岸的四十年新传统。
 
 ## 七岁时,邻居的两条旧艇
 
@@ -92,3 +92,13 @@ Feathercraft 的用户画像,是"把艇装包、坐浮筒飞机、去硬壳艇�
 - [演变路线](index.md)②站——折叠艇在皮划艇技术演变中的位置 / [英式海划革命](british-sea-kayak.md)——远征叙事详账
 - [澎逸羽船](../build/pengyi/index.md)——K-Light 的中国后裔
 - Doug Simpson,《The Seas & Us》(海洋保护博客,44 章);官方档案:feathercraft.com(our-story / assembly / hull / kayak-models)
+
+<details>
+<summary>说明与来源</summary>
+
+- 史源:官方页(our-story / assembly / hull / kayak-models,公司口径)、创始人 Doug Simpson 的自述(2007 年访谈与《The Seas & Us》中译稿——站长亲译,站内仅作事实锚与短引)、《Paddling Magazine》2020 年回顾。
+- 《The Seas & Us》中译表达归本站;原书英文内容©Doug Simpson;正文配图 3 张经 Simpson 授权使用(2026-12-04 确认),另有 K1 Expedition 配图来自 Wikimedia Commons(摄影:Lrdriver,CC BY-SA 4.0)。
+- 本站原创正文采用 CC BY-SA 4.0;第三方引文及译文不包含在本站授权范围内,权利归相应权利人。
+- 首售年份 1981(官网)与 1982(2007 访谈)两源并存,正文保留差异;逐图来源与许可链见本站档案 raw/sources/feathercraft/PROVENANCE.md。
+
+</details>

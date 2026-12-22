@@ -2,7 +2,7 @@
 title: "格陵兰滚法名录——锦标赛35个翻滚动作(译注)"
 description: 格陵兰滚法名录——锦标赛35个翻滚动作译注:格陵兰语术语、竞赛分值、要领与规则全译。
 created: 2025-12-05
-updated: 2026-12-05
+updated: 2026-12-23
 type: entity
 tags: [格陵兰, 滚法, 译注, 锦标赛]
 sources:
@@ -17,7 +17,7 @@ contested: false
 # 格陵兰滚法名录——锦标赛 35 个翻滚动作(译注)
 
 > **本文是 Qajaq USA《Greenland Kayaking Technique》滚法清单的全篇译注**:格陵兰全国皮划艇锦标赛(Quannat Kattuffiat 主办)全部 35 个翻滚动作——格陵兰语术语+英文字面直译+要领+竞赛分值+历史/用途,以及计分与规则注释。原载 [qajaqusa.org](https://qajaqusa.org/content.aspx?page_id=22&club_id=349669&module_id=345648)(2026-12-05 取档)。
-> **权利口径**:原文版权归 Qajaq USA;本页仅主张译注与编排表达的权利(CC BY-SA 4.0),非商业教育用途,可应权利人要求移除。原站每个格陵兰语术语均有 Maligiaq Padilla 的朗读音频(本页保留原站音频链接,点击术语即跳转)。
+> 原站每个格陵兰语术语均附 Maligiaq Padilla 的朗读音频(本页保留原站音频链接,点击术语即跳转)。
 > **术语勘误声明**:本页格陵兰语拼写均按 Qajaq USA 官方清单勘正——本页 2025-12 早期版所引"Kinngufik/Norsuarmi gaanguaqqillerfighluni"等拼写系旧机器转写残留,已全部弃用。
 
 ## 为什么从滚法入门格陵兰
@@ -148,3 +148,11 @@ contested: false
 - [历史与构造](index.md) / [演变路线](../evolution/index.md)
 - [格陵兰桨法:划法(译注)](../evolution/gp-strokes.md) / [四类桨选购指南](../evolution/paddle-selection.md)
 - [现代格陵兰皮划艇:影片译注](../evolution/modern-greenland-kayaking-full.md)——滚翻比赛段实况
+
+<details>
+<summary>说明与来源</summary>
+
+- 权利口径:原文版权归 Qajaq USA;本页仅主张译注与编排表达的权利(CC BY-SA 4.0),非商业教育用途,可应权利人要求移除。
+- 原载 [qajaqusa.org](https://qajaqusa.org/content.aspx?page_id=22&club_id=349669&module_id=345648)(2026-12-05 取档);原站每个格陵兰语术语均附 Maligiaq Padilla 朗读音频,本页保留原站音频链接。
+
+</details>
