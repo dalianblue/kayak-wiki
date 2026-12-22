@@ -62,3 +62,7 @@ pipeline/*
 !pipeline/gen_home_cards.py
 !pipeline/tts_generate.py
 !pipeline/home_order.yaml
+
+# Feathercraft 存档: 说明书PDF与图片不进git(版权件+大文件), 仅PROVENANCE.md入git
+raw/feathercraft/manuals/*
+raw/feathercraft/images/*
