@@ -653,3 +653,13 @@ photos:
     ingested: 2026-12-06
     evidence: ['施主1206微信发来md原稿并令发布于关于或新手入门栏目', '归档=原文即稿(逐字, 仅加frontmatter与延伸阅读)']
     notes: 放置=关于栏目(nav扩组); 公开署名=毛阿茂; 不进GPT事实审稿线(个人随笔, 作者即事实源)
+
+  - id: koryak-article-2026
+    note: 科里亚克皮划艇文章配图(1224施主令)
+    items:
+      video-paddle.jpg: 视频截图,来源网络·佚名,施主提供,非商用口径(1224施主拍"来源网络,佚名,可以用,非商用不涉及侵权")
+      video-hull.jpg: 视频截图,同上
+      types-map.jpg: 环北极皮划艇类型图版(瑞典语标注·佚名),来源网络,施主提供,非商用口径;Koryak 294×63与Heath(QJ Vol.2 p.7)记载互证
+    status: used-with-permission
+    notes: 图版原始出处未考得(瑞典语民族志图版,佚名);若日后考得原始出版信息需升级溯源
+
