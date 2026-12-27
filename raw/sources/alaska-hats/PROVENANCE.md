@@ -17,3 +17,8 @@
 
 ## ch14配图 (1204, evolution/arctic-origin页)
 krabbe_ammassalik/krabbe_women_boats=Henrik Krabbe摄(No restrictions); inglefield_skeleton=Inglefield绘(National Maritime Museum, PD); yupik_model_binding=Etholén collection Daderot摄(CC0); lindbergh_model=Lindbergh收藏(DPLA, No restrictions)
+
+
+## 1227 更新
+
+- 施主反馈旧版配图"没有表达出意思", 拍板全部改用原书图片; arctic-origin页重写后31图全部来自第14章排版稿内嵌插图与照片(assets/arctic-origin/book/), 本文件所载Commons五图撤用留档(文件仍在assets/arctic-origin/根, 无页面引用)。
